@@ -1,0 +1,32 @@
+{
+  "status": "initial-inventory-complete-enrichment-pending",
+  "generatedAt": "2026-11-28T01:31:42Z",
+  "coverage": {
+    "sourceRepositories": 199,
+    "publicRepositories": 195,
+    "treeScanComplete": true,
+    "treesTruncated": 0,
+    "currentFormalOccurrences": 449,
+    "currentFormalUniqueBlobs": 197,
+    "currentPortfolioFormalOccurrences": 426,
+    "currentExternalFormalOccurrences": 23,
+    "allCurrentPathHistoriesInspected": 449,
+    "metadataUniqueBlobsInspected": 139,
+    "metadataUniqueBlobsPending": 58,
+    "curatedRelationshipCount": 184,
+    "internalReferenceRecordsReviewed": 141,
+    "resolvedInternalReferenceRecords": 133,
+    "sourceEvidenceFilesReviewed": 28,
+    "unresolvedReferences": 46,
+    "discoveryStatus": "Initial cloud inventory with all formal path histories; full reachable history and remaining metadata enrichment pending."
+  },
+  "historyScope": "Current path on default branch for all 449 formal document occurrences",
+  "metadataReader": "Initial cloud reader: OOXML core properties; PDF Info and XMP. Remaining full-byte and active-PDF validation is assigned to cloud enrichment.",
+  "pending": [
+    "All reachable heads and tags, including removed paths",
+    "58 unique binary files above the connector byte-access limit",
+    "Broader original-text extraction and internal-reference candidate review"
+  ],
+  "sourceRepositories": 195,
+  "privateSourceRepositoriesExcluded": 4
+}

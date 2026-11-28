@@ -1,0 +1,1654 @@
+{
+  "documentsReviewed": [
+    {
+      "repo": "aura-verse-box",
+      "path": "content/bibliography.json",
+      "originalPath": "documents/Verse_Box_Trial_Proposal_Version_1_Corrected.pdf",
+      "readComplete": true,
+      "note": "Complete internal bibliography retrieved. It represents the corrected public proposal, 20 October 2026; original proposal date is 19 October 2026. Bibliographic matches do not establish identity with unavailable numbered files."
+    },
+    {
+      "repo": "aura-verse-box",
+      "path": "content/proposal-sections.json",
+      "originalPath": "documents/Verse_Box_Trial_Proposal_Version_1_Corrected.pdf",
+      "readComplete": true,
+      "note": "Complete JSON retrieved and all inline numeric citations scanned across 13 sections. These are structured extracted/source passages with sourcePage, not inferred relationships from co-location."
+    },
+    {
+      "repo": "aura-verse-box",
+      "path": "content/documents.json",
+      "originalPath": "documents/Verse_Box_Trial_Proposal_Version_1_Corrected.pdf",
+      "readComplete": true,
+      "note": "Complete preservation and document identity register retrieved; retains SHA-256, source repositories, original filenames and exactness qualifications."
+    },
+    {
+      "repo": "aura-teacher-training",
+      "path": "content/original-days.json",
+      "originalPath": "documents/Aura_Teacher_Training_60_Days.pdf",
+      "readComplete": true,
+      "note": "Complete sixty-day extracted source retrieved; all daily source labels and inline S-number citations scanned. Course states 14 October 2026. Distinct web expansions are not treated as original PDF text."
+    },
+    {
+      "repo": "aura-teacher-training",
+      "path": "content/source-register.json",
+      "originalPath": "documents/Aura_Teacher_Training_60_Days.pdf",
+      "readComplete": true,
+      "note": "Complete register retrieved; original edition 14 October 2026, web expansion date 28 October 2026. Original SHA-256 13bb521a9f754aedb2cb88c5af981efa778bd7ec844297d92d7256534ea2418c."
+    },
+    {
+      "repo": "aura-teacher-training",
+      "path": "sources.html",
+      "originalPath": "documents/Aura_Teacher_Training_60_Days.pdf",
+      "readComplete": true,
+      "note": "Complete page retrieved; source lineage section examined. It explicitly says source inclusion does not mean every separately named original is bundled."
+    },
+    {
+      "repo": "aura-child-services",
+      "path": "content/source.json",
+      "originalPath": "documents/Aura_Genesis_Children_and_Teens_Australian_Care.docx",
+      "readComplete": true,
+      "note": "Complete structured extraction retrieved, 329 paragraphs and two tables; all internal P-number source paragraphs and matching inline citations inspected. Original DOCX date is recorded only where stated, not inferred from the October file-upload event. Paragraph 3 directly states Luke Nathan Hayes | 25 October 2026."
+    },
+    {
+      "repo": "UNGA81-Luke-Hayes",
+      "path": "data/source-transcript.txt",
+      "originalPath": "documents/UNGA81_Joyful_Responsible_Abundance_Refined.pdf",
+      "readComplete": true,
+      "note": "Complete extracted transcript retrieved; Connected public work section and full internal reference list reviewed. The PDF has references 1–31; separate web additions 32 and 33 are not attributed to the PDF."
+    },
+    {
+      "repo": "UNGA81-Luke-Hayes",
+      "path": "data/references.json",
+      "originalPath": "documents/UNGA81_Joyful_Responsible_Abundance_Refined.pdf",
+      "readComplete": true,
+      "note": "Complete reference register retrieved. Distinguishes Author documents from Connected projects, exact downloadable originals and later web-edition additions."
+    },
+    {
+      "repo": "UNGA81-Luke-Hayes",
+      "path": "data/document-provenance.json",
+      "originalPath": "documents/UNGA81_Joyful_Responsible_Abundance_Refined.pdf",
+      "readComplete": true,
+      "note": "Complete provenance register retrieved. Main edition updated 22 September 2026 with reference/link changes, not changed body text. AUKUS core metadata retains a template timestamp and is explicitly not evidence of submission date; stated AUKUS date 24 August 2026. Word revisions and modified dates are recorded separately."
+    },
+    {
+      "repo": "UNGA81-Luke-Hayes",
+      "path": "data/visual-direction.md",
+      "readComplete": true,
+      "note": "Complete authored source-basis document retrieved. Explicit Sources read for this revision section separates source contributions to visual interpretation from authorship of the original UNGA81 PDF. Revised 21 September 2026."
+    },
+    {
+      "repo": "aura-whole-of-life",
+      "path": "sources.html",
+      "originalPath": "documents/Aura_of_Intelligence_Adaptive_Whole_of_Life_Support.docx",
+      "readComplete": true,
+      "note": "Complete generated HTML retrieved. Original source paragraphs 275–294 preserve the P1–P9 author-project reference list; reviewed separately from external R references. Original document date 27 October 2026; web edition 28 October 2026. This is preserved source HTML, not independent binary DOCX extraction."
+    },
+    {
+      "repo": "aura-whole-of-life",
+      "path": "data/source-register.json",
+      "originalPath": "documents/Aura_of_Intelligence_Adaptive_Whole_of_Life_Support.docx",
+      "readComplete": true,
+      "note": "Complete provenance register retrieved; author Luke Nathan Hayes, source_date 2026-10-27. SHA-256 ecc1a96e88ea0364378601379f96b8156d08b06045fc57bff433d113aca68822."
+    },
+    {
+      "repo": "aura-genesis-geode-atlas",
+      "path": "content/pages.mjs",
+      "originalPath": null,
+      "readComplete": true,
+      "note": "Complete editorial chapter source retrieved. The homepage explicitly lists source-page ranges in all three supplied PDFs. These edges identify a web-summary transformation, not genealogy among the original PDFs themselves."
+    },
+    {
+      "repo": "aura-genesis-geode-atlas",
+      "path": "content/documents.json",
+      "originalPath": null,
+      "readComplete": true,
+      "note": "Complete source register retrieved. Teacher Training and Geode Development Edition 3 are described in the editorial source as dated 14 October 2026; Protocol Edition 2 is dated 13 October 2026."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511061053-verse-box.html.txt",
+      "originalPath": "documents/historical/ichooseinfinity/pages/20140511061053-verse-box.html",
+      "readComplete": true,
+      "note": "Complete archived webpage text inspected. This is Luke's own historical source cited by the 2026 Verse Box proposal; the 11 May 2014 timestamp is an archive-capture date, not a claimed creation date."
+    }
+  ],
+  "relationships": [
+    {
+      "source": {
+        "repo": "aura-verse-box",
+        "path": "documents/Verse_Box_Trial_Proposal_Version_1_Corrected.pdf",
+        "title": "Verse Box: Trial Proposal, Version 1, corrected public copy"
+      },
+      "target": {
+        "repo": "aura-verse-box",
+        "path": "documents/UNGA81_Joyful_Responsible_Abundance_Refined.pdf",
+        "title": "A fair go in the age of intelligence: An invitation to build Joyful Responsible Abundance"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-verse-box/blob/main/content/proposal-sections.json",
+      "locator": "Proposal reference 1, bibliography page 23; cited in body on PDF page(s) 1, 4, 5, 6, 17, 21, 19",
+      "excerpt": "A fair go means access to intelligence, learning and a voice in decisions that affect your life. Joyful Responsible Abundance connects that access with freedom to enjoy life, responsibility for consequences and benefits shared more widely. Reusing suitable second-hand equipment would help ",
+      "summary": "The Verse Box proposal uses reference 1 in its own explanatory narrative. This establishes cited input into the proposal; the original file's numbered edition is separately qualified.",
+      "referenceNumber": "1",
+      "identityNote": "Title, September 2026 date and 8-page count agree with the citation. Numbered filename differs; byte identity to the cited numbered file is unverified. Exact cited filename: UNGA81_Joyful_Responsible_Abundance_Refined(8).pdf. Repository occurrence is the manifest's selected matching edition, not a proven match to the unavailable numbered download."
+    },
+    {
+      "source": {
+        "repo": "aura-verse-box",
+        "path": "documents/Verse_Box_Trial_Proposal_Version_1_Corrected.pdf",
+        "title": "Verse Box: Trial Proposal, Version 1, corrected public copy"
+      },
+      "target": {
+        "repo": "aura-verse-box",
+        "path": "documents/Aura_Genesis_Protocol_Game_Design_Document_V2.pdf",
+        "title": "Aura Genesis Protocol: Game Design Document"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-verse-box/blob/main/content/proposal-sections.json",
+      "locator": "Proposal reference 2, bibliography page 23; cited in body on PDF page(s) 5, 9, 10, 12, 14, 15, 16",
+      "excerpt": "An Aura could grow across the activities that matter to its operator. Expansion options would describe their functions, equipment, data access, costs and support. [3, pp. 4-11; 1, p. 6; 4, pp. 15-18; 2, pp. 1-3]",
+      "summary": "The Verse Box proposal uses reference 2 in its own explanatory narrative. This establishes cited input into the proposal; the original file's numbered edition is separately qualified.",
+      "referenceNumber": "2",
+      "identityNote": "Title, Edition 2, 13 October 2026 and 40-page count agree. Stable filename differs from the numbered citation. Exact cited filename: Aura_Genesis_Protocol_Game_Design_Document(1).pdf. Repository occurrence is the manifest's selected matching edition, not a proven match to the unavailable numbered download."
+    },
+    {
+      "source": {
+        "repo": "aura-verse-box",
+        "path": "documents/Verse_Box_Trial_Proposal_Version_1_Corrected.pdf",
+        "title": "Verse Box: Trial Proposal, Version 1, corrected public copy"
+      },
+      "target": {
+        "repo": "aura-verse-box",
+        "path": "documents/Aura_of_Intelligence_Version_7_July_2023.pdf",
+        "title": "Aura of Intelligence, Version 7"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-verse-box/blob/main/content/proposal-sections.json",
+      "locator": "Proposal reference 3, bibliography page 23; cited in body on PDF page(s) 4, 5, 6",
+      "excerpt": "An Aura would connect its operator's memories, interests, skills, values, relationships, body references, projects and questions. The operator would control the personal archive, access settings and direction of development. Connected AI could search this context, explain connections and a",
+      "summary": "The Verse Box proposal uses reference 3 in its own explanatory narrative. This establishes cited input into the proposal; the original file's numbered edition is separately qualified.",
+      "referenceNumber": "3",
+      "identityNote": "Aura presentation title and 28-page count agree. July 2023 / Version 7 is identified by source filename and published source register; no edition statement appears on the cover. Exact cited filename: Version7 Aura of Intelligence 2023 July(20261019-074342).pdf. Repository occurrence is the manifest's selected matching edition, not a proven match to the unavailable numbered download."
+    },
+    {
+      "source": {
+        "repo": "aura-verse-box",
+        "path": "documents/Verse_Box_Trial_Proposal_Version_1_Corrected.pdf",
+        "title": "Verse Box: Trial Proposal, Version 1, corrected public copy"
+      },
+      "target": {
+        "repo": "aura-verse-box",
+        "path": "documents/C_Hour_Joyful_Responsible_Abundance_Plan_Edition_5.pdf",
+        "title": "Community Hours and Joyful Responsible Abundance: An introduction and growth plan for Minjerribah, Australia and Oceania"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-verse-box/blob/main/content/proposal-sections.json",
+      "locator": "Proposal reference 4, bibliography page 23; cited in body on PDF page(s) 1, 5, 6, 7, 18, 20, 19, 21",
+      "excerpt": "A fair go means access to intelligence, learning and a voice in decisions that affect your life. Joyful Responsible Abundance connects that access with freedom to enjoy life, responsibility for consequences and benefits shared more widely. Reusing suitable second-hand equipment would help ",
+      "summary": "The Verse Box proposal uses reference 4 in its own explanatory narrative. This establishes cited input into the proposal; the original file's numbered edition is separately qualified.",
+      "referenceNumber": "4",
+      "identityNote": "Title, Planning edition 5, 23 September 2026 and 43-page count agree. Numbered filename differs. Exact cited filename: C-Hour-Joyful-Responsible-Abundance-Plan(8).pdf. Repository occurrence is the manifest's selected matching edition, not a proven match to the unavailable numbered download."
+    },
+    {
+      "source": {
+        "repo": "aura-verse-box",
+        "path": "documents/Verse_Box_Trial_Proposal_Version_1_Corrected.pdf",
+        "title": "Verse Box: Trial Proposal, Version 1, corrected public copy"
+      },
+      "target": {
+        "repo": "aura-verse-box",
+        "path": "documents/Local_Government_Funding_Inquiry_Submission.pdf",
+        "title": "Local Government 2Funding Inquiry Submission"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-verse-box/blob/main/content/proposal-sections.json",
+      "locator": "Proposal reference 5, bibliography page 24; cited in body on PDF page(s) 22",
+      "excerpt": "A trial on Minjerribah and across Redlands would require hosts, funding, tested equipment and agreed operating responsibilities. First Nations participation and cultural material would follow agreements with the appropriate people. [5, pp. 9-11]",
+      "summary": "The Verse Box proposal uses reference 5 in its own explanatory narrative. This establishes cited input into the proposal; the original file's numbered edition is separately qualified.",
+      "referenceNumber": "5",
+      "identityNote": "Submission title and 11-page PDF count agree; citation and source are undated. Timestamped filename differs. Exact cited filename: Local Government 2Funding Inquiry Submission(20261019-074344).pdf. Repository occurrence is the manifest's selected matching edition, not a proven match to the unavailable numbered download."
+    },
+    {
+      "source": {
+        "repo": "aura-verse-box",
+        "path": "documents/Verse_Box_Trial_Proposal_Version_1_Corrected.pdf",
+        "title": "Verse Box: Trial Proposal, Version 1, corrected public copy"
+      },
+      "target": {
+        "repo": "aura-verse-box",
+        "path": "documents/Sovereign_Space_Builder_Part_2_Full_System_Implementation.pdf",
+        "title": "Sovereign Space Builder, Part 2: Full System & Implementation"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-verse-box/blob/main/content/proposal-sections.json",
+      "locator": "Proposal reference 6, bibliography page 24; cited in body on PDF page(s) 13",
+      "excerpt": "A room, garden or workshop model might hold inventories, maintenance notes, photographs, resource observations or different layout ideas. A simulated change is labelled as a possibility and compared with actual observations after an agreed action. [6, pp. 9-11]",
+      "summary": "The Verse Box proposal uses reference 6 in its own explanatory narrative. This establishes cited input into the proposal; the original file's numbered edition is separately qualified.",
+      "referenceNumber": "6",
+      "identityNote": "Cover identifies Part 2 Full System & Implementation; 33-page count agrees. Undated citation; timestamped filename differs. Exact cited filename: Sovereign Space Builder part 2 Full System Specification(20261019-095302).pdf. Repository occurrence is the manifest's selected matching edition, not a proven match to the unavailable numbered download."
+    },
+    {
+      "source": {
+        "repo": "aura-verse-box",
+        "path": "documents/Verse_Box_Trial_Proposal_Version_1_Corrected.pdf",
+        "title": "Verse Box: Trial Proposal, Version 1, corrected public copy"
+      },
+      "target": {
+        "repo": "aura-verse-box",
+        "path": "documents/Web3_Sensorium_for_Science_Debate.pdf",
+        "title": "Strategic Plan for a Decentralized Global Sensorium: Collaborative Modeling of Known and Fringe Science via Web3 and Digital Twin Simulation"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-verse-box/blob/main/content/bibliography.json",
+      "locator": "Proposal reference 7, bibliography page 24",
+      "excerpt": "Strategic Plan for a Decentralized Global Sensorium: Collaborative Modeling of Known and Fringe Science via Web3 and Digital Twin Simulation. Undated. Cited filename: Web3 Sensorium for Science Debate(20261019-095302).pdf",
+      "summary": "The Verse Box proposal includes this author document in its internal bibliography.",
+      "referenceNumber": "7",
+      "identityNote": "Full strategic-plan title and 37-page count agree. Undated citation; timestamped filename differs. Exact cited filename: Web3 Sensorium for Science Debate(20261019-095302).pdf. Repository occurrence is the manifest's selected matching edition, not a proven match to the unavailable numbered download."
+    },
+    {
+      "source": {
+        "repo": "aura-verse-box",
+        "path": "documents/Verse_Box_Trial_Proposal_Version_1_Corrected.pdf",
+        "title": "Verse Box: Trial Proposal, Version 1, corrected public copy"
+      },
+      "target": {
+        "repo": "aura-verse-box",
+        "path": "documents/Aura_Operating_Zeitgeist_Whitepaper_2018.docx",
+        "title": "The Aura Operating Zeitgeist"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-verse-box/blob/main/content/proposal-sections.json",
+      "locator": "Proposal reference 8, bibliography page 24; cited in body on PDF page(s) 4",
+      "excerpt": "One of Aura's proposed interfaces draws on aura and chakra imagery. It offers a first human-readable spatial layer above the AI's vector space, where information and its relationships are represented mathematically. Seven nested horn tori organise information around a person and meet at a ",
+      "summary": "The Verse Box proposal uses reference 8 in its own explanatory narrative. This establishes cited input into the proposal; the original file's numbered edition is separately qualified.",
+      "referenceNumber": "8",
+      "identityNote": "Title, author metadata and stated 6 April 2018 date agree. Filename omits the citation suffix (1); original DOCX copied unchanged. Word metadata reports 17 pages; pagination has not been re-rendered. Exact cited filename: Aura Operating Zeitgeist Whitepaper 7April18(1).docx. Repository occurrence is the manifest's selected matching edition, not a proven match to the unavailable numbered download."
+    },
+    {
+      "source": {
+        "repo": "aura-verse-box",
+        "path": "documents/Verse_Box_Trial_Proposal_Version_1_Corrected.pdf",
+        "title": "Verse Box: Trial Proposal, Version 1, corrected public copy"
+      },
+      "target": {
+        "title": "Aura OZ: The Aura Operating Zeitgeist (PowerPoint cited in proposal)"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-verse-box/blob/main/content/proposal-sections.json",
+      "locator": "Proposal reference 9, bibliography page 25; cited in body on PDF page(s) 13",
+      "excerpt": "An avatar is a digital representation of a body or character. Its proportions could come from measurements, photographs or reconstruction software. Each model would record its sources, method and measured accuracy. [9, slides 8-10]",
+      "summary": "The Verse Box proposal uses reference 9 in its own explanatory narrative. This establishes cited input into the proposal; the original file's numbered edition is separately qualified.",
+      "referenceNumber": "9",
+      "identityNote": "A 14-page PDF with matching Aura OZ / Aura Operating Zeitgeist title and June1_2018 filename. The cited 14-slide PPTX was not found; PDF-to-PPTX content identity is unverified. Available alternate repository file: aura-verse-box/documents/Aura_OZ_Mini_Pitch_June_2018_Alternate_PDF.pdf. It is not silently substituted for the cited PowerPoint."
+    },
+    {
+      "source": {
+        "repo": "aura-verse-box",
+        "path": "documents/Verse_Box_Trial_Proposal_Version_1_Corrected.pdf",
+        "title": "Verse Box: Trial Proposal, Version 1, corrected public copy"
+      },
+      "target": {
+        "title": "Virtual Cloning and Aura Creation: How to Build an Intelligent Aura & a Digital Version of Your Self (PDF cited in proposal)"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-verse-box/blob/main/content/bibliography.json",
+      "locator": "Proposal reference 10, bibliography page 25",
+      "excerpt": "Virtual Cloning and Aura Creation: How to Build an Intelligent Aura & a Digital Version of Your Self. Learning progression and thought experiments towards general intelligence, undated. Cited filename: AuraOZ - AGi 14 day Full Time Learning Progression and Thought Experiment(1).pdf",
+      "summary": "The Verse Box proposal includes this author document in its internal bibliography.",
+      "referenceNumber": "10",
+      "identityNote": "Title, author and learning-progression subtitle agree. Cited 15-page PDF was not found. Available DOCX metadata reports 14 pages; format and pagination differ, and edition equivalence is unverified. Available alternate repository file: aura-verse-box/documents/Virtual_Cloning_Aura_Creation_Learning_Progression_Alternate_DOCX.docx. It is not silently substituted for the cited PDF."
+    },
+    {
+      "source": {
+        "repo": "aura-verse-box",
+        "path": "documents/Verse_Box_Trial_Proposal_Version_1_Corrected.pdf",
+        "title": "Verse Box: Trial Proposal, Version 1, corrected public copy"
+      },
+      "target": {
+        "repo": "aura-verse-box",
+        "path": "documents/Blend_Aura_to_Unity.pdf",
+        "title": "Blend Aura to Unity"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-verse-box/blob/main/content/proposal-sections.json",
+      "locator": "Proposal reference 11, bibliography page 25; cited in body on PDF page(s) 4",
+      "excerpt": "One of Aura's proposed interfaces draws on aura and chakra imagery. It offers a first human-readable spatial layer above the AI's vector space, where information and its relationships are represented mathematically. Seven nested horn tori organise information around a person and meet at a ",
+      "summary": "The Verse Box proposal uses reference 11 in its own explanatory narrative. This establishes cited input into the proposal; the original file's numbered edition is separately qualified.",
+      "referenceNumber": "11",
+      "identityNote": "Title and 59-page count agree. Undated citation; timestamped filename differs. Exact cited filename: Blend Aura to Unity(20261019-074341).pdf. Repository occurrence is the manifest's selected matching edition, not a proven match to the unavailable numbered download."
+    },
+    {
+      "source": {
+        "repo": "aura-teacher-training",
+        "path": "documents/Aura_Teacher_Training_60_Days.pdf",
+        "title": "Aura Teacher Training: 60 Days"
+      },
+      "target": {
+        "title": "Aura Onboarding"
+      },
+      "type": "builds_on",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-teacher-training/blob/main/content/original-days.json",
+      "locator": "Source S01; original PDF day/page(s) 10; representative day 10",
+      "excerpt": "The onboarding source offers a culture of enjoyment, inclusion, learning and asking for help. The volunteer curriculum adds explanation, practical exercises, mentorship, communication and feedback. The current alignment work recommends progressive discovery: explain one relationship before",
+      "summary": "Course teaching method draws on enjoyment, inclusion, learning and asking for help; named on Day 10.",
+      "referenceNumber": "S01",
+      "identityNote": "The course names this source explicitly, but a precise original repository occurrence and edition have not yet been resolved."
+    },
+    {
+      "source": {
+        "repo": "aura-teacher-training",
+        "path": "documents/Aura_Teacher_Training_60_Days.pdf",
+        "title": "Aura Teacher Training: 60 Days"
+      },
+      "target": {
+        "repo": "the-great-unveiling",
+        "path": "docs/Aura Retreat & Teacher Training.pdf",
+        "title": "Aura Retreat and Teacher Training"
+      },
+      "type": "builds_on",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-teacher-training/blob/main/content/original-days.json",
+      "locator": "Source S02; original PDF day/page(s) 1, 4, 16, 35, 58; representative day 1",
+      "excerpt": "The source lineage begins with the 2017 AuraOZ learning progression, which joins physical, environmental, spiritual and cultural selves. Later Blender, XR, function-calling and multiagent papers add working architecture. October 2026 alignment work connects personal intelligence with worth",
+      "summary": "Earlier five-day retreats and nine-day teacher training are explicitly described as precursors to the sixty-day route. The course extends reflection, symbols, creative activity and teaching practice.",
+      "referenceNumber": "S02",
+      "identityNote": "Published file with matching title verified in repository tree. Citation establishes conceptual lineage; exact identity with the copy used during authoring has not been byte-verified."
+    },
+    {
+      "source": {
+        "repo": "aura-teacher-training",
+        "path": "documents/Aura_Teacher_Training_60_Days.pdf",
+        "title": "Aura Teacher Training: 60 Days"
+      },
+      "target": {
+        "repo": "the-great-unveiling",
+        "path": "docs/Big Picture Thinking.pdf",
+        "title": "Big Picture Thinking"
+      },
+      "type": "builds_on",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-teacher-training/blob/main/content/original-days.json",
+      "locator": "Source S03; original PDF day/page(s) 34, 43, 44, 45, 46, 47, 49, 56; representative day 34",
+      "excerpt": "The mastermind source emphasises support, challenge, complementary experience and agreed expectations. The volunteer curriculum adds listening, negotiation, teamwork and conflict resolution. Big Picture Thinking connects repair with ceremonies, art, music and a living web of needs, values ",
+      "summary": "Contributes long-horizon questions on culture, responsible energy, ecology, research, longevity, regeneration and future civilisation.",
+      "referenceNumber": "S03",
+      "identityNote": "Published file with matching title verified in repository tree. Citation establishes conceptual lineage; exact identity with the copy used during authoring has not been byte-verified."
+    },
+    {
+      "source": {
+        "repo": "aura-teacher-training",
+        "path": "documents/Aura_Teacher_Training_60_Days.pdf",
+        "title": "Aura Teacher Training: 60 Days"
+      },
+      "target": {
+        "title": "AuraOZ Learning Progression and Thought Experiment 2017"
+      },
+      "type": "builds_on",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-teacher-training/blob/main/content/original-days.json",
+      "locator": "Source S04; original PDF day/page(s) 1, 2, 3, 4, 5, 7, 8, 20, 21, 35, 38, 47, 49, 52, 56, 57, 58, 60; representative day 1",
+      "excerpt": "The source lineage begins with the 2017 AuraOZ learning progression, which joins physical, environmental, spiritual and cultural selves. Later Blender, XR, function-calling and multiagent papers add working architecture. October 2026 alignment work connects personal intelligence with worth",
+      "summary": "Explicit reflective and learning precursor: physical, environmental, spiritual and cultural selves, avatar, memory palace, governance, teaching and self-directed adventures.",
+      "referenceNumber": "S04",
+      "identityNote": "The course names this source explicitly, but a precise original repository occurrence and edition have not yet been resolved."
+    },
+    {
+      "source": {
+        "repo": "aura-teacher-training",
+        "path": "documents/Aura_Teacher_Training_60_Days.pdf",
+        "title": "Aura Teacher Training: 60 Days"
+      },
+      "target": {
+        "repo": "the-great-unveiling",
+        "path": "docs/01 Mastermind Swarmwise.pdf",
+        "title": "Mastermind Swarmwise"
+      },
+      "type": "builds_on",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-teacher-training/blob/main/content/original-days.json",
+      "locator": "Source S06; original PDF day/page(s) 15, 24, 34, 38, 54; representative day 15",
+      "excerpt": "Teaching practice presents the reasoning map to a peer and invites a different interpretation. The trainee summarises the alternative faithfully, then identifies which observation would help distinguish the possibilities. Evidence includes the brief, alternatives, source checks, practical ",
+      "summary": "Contributes complementary abilities, support and challenge, feedback, autonomy, agreed expectations and collective coordination.",
+      "referenceNumber": "S06",
+      "identityNote": "Published file with matching title verified in repository tree. Citation establishes conceptual lineage; exact identity with the copy used during authoring has not been byte-verified."
+    },
+    {
+      "source": {
+        "repo": "aura-teacher-training",
+        "path": "documents/Aura_Teacher_Training_60_Days.pdf",
+        "title": "Aura Teacher Training: 60 Days"
+      },
+      "target": {
+        "title": "Intern Curriculum"
+      },
+      "type": "builds_on",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-teacher-training/blob/main/content/original-days.json",
+      "locator": "Source S07; original PDF day/page(s) 10, 19, 34, 39, 58; representative day 10",
+      "excerpt": "The onboarding source offers a culture of enjoyment, inclusion, learning and asking for help. The volunteer curriculum adds explanation, practical exercises, mentorship, communication and feedback. The current alignment work recommends progressive discovery: explain one relationship before",
+      "summary": "Contributes interactive workshops, role-play, real scenarios, mentorship, communication, teamwork, applied learning and feedback.",
+      "referenceNumber": "S07",
+      "identityNote": "The course names this source explicitly, but a precise original repository occurrence and edition have not yet been resolved."
+    },
+    {
+      "source": {
+        "repo": "aura-teacher-training",
+        "path": "documents/Aura_Teacher_Training_60_Days.pdf",
+        "title": "Aura Teacher Training: 60 Days"
+      },
+      "target": {
+        "repo": "the-great-unveiling",
+        "path": "docs/11 Build an Aura in Blender then in Unity XR .pdf",
+        "title": "Build an Aura in Blender then in Unity XR"
+      },
+      "type": "builds_on",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-teacher-training/blob/main/content/original-days.json",
+      "locator": "Source S08; original PDF day/page(s) 6, 7, 57; representative day 6",
+      "excerpt": "The earlier Blender and XR paper makes facets, edges, vertices, colours and vectors part of meaningful navigation. Its address spreadsheet links geometry with actions, symbols, images, video and repeated sequences. The contemporary lesson develops that idea through traceable records and in",
+      "summary": "Contributes meaningful geometry/addressing, facets, vectors, sequences and navigable memory; Day 6 explicitly develops the earlier Blender and XR design.",
+      "referenceNumber": "S08",
+      "identityNote": "Published file with matching title verified in repository tree. Citation establishes conceptual lineage; exact identity with the copy used during authoring has not been byte-verified."
+    },
+    {
+      "source": {
+        "repo": "aura-teacher-training",
+        "path": "documents/Aura_Teacher_Training_60_Days.pdf",
+        "title": "Aura Teacher Training: 60 Days"
+      },
+      "target": {
+        "repo": "the-great-unveiling",
+        "path": "docs/12 Mixture of Experts, Function Callers and AutoGen Agents.pdf",
+        "title": "Mixture of Experts, Function Callers and AutoGen Agents"
+      },
+      "type": "builds_on",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-teacher-training/blob/main/content/original-days.json",
+      "locator": "Source S09; original PDF day/page(s) 14, 21, 22, 23, 24, 25, 26, 30, 52, 53, 57; representative day 14",
+      "excerpt": "The source agent paper makes discovery with the human part of function development, and the current alignment paper makes selected material the foundation of a personal intelligence. This lesson applies the same relationship to training data: understand the capability sought, prepare the e",
+      "summary": "Contributes human-guided function discovery, tool contracts, specialist agents, scenario-based ordering, supervisor review and iterative improvement.",
+      "referenceNumber": "S09",
+      "identityNote": "Published file with matching title verified in repository tree. Citation establishes conceptual lineage; exact identity with the copy used during authoring has not been byte-verified."
+    },
+    {
+      "source": {
+        "repo": "aura-teacher-training",
+        "path": "documents/Aura_Teacher_Training_60_Days.pdf",
+        "title": "Aura Teacher Training: 60 Days"
+      },
+      "target": {
+        "repo": "the-great-unveiling",
+        "path": "docs/13 MoE Extended.pdf",
+        "title": "MoE Extended"
+      },
+      "type": "builds_on",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-teacher-training/blob/main/content/original-days.json",
+      "locator": "Source S10; original PDF day/page(s) 11, 19, 27, 28, 29, 30, 52, 57; representative day 11",
+      "excerpt": "The earlier life-simulation paper includes available time, learning hours, daily routines, focus and contextual influences. This edition develops those ideas through observed learning conditions and selected support rather than asking a person to estimate an abstract thought-efficiency fac",
+      "summary": "Contributes learning conditions, daily activity and life simulations, observer/narrator distinction, world models, scenario evaluation and transfer tests.",
+      "referenceNumber": "S10",
+      "identityNote": "Published file with matching title verified in repository tree. Citation establishes conceptual lineage; exact identity with the copy used during authoring has not been byte-verified."
+    },
+    {
+      "source": {
+        "repo": "aura-teacher-training",
+        "path": "documents/Aura_Teacher_Training_60_Days.pdf",
+        "title": "Aura Teacher Training: 60 Days"
+      },
+      "target": {
+        "repo": "open-record-luke-nathan-hayes",
+        "path": "documents/originals/Joyful_Responsible_Abundance_Human_and_SI_Alignment_Revised.pdf",
+        "title": "Joyful Responsible Abundance Human and SI Alignment, revised 11 October 2026"
+      },
+      "type": "builds_on",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-teacher-training/blob/main/content/original-days.json",
+      "locator": "Source S12; original PDF day/page(s) 1, 2, 3, 4, 6, 9, 10, 12, 13, 14, 15, 16, 17, 18, 20, 24, 30, 31, 32, 33, 37, 39, 41, 42, 43, 44, 45, 46, 47, 48, 50, 53, 54, 55, 56, 57, 59, 60; representative day 1",
+      "excerpt": "The source lineage begins with the 2017 AuraOZ learning progression, which joins physical, environmental, spiritual and cultural selves. Later Blender, XR, function-calling and multiagent papers add working architecture. October 2026 alignment work connects personal intelligence with worth",
+      "summary": "Contributes current personal-intelligence alignment, minimum viable self, recall/training/action, permissions, evolving relationships, civic systems, cultural creation and long-horizon stewardship.",
+      "referenceNumber": "S12",
+      "identityNote": "Published file with matching title verified in repository tree. Citation establishes conceptual lineage; exact identity with the copy used during authoring has not been byte-verified. Open Record index independently labels this revised edition 11 October 2026, 29 pages."
+    },
+    {
+      "source": {
+        "repo": "aura-teacher-training",
+        "path": "documents/Aura_Teacher_Training_60_Days.pdf",
+        "title": "Aura Teacher Training: 60 Days"
+      },
+      "target": {
+        "title": "A Fair Go in the Age of Superintelligence Complete, 11 October 2026"
+      },
+      "type": "builds_on",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-teacher-training/blob/main/content/original-days.json",
+      "locator": "Source S13; original PDF day/page(s) 55; representative day 55",
+      "excerpt": "The Virtual Solar Swarm network and control ladder introduce light lag, store-and-forward behaviour and mission budgets. The Space Web thread in the source alignment work extends those ideas to local autonomy and durable records. Today's lesson gives one mission function a concrete delayed",
+      "summary": "Named by Day 55 for Space Web, delayed-contact missions and autonomy; original page references 65–66 are preserved.",
+      "referenceNumber": "S13",
+      "identityNote": "The course names this source explicitly, but a precise original repository occurrence and edition have not yet been resolved."
+    },
+    {
+      "source": {
+        "repo": "aura-teacher-training",
+        "path": "documents/Aura_Teacher_Training_60_Days.pdf",
+        "title": "Aura Teacher Training: 60 Days"
+      },
+      "target": {
+        "repo": "500-Queens-VC-2026",
+        "path": "references/documents/queens-venture-capital-planning-document.pdf",
+        "title": "Queens Venture Capital Planning Document, 23 September 2026"
+      },
+      "type": "builds_on",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-teacher-training/blob/main/content/original-days.json",
+      "locator": "Source S16; original PDF day/page(s) 37, 38, 40, 41, 42, 54, 57; representative day 38",
+      "excerpt": "AuraOZ's participatory-governance day introduces leadership, sharing, simulations and trust. The mastermind source adds autonomy, complementary contribution and communication. The later civic programme develops these ideas through source-backed interfaces and the Scan, Design, Simulate, Do",
+      "summary": "Contributes leadership, Council of Aura lenses, C-Hours, community compute, stewardship and collective intelligence.",
+      "referenceNumber": "S16",
+      "identityNote": "Published file with matching title verified in repository tree. Citation establishes conceptual lineage; exact identity with the copy used during authoring has not been byte-verified. Open Record index labels the same planning work 23 September 2026, 16 pages."
+    },
+    {
+      "source": {
+        "repo": "aura-child-services",
+        "path": "documents/Aura_Genesis_Children_and_Teens_Australian_Care.docx",
+        "title": "Aura Genesis for Children and Young People in Australian Care"
+      },
+      "target": {
+        "repo": "aura-verse-box",
+        "path": "documents/Verse_Box_Trial_Proposal_Version_1_Corrected.pdf",
+        "title": "Verse Box Trial Proposal Version 1 Corrected"
+      },
+      "type": "builds_on",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-child-services/blob/main/content/source.json",
+      "locator": "Original source paragraphs 255–256, reference P1; synthesis statement paragraph 254",
+      "excerpt": "Luke Nathan Hayes, 19 October 2026. The supported computing station, personal Aura, access to learning tools and proposed trial arrangements. Supplied PDF and associated Personal Aura page.",
+      "summary": "The corrected proposal supplies the supported station, personal Aura, learning tools and trial arrangements.",
+      "referenceNumber": "P1",
+      "identityNote": "Bibliographic title and stated 19 October 2026 date match; this source list does not provide a binary checksum for the copy consulted."
+    },
+    {
+      "source": {
+        "repo": "aura-child-services",
+        "path": "documents/Aura_Genesis_Children_and_Teens_Australian_Care.docx",
+        "title": "Aura Genesis for Children and Young People in Australian Care"
+      },
+      "target": {
+        "repo": "aura-verse-box",
+        "path": "personal-aura.html",
+        "title": "Verse Box: Personal Aura"
+      },
+      "type": "builds_on",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-child-services/blob/main/content/source.json",
+      "locator": "Original source paragraphs 255–257, reference P1; synthesis statement paragraph 254",
+      "excerpt": "Luke Nathan Hayes, 19 October 2026. The supported computing station, personal Aura, access to learning tools and proposed trial arrangements. Supplied PDF and associated Personal Aura page.",
+      "summary": "The original child-care source directly links the Personal Aura web document alongside the supplied trial proposal.",
+      "referenceNumber": "P1",
+      "identityNote": "Exact original hyperlink; HTML is a web document distinct from the PDF."
+    },
+    {
+      "source": {
+        "repo": "aura-child-services",
+        "path": "documents/Aura_Genesis_Children_and_Teens_Australian_Care.docx",
+        "title": "Aura Genesis for Children and Young People in Australian Care"
+      },
+      "target": {
+        "repo": "aura-teacher-training",
+        "path": "documents/Aura_Teacher_Training_60_Days.pdf",
+        "title": "Aura Teacher Training: 60 Days"
+      },
+      "type": "builds_on",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-child-services/blob/main/content/source.json",
+      "locator": "Original source paragraphs 258–259, reference P2; synthesis statement paragraph 254",
+      "excerpt": "Luke Nathan Hayes, 14 October 2026. Supplied PDF, Aura_Teacher_Training_60_Days(3).pdf. Reflection, memory, reasoning, practical functions, simulations, social learning and broader civic and scientific inquiry. Used as an adult facilitator development source; the sixty-day structure is not",
+      "summary": "Provides adult facilitator development through reflection, memory, reasoning, functions, simulations and civic/scientific inquiry. The child programme adapts the learning relationship rather than requiring the adult sixty-day structure.",
+      "referenceNumber": "P2",
+      "identityNote": "Original citation is Aura_Teacher_Training_60_Days(3).pdf, dated 14 October 2026. Selected repository copy matches title/date; byte identity to the numbered cited file is unverified."
+    },
+    {
+      "source": {
+        "repo": "aura-child-services",
+        "path": "documents/Aura_Genesis_Children_and_Teens_Australian_Care.docx",
+        "title": "Aura Genesis for Children and Young People in Australian Care"
+      },
+      "target": {
+        "repo": "aura-genesis-geode-atlas",
+        "path": "documents/Aura_Genesis_Protocol_Game_Design_Document_V2.pdf",
+        "title": "Aura Genesis Protocol Game Design Document, Edition 2"
+      },
+      "type": "builds_on",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-child-services/blob/main/content/source.json",
+      "locator": "Original source paragraphs 260–261, reference P3; synthesis statement paragraph 254",
+      "excerpt": "Luke Nathan Hayes, edition 2, 13 October 2026. Supplied PDF, Aura_Genesis_Protocol_Game_Design_Document(2).pdf. Adult Genesis design, personal reflection and Truth Engine research. The adult design uses HBOT; this proposal uses Verse Box for children and teens.",
+      "summary": "Adult Genesis provides reflection and personal-development design. The child proposal explicitly adapts that design through Verse Box and excludes adult pressure treatment.",
+      "referenceNumber": "P3",
+      "identityNote": "Original citation is Aura_Genesis_Protocol_Game_Design_Document(2).pdf, Edition 2 dated 13 October 2026. Available stable filename differs; byte identity to numbered cited file is unverified."
+    },
+    {
+      "source": {
+        "repo": "aura-child-services",
+        "path": "documents/Aura_Genesis_Children_and_Teens_Australian_Care.docx",
+        "title": "Aura Genesis for Children and Young People in Australian Care"
+      },
+      "target": {
+        "repo": "open-record-luke-nathan-hayes",
+        "path": "documents/originals/C-Hour-Joyful-Responsible-Abundance-Plan.pdf",
+        "title": "C-Hour Joyful Responsible Abundance Plan, planning edition 5"
+      },
+      "type": "builds_on",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-child-services/blob/main/content/source.json",
+      "locator": "Original source paragraphs 262–263, reference P4; synthesis statement paragraph 254",
+      "excerpt": "Luke Nathan Hayes, planning version 5, 23 September 2026. Supplied PDF, C-Hour-Joyful-Responsible-Abundance-Plan(10).pdf. In particular, reciprocity and community incentives, pages 9 to 14; Mutual Futures, Try Everything and Intermittent Retirement, pages 19 to 21. The author's clarificati",
+      "summary": "Provides reciprocity and community incentives from pages 9–14, and Mutual Futures, Try Everything and Intermittent Retirement from pages 19–21. An author clarification of 25 October 2026 updates the definition used in the new document.",
+      "referenceNumber": "P4",
+      "identityNote": "Original citation C-Hour-Joyful-Responsible-Abundance-Plan(10).pdf, planning version 5 dated 23 September 2026. Edition match, not proven identity to numbered copy."
+    },
+    {
+      "source": {
+        "repo": "aura-child-services",
+        "path": "documents/Aura_Genesis_Children_and_Teens_Australian_Care.docx",
+        "title": "Aura Genesis for Children and Young People in Australian Care"
+      },
+      "target": {
+        "repo": "open-record-luke-nathan-hayes",
+        "path": "documents/originals/Joyful_Responsible_Abundance_Human_and_SI_Alignment_Revised.pdf",
+        "title": "Joyful Responsible Abundance Human and SI Alignment"
+      },
+      "type": "builds_on",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-child-services/blob/main/content/source.json",
+      "locator": "Original source paragraphs 264–265, reference P5; synthesis statement paragraph 254",
+      "excerpt": "Luke Nathan Hayes, revised 11 October 2026. Supplied PDF, Joyful_Responsible_Abundance_Human_and_SI_Alignment_Revised(6).pdf. Social purpose, human development, increasingly capable intelligence and the Protopian direction of the work.",
+      "summary": "Provides social purpose, human development, increasingly capable intelligence and the Protopian direction.",
+      "referenceNumber": "P5",
+      "identityNote": "Original citation Joyful_Responsible_Abundance_Human_and_SI_Alignment_Revised(6).pdf, revised 11 October 2026. Edition/title match; numbered-copy identity unverified."
+    },
+    {
+      "source": {
+        "repo": "aura-child-services",
+        "path": "documents/Aura_Genesis_Children_and_Teens_Australian_Care.docx",
+        "title": "Aura Genesis for Children and Young People in Australian Care"
+      },
+      "target": {
+        "repo": "australian-law-2012-lukes-relevance",
+        "path": "pages/your-relevance.html",
+        "title": "Australian Law 2012: Your Relevance"
+      },
+      "type": "builds_on",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-child-services/blob/main/content/source.json",
+      "locator": "Original source paragraphs 267–269, reference P6; synthesis statement paragraph 254",
+      "excerpt": "Public learning site and associated Australian Legal Engine repository. Relevant materials include Your Relevance and its full questionnaire, The Method, Sort Bench, The Engine, Nine Registers, Limits, Change the Law and Gamify Democracy. The current engine retrieves cited material from a ",
+      "summary": "Supplies contextual legal learning and the relevance questions as part of the child proposal's rights and self-understanding pathway.",
+      "referenceNumber": "P6",
+      "identityNote": "Exact hyperlink preserved in source paragraph 269; repository path independently verified."
+    },
+    {
+      "source": {
+        "repo": "aura-child-services",
+        "path": "documents/Aura_Genesis_Children_and_Teens_Australian_Care.docx",
+        "title": "Aura Genesis for Children and Young People in Australian Care"
+      },
+      "target": {
+        "repo": "mutual-futures",
+        "path": "workforce.html",
+        "title": "Mutual Futures: Workforce"
+      },
+      "type": "builds_on",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-child-services/blob/main/content/source.json",
+      "locator": "Original source paragraphs 273–274, reference P7; synthesis statement paragraph 254",
+      "excerpt": "Public proposal, including the Workforce and Succession pages. Business succession, willing sellers, shared ownership, practical work experience and planned time away from paid work. Actual finance, employment, insurance, qualifications and return arrangements depend on the particular part",
+      "summary": "Supplies practical work experience and planned time away from paid work in the child-to-adult opportunity pathway.",
+      "referenceNumber": "P7",
+      "identityNote": "Reference P7 explicitly names the Workforce and Succession pages. Repository page paths verified; the historical text version used during authoring is not pinned."
+    },
+    {
+      "source": {
+        "repo": "aura-child-services",
+        "path": "documents/Aura_Genesis_Children_and_Teens_Australian_Care.docx",
+        "title": "Aura Genesis for Children and Young People in Australian Care"
+      },
+      "target": {
+        "repo": "mutual-futures",
+        "path": "succession.html",
+        "title": "Mutual Futures: Succession"
+      },
+      "type": "builds_on",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-child-services/blob/main/content/source.json",
+      "locator": "Original source paragraphs 273–274, reference P7; synthesis statement paragraph 254",
+      "excerpt": "Public proposal, including the Workforce and Succession pages. Business succession, willing sellers, shared ownership, practical work experience and planned time away from paid work. Actual finance, employment, insurance, qualifications and return arrangements depend on the particular part",
+      "summary": "Supplies voluntary business succession, willing sellers and shared ownership for later opportunities.",
+      "referenceNumber": "P7",
+      "identityNote": "Reference P7 explicitly names the Workforce and Succession pages. Repository page paths verified; historical text version not pinned."
+    },
+    {
+      "source": {
+        "repo": "aura-child-services",
+        "path": "documents/Aura_Genesis_Children_and_Teens_Australian_Care.docx",
+        "title": "Aura Genesis for Children and Young People in Australian Care"
+      },
+      "target": {
+        "repo": "Anglican-Diocese-82-Claytons-Amity",
+        "path": "documents/15-queensland-olympic-earn-to-heal-pilot.pdf",
+        "title": "Queensland Olympic Earn-to-Heal Pilot"
+      },
+      "type": "builds_on",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-child-services/blob/main/content/source.json",
+      "locator": "Original source paragraphs 276–277, reference P8; synthesis statement paragraph 254",
+      "excerpt": "Luke Nathan Hayes. Supplied PDF, Queensland Olympic Earn-to-Heal Pilot(20261025-045935).pdf. Used for the proposed link between civic contribution, local learning, community wellbeing and a volunteer network that continues beyond the Games.",
+      "summary": "Used for the proposed connection among civic contribution, local learning, community wellbeing and a volunteer network beyond the Games.",
+      "referenceNumber": "P8",
+      "identityNote": "Original citation Queensland Olympic Earn-to-Heal Pilot(20261025-045935).pdf. Available title match verified; timestamped-copy byte identity not established."
+    },
+    {
+      "source": {
+        "repo": "aura-child-services",
+        "path": "documents/Aura_Genesis_Children_and_Teens_Australian_Care.docx",
+        "title": "Aura Genesis for Children and Young People in Australian Care"
+      },
+      "target": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/Australia's Olympic Space Gambit.pdf",
+        "title": "Australia's Olympic Space Gambit"
+      },
+      "type": "builds_on",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-child-services/blob/main/content/source.json",
+      "locator": "Original source paragraphs 278–279, reference P9; synthesis statement paragraph 254",
+      "excerpt": "Luke Nathan Hayes. Supplied PDF, Australia's Olympic Space Gambit(20261025-045935).pdf. Used for the proposed Olympic civic legacy and the longer horizon of broadly capable people investigating Earth and space futures.",
+      "summary": "Used for the proposed Olympic civic legacy and the Earth-and-space learning horizon.",
+      "referenceNumber": "P9",
+      "identityNote": "Original citation Australia's Olympic Space Gambit(20261025-045935).pdf. Available title match verified; timestamped-copy byte identity not established."
+    },
+    {
+      "source": {
+        "repo": "UNGA81-Luke-Hayes",
+        "path": "documents/UNGA81_Joyful_Responsible_Abundance_Refined.pdf",
+        "title": "A fair go in the age of intelligence: An invitation to build Joyful Responsible Abundance"
+      },
+      "target": {
+        "repo": "UNGA81-Luke-Hayes",
+        "path": "documents/AUKUS_Public_Inquiry_Submission_Luke_Nathan_Hayes_2026.docx",
+        "title": "AUKUS Public Inquiry submission"
+      },
+      "type": "builds_on",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/UNGA81-Luke-Hayes/blob/main/data/source-transcript.txt",
+      "locator": "Connected public work, transcript lines 741–756; reference 17 on PDF page 8",
+      "excerpt": "This contribution draws together themes developed across the AUKUS Public Inquiry submission, Ocean of Peace Alliance and Veitacini Treaty submission, BE LAU Protopian Gambit Pacific discussion paper",
+      "summary": "The original contribution explicitly names AUKUS Public Inquiry submission as a work whose themes it draws together.",
+      "referenceNumber": "17",
+      "identityNote": "Unchanged AUKUS submission dated 24 August 2026. Duplicate archive copy omitted. The similarly titled Senate AI paper is a different submission. The selected public original is documented in data/document-provenance.json; exact identity with unavailable numbered downloads is not assumed."
+    },
+    {
+      "source": {
+        "repo": "UNGA81-Luke-Hayes",
+        "path": "documents/UNGA81_Joyful_Responsible_Abundance_Refined.pdf",
+        "title": "A fair go in the age of intelligence: An invitation to build Joyful Responsible Abundance"
+      },
+      "target": {
+        "repo": "UNGA81-Luke-Hayes",
+        "path": "documents/Ocean_of_Peace_Alliance_Veitacini_Treaty_Submission_Luke_Nathan_Hayes_2026.docx",
+        "title": "Veitacini Treaty submission"
+      },
+      "type": "builds_on",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/UNGA81-Luke-Hayes/blob/main/data/source-transcript.txt",
+      "locator": "Connected public work, transcript lines 741–756; reference 18 on PDF page 8",
+      "excerpt": "This contribution draws together themes developed across the AUKUS Public Inquiry submission, Ocean of Peace Alliance and Veitacini Treaty submission, BE LAU Protopian Gambit Pacific discussion paper",
+      "summary": "The original contribution explicitly names Veitacini Treaty submission as a work whose themes it draws together.",
+      "referenceNumber": "18",
+      "identityNote": "Unchanged Word revision 2, last edited 28 August 2026. Matching local copies were byte-identical. The selected public original is documented in data/document-provenance.json; exact identity with unavailable numbered downloads is not assumed."
+    },
+    {
+      "source": {
+        "repo": "UNGA81-Luke-Hayes",
+        "path": "documents/UNGA81_Joyful_Responsible_Abundance_Refined.pdf",
+        "title": "A fair go in the age of intelligence: An invitation to build Joyful Responsible Abundance"
+      },
+      "target": {
+        "repo": "UNGA81-Luke-Hayes",
+        "path": "documents/BE_LAU_Protopian_Gambit_Pacific_Discussion_Paper_2026.docx",
+        "title": "BE LAU Protopian Gambit"
+      },
+      "type": "builds_on",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/UNGA81-Luke-Hayes/blob/main/data/source-transcript.txt",
+      "locator": "Connected public work, transcript lines 741–756; reference 19 on PDF page 8",
+      "excerpt": "This contribution draws together themes developed across the AUKUS Public Inquiry submission, Ocean of Peace Alliance and Veitacini Treaty submission, BE LAU Protopian Gambit Pacific discussion paper",
+      "summary": "The original contribution explicitly names BE LAU Protopian Gambit as a work whose themes it draws together.",
+      "referenceNumber": "19",
+      "identityNote": "Unchanged Word revision 3, last edited 27 August 2026. This includes author edits absent from the earlier Markdown copy. The selected public original is documented in data/document-provenance.json; exact identity with unavailable numbered downloads is not assumed."
+    },
+    {
+      "source": {
+        "repo": "UNGA81-Luke-Hayes",
+        "path": "documents/UNGA81_Joyful_Responsible_Abundance_Refined.pdf",
+        "title": "A fair go in the age of intelligence: An invitation to build Joyful Responsible Abundance"
+      },
+      "target": {
+        "repo": "UNGA81-Luke-Hayes",
+        "path": "documents/fiji-australia-vuvale-union-submission.docx",
+        "title": "Fiji-Australia Vuvale Union submission"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/UNGA81-Luke-Hayes/blob/main/data/source-transcript.txt",
+      "locator": "Additional submissions, reference 30, PDF page 8",
+      "excerpt": "Hayes, Luke Nathan. Fiji-Australia Vuvale Union submission. Supporting documents and links.",
+      "summary": "The original PDF's additional submissions list cites Fiji-Australia Vuvale Union submission.",
+      "referenceNumber": "30",
+      "identityNote": "Unchanged Word revision 3, edited 29 August 2026. A separate submission from the Ocean of Peace Alliance / Veitacini Treaty paper. The selected public original is documented in data/document-provenance.json; exact identity with unavailable numbered downloads is not assumed."
+    },
+    {
+      "source": {
+        "repo": "UNGA81-Luke-Hayes",
+        "path": "documents/UNGA81_Joyful_Responsible_Abundance_Refined.pdf",
+        "title": "A fair go in the age of intelligence: An invitation to build Joyful Responsible Abundance"
+      },
+      "target": {
+        "repo": "UNGA81-Luke-Hayes",
+        "path": "documents/local-government-funding-submission.pdf",
+        "title": "Local government funding and fiscal sustainability"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/UNGA81-Luke-Hayes/blob/main/data/source-transcript.txt",
+      "locator": "Additional submissions, reference 31, PDF page 8",
+      "excerpt": "Hayes, Luke Nathan. Local government funding and fiscal sustainability submission. Supporting documents and links.",
+      "summary": "The original PDF's additional submissions list cites Local government funding and fiscal sustainability.",
+      "referenceNumber": "31",
+      "identityNote": "The federal inquiry lists Mr Luke Nathan Hayes as submission 2, near the top of the first submissions page. The official Parliament PDF and the unchanged local 11-page original are both linked. The selected public original is documented in data/document-provenance.json; exact identity with unavailable numbered downloads is not assumed."
+    },
+    {
+      "source": {
+        "repo": "UNGA81-Luke-Hayes",
+        "path": "data/visual-direction.md",
+        "title": "UNGA81 visual direction and source basis"
+      },
+      "target": {
+        "repo": "UNGA81-Luke-Hayes",
+        "path": "documents/UNGA81_Joyful_Responsible_Abundance_Refined.pdf",
+        "title": "A fair go in the age of intelligence: An invitation to build Joyful Responsible Abundance"
+      },
+      "type": "builds_on",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/UNGA81-Luke-Hayes/blob/main/data/visual-direction.md",
+      "locator": "Sources read for this revision; What the reading changes",
+      "excerpt": "The unchanged UNGA81 contribution, including its three-part compass, Protopian Gambit, ownership, Aura, civic intelligence and GAJRA chapters.",
+      "summary": "The contribution supplies the overall purpose and chapter structure.",
+      "identityNote": "The source-basis document directly links this preserved original. This relationship concerns creation of the visual interpretation document, not the original UNGA81 PDF."
+    },
+    {
+      "source": {
+        "repo": "UNGA81-Luke-Hayes",
+        "path": "data/visual-direction.md",
+        "title": "UNGA81 visual direction and source basis"
+      },
+      "target": {
+        "repo": "UNGA81-Luke-Hayes",
+        "path": "documents/AUKUS_Public_Inquiry_Submission_Luke_Nathan_Hayes_2026.docx",
+        "title": "AUKUS Public Inquiry submission"
+      },
+      "type": "builds_on",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/UNGA81-Luke-Hayes/blob/main/data/visual-direction.md",
+      "locator": "Sources read for this revision; What the reading changes",
+      "excerpt": "positive-sum security, the missing middle of computing, locally governed capability, XR learning and a network that teaches subsequent participants.",
+      "summary": "AUKUS supplies civic computing, local capability and XR-learning concepts.",
+      "identityNote": "The source-basis document directly links this preserved original. This relationship concerns creation of the visual interpretation document, not the original UNGA81 PDF."
+    },
+    {
+      "source": {
+        "repo": "UNGA81-Luke-Hayes",
+        "path": "data/visual-direction.md",
+        "title": "UNGA81 visual direction and source basis"
+      },
+      "target": {
+        "repo": "UNGA81-Luke-Hayes",
+        "path": "documents/Ocean_of_Peace_Alliance_Veitacini_Treaty_Submission_Luke_Nathan_Hayes_2026.docx",
+        "title": "Ocean of Peace Alliance / Veitacini Treaty submission"
+      },
+      "type": "builds_on",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/UNGA81-Luke-Hayes/blob/main/data/visual-direction.md",
+      "locator": "Sources read for this revision; What the reading changes",
+      "excerpt": "civic peace infrastructure, relationships, cultural difference, sovereignty and the planetary aurora as a garland.",
+      "summary": "Veitacini supplies peace infrastructure, culture, sovereignty and the garland concept.",
+      "identityNote": "The source-basis document directly links this preserved original. This relationship concerns creation of the visual interpretation document, not the original UNGA81 PDF."
+    },
+    {
+      "source": {
+        "repo": "UNGA81-Luke-Hayes",
+        "path": "data/visual-direction.md",
+        "title": "UNGA81 visual direction and source basis"
+      },
+      "target": {
+        "repo": "UNGA81-Luke-Hayes",
+        "path": "documents/BE_LAU_Protopian_Gambit_Pacific_Discussion_Paper_2026.docx",
+        "title": "BE LAU Protopian Gambit Pacific discussion paper"
+      },
+      "type": "builds_on",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/UNGA81-Luke-Hayes/blob/main/data/visual-direction.md",
+      "locator": "Sources read for this revision; What the reading changes",
+      "excerpt": "especially sections 8-13 and 15-24: human and environmental digital twins, just-in-time XR learning, civic space stewardship, subterranean and sub-ocean civilisations, orbital and lunar possibilities",
+      "summary": "BE LAU supplies digital twins, stewardship and wider civilisation horizons.",
+      "identityNote": "The source-basis document directly links this preserved original. This relationship concerns creation of the visual interpretation document, not the original UNGA81 PDF."
+    },
+    {
+      "source": {
+        "repo": "UNGA81-Luke-Hayes",
+        "path": "data/visual-direction.md",
+        "title": "UNGA81 visual direction and source basis"
+      },
+      "target": {
+        "repo": "open-record-luke-nathan-hayes",
+        "path": "documents/supplementary/Aura_of_Intelligence_Version_7_July_2023.pdf",
+        "title": "Aura of Intelligence, Version 7, July 2023"
+      },
+      "type": "builds_on",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/UNGA81-Luke-Hayes/blob/main/data/visual-direction.md",
+      "locator": "Sources read for this revision; What the reading changes",
+      "excerpt": "especially pages 4-9 and 19-24: mobile and wearable interfaces, personal interaction preferences, the underlying programming structure and contextual learning.",
+      "summary": "July 2023 Aura source supplies wearable interfaces, interaction preferences, geometry and contextual learning.",
+      "identityNote": "The visual-direction note says the Aura July 2023 file was read locally and was not then added to this repository. The later Open Record occurrence matches the named work; consulted-file byte identity is unverified."
+    },
+    {
+      "source": {
+        "repo": "aura-whole-of-life",
+        "path": "documents/Aura_of_Intelligence_Adaptive_Whole_of_Life_Support.docx",
+        "title": "Aura of Intelligence for Adaptive Whole of Life Support"
+      },
+      "target": {
+        "repo": "Anglican-Diocese-82-Claytons-Amity",
+        "path": "documents/82-Claytons-Road-Anglican-Partnership-Proposal.pdf",
+        "title": "82 Claytons Road Anglican Partnership Proposal"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-whole-of-life/blob/main/sources.html#source-p-278",
+      "locator": "Original source paragraph 278, P1",
+      "excerpt": "Luke Nathan Hayes, 22 September 2026. Project proposal, 11 pages. Memory palaces and care continuity, pages 6 to 7; reciprocity, learning and the Olympics horizon, pages 8 to 10. Partnership invitations remain proposals.",
+      "summary": "Cites memory palaces and care continuity, pages 6–7, and reciprocity, learning and the Olympic horizon, pages 8–10.",
+      "referenceNumber": "P1",
+      "identityNote": "Source names 22 September 2026 and 11 pages; published matching-title original is verified. Exact consulted-copy bytes were not independently matched."
+    },
+    {
+      "source": {
+        "repo": "aura-whole-of-life",
+        "path": "documents/Aura_of_Intelligence_Adaptive_Whole_of_Life_Support.docx",
+        "title": "Aura of Intelligence for Adaptive Whole of Life Support"
+      },
+      "target": {
+        "title": "Verse Box Trial Proposal, 19 October 2026"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-whole-of-life/blob/main/sources.html#source-p-280",
+      "locator": "Original source paragraph 280, P2",
+      "excerpt": "Luke Nathan Hayes, 19 October 2026. Trial proposal and public introduction. Personal information, accessible interfaces, memory collections and continuing support.",
+      "summary": "Cites the trial proposal for personal information, accessible interfaces, memory collections and continuing support.",
+      "referenceNumber": "P2",
+      "identityNote": "Reference does not establish which original or corrected proposal edition was consulted. The exact PDF occurrence remains unresolved."
+    },
+    {
+      "source": {
+        "repo": "aura-whole-of-life",
+        "path": "documents/Aura_of_Intelligence_Adaptive_Whole_of_Life_Support.docx",
+        "title": "Aura of Intelligence for Adaptive Whole of Life Support"
+      },
+      "target": {
+        "repo": "aura-verse-box",
+        "path": "personal-aura.html",
+        "title": "Verse Box: Personal Aura"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-whole-of-life/blob/main/sources.html#source-p-279",
+      "locator": "Original source paragraph 279, P2",
+      "excerpt": "P2  Verse Box Trial Proposal and Personal Aura (opens in a new tab)",
+      "summary": "Directly links the Personal Aura web introduction alongside the trial proposal.",
+      "referenceNumber": "P2",
+      "identityNote": "Exact hyperlink retained in original source paragraph 279; historical page revision unpinned."
+    },
+    {
+      "source": {
+        "repo": "aura-whole-of-life",
+        "path": "documents/Aura_of_Intelligence_Adaptive_Whole_of_Life_Support.docx",
+        "title": "Aura of Intelligence for Adaptive Whole of Life Support"
+      },
+      "target": {
+        "repo": "open-record-luke-nathan-hayes",
+        "path": "documents/supplementary/Clinical_Research_Path_for_Aura_of_Dementia_First_Draft.pdf",
+        "title": "Clinical Research Path for Aura of Dementia, first draft"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-whole-of-life/blob/main/sources.html#source-p-282",
+      "locator": "Original source paragraph 282, P3",
+      "excerpt": "First draft, 28 pages. Planned clinical governance, medical software development, ethics and staged studies. The regulatory framing here draws on current official guidance; the draft records a plan rather than evidence of approvals.",
+      "summary": "Cites the first draft for planned clinical governance, medical software, ethics and staged studies.",
+      "referenceNumber": "P3",
+      "identityNote": "Reference describes first draft, 28 pages; matching repository original verified. It records a plan, not approvals."
+    },
+    {
+      "source": {
+        "repo": "aura-whole-of-life",
+        "path": "documents/Aura_of_Intelligence_Adaptive_Whole_of_Life_Support.docx",
+        "title": "Aura of Intelligence for Adaptive Whole of Life Support"
+      },
+      "target": {
+        "repo": "aura-genesis-geode-atlas",
+        "path": "documents/Aura_Genesis_Protocol_Game_Design_Document_V2.pdf",
+        "title": "Aura Genesis Protocol Game Design Document, Edition 2"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-whole-of-life/blob/main/sources.html#source-p-284",
+      "locator": "Original source paragraph 284, P4",
+      "excerpt": "Luke Nathan Hayes, edition 2, 13 October 2026. Design document, 40 pages. Minimum viable self, pages 4 to 5 and 8; adult session structure, recording and Truth Engine; personal model development, page 27.",
+      "summary": "Cites minimum viable self on pages 4–5 and 8, adult session structure, recording, Truth Engine, and personal-model development on page 27.",
+      "referenceNumber": "P4",
+      "identityNote": "Reference specifies Edition 2, 13 October 2026, 40 pages; selected occurrence matches those identifiers. Consulted-copy byte identity not independently established."
+    },
+    {
+      "source": {
+        "repo": "aura-whole-of-life",
+        "path": "documents/Aura_of_Intelligence_Adaptive_Whole_of_Life_Support.docx",
+        "title": "Aura of Intelligence for Adaptive Whole of Life Support"
+      },
+      "target": {
+        "repo": "australian-law-2012-lukes-relevance",
+        "path": "pages/your-relevance.html",
+        "title": "Australian Law 2012: Your Relevance"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-whole-of-life/blob/main/sources.html#source-p-285",
+      "locator": "Original source paragraph 285, P5",
+      "excerpt": "P5  Australian Law 2012 and Your Relevance (opens in a new tab)",
+      "summary": "Cites relevance questions and contextual legal learning.",
+      "referenceNumber": "P5",
+      "identityNote": "Exact source hyperlink; repository path verified."
+    },
+    {
+      "source": {
+        "repo": "aura-whole-of-life",
+        "path": "documents/Aura_of_Intelligence_Adaptive_Whole_of_Life_Support.docx",
+        "title": "Aura of Intelligence for Adaptive Whole of Life Support"
+      },
+      "target": {
+        "repo": "mutual-futures",
+        "path": "index.html",
+        "title": "Mutual Futures public proposal"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-whole-of-life/blob/main/sources.html#source-p-288",
+      "locator": "Original source paragraph 288, P6",
+      "excerpt": "Mutual Futures public proposal, September 2026 C-Hour plan and current non-monetary reciprocity definition. Proposed contribution, succession, learning and Intermittent Retirement. Healthy De-Slop co-operative proposal: github.com/auraofintelligence/Oceania-healthy-de-slop-co-ops.",
+      "summary": "Cites the public proposal for contribution, succession, learning and Intermittent Retirement.",
+      "referenceNumber": "P6",
+      "identityNote": "Exact public root hyperlink; historical text version consulted in October is unpinned."
+    },
+    {
+      "source": {
+        "repo": "aura-whole-of-life",
+        "path": "documents/Aura_of_Intelligence_Adaptive_Whole_of_Life_Support.docx",
+        "title": "Aura of Intelligence for Adaptive Whole of Life Support"
+      },
+      "target": {
+        "repo": "open-record-luke-nathan-hayes",
+        "path": "documents/originals/C-Hour-Joyful-Responsible-Abundance-Plan.pdf",
+        "title": "C-Hour Joyful Responsible Abundance Plan, planning edition 5"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-whole-of-life/blob/main/sources.html#source-p-288",
+      "locator": "Original source paragraph 288, P6",
+      "excerpt": "Mutual Futures public proposal, September 2026 C-Hour plan and current non-monetary reciprocity definition. Proposed contribution, succession, learning and Intermittent Retirement. Healthy De-Slop co-operative proposal: github.com/auraofintelligence/Oceania-healthy-de-slop-co-ops.",
+      "summary": "Cites September 2026 C-Hour planning and the current nonmonetary reciprocity definition.",
+      "referenceNumber": "P6",
+      "identityNote": "Reference only says September 2026 C-Hour plan. Planning edition 5 dated 23 September 2026 is a plausible matching published occurrence; exact consulted edition has not been pinned."
+    },
+    {
+      "source": {
+        "repo": "aura-whole-of-life",
+        "path": "documents/Aura_of_Intelligence_Adaptive_Whole_of_Life_Support.docx",
+        "title": "Aura of Intelligence for Adaptive Whole of Life Support"
+      },
+      "target": {
+        "repo": "open-record-luke-nathan-hayes",
+        "path": "documents/supplementary/Aura_of_Intelligence_Version_7_July_2023.pdf",
+        "title": "Aura of Intelligence Version 7, July 2023"
+      },
+      "type": "builds_on",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-whole-of-life/blob/main/sources.html#source-p-290",
+      "locator": "Original source paragraph 290, P7",
+      "excerpt": "Public project repository reviewed 25 October 2026. Version7 Aura of Intelligence 2023 July and Blend Aura to Unity design documents also inform the wider vision; historical designs do not establish completed clinical functions.",
+      "summary": "The original reference expressly says the July 2023 document informs the wider vision.",
+      "referenceNumber": "P7",
+      "identityNote": "Source names the work directly; published matching-title occurrence verified, exact consulted-copy bytes unverified."
+    },
+    {
+      "source": {
+        "repo": "aura-whole-of-life",
+        "path": "documents/Aura_of_Intelligence_Adaptive_Whole_of_Life_Support.docx",
+        "title": "Aura of Intelligence for Adaptive Whole of Life Support"
+      },
+      "target": {
+        "repo": "open-record-luke-nathan-hayes",
+        "path": "documents/originals/Blend Aura to Unity.pdf",
+        "title": "Blend Aura to Unity"
+      },
+      "type": "builds_on",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-whole-of-life/blob/main/sources.html#source-p-290",
+      "locator": "Original source paragraph 290, P7",
+      "excerpt": "Public project repository reviewed 25 October 2026. Version7 Aura of Intelligence 2023 July and Blend Aura to Unity design documents also inform the wider vision; historical designs do not establish completed clinical functions.",
+      "summary": "The original reference expressly says the Blend Aura to Unity design document informs the wider vision.",
+      "referenceNumber": "P7",
+      "identityNote": "Source does not specify format or edition. PDF occurrence is verified but exact consultation identity is unresolved."
+    },
+    {
+      "source": {
+        "repo": "aura-whole-of-life",
+        "path": "documents/Aura_of_Intelligence_Adaptive_Whole_of_Life_Support.docx",
+        "title": "Aura of Intelligence for Adaptive Whole of Life Support"
+      },
+      "target": {
+        "repo": "aura-matrix-studio",
+        "path": "README.md",
+        "title": "Aura Matrix Studio README"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-whole-of-life/blob/main/sources.html#source-p-292",
+      "locator": "Original source paragraph 292, P8",
+      "excerpt": "Repository README and DEVELOPMENT-PLAN reviewed 25 October 2026; README checked again 27 October. Working browser features and documented limits in security, integration, autonomous agents and later development.",
+      "summary": "Cites the README's working browser features and documented integration, security, agent and later-development limits.",
+      "referenceNumber": "P8",
+      "identityNote": "Original source says README reviewed 25 October and rechecked 27 October 2026. Current path verified; the exact historical revision consulted is not pinned."
+    },
+    {
+      "source": {
+        "repo": "aura-whole-of-life",
+        "path": "documents/Aura_of_Intelligence_Adaptive_Whole_of_Life_Support.docx",
+        "title": "Aura of Intelligence for Adaptive Whole of Life Support"
+      },
+      "target": {
+        "repo": "aura-matrix-studio",
+        "path": "DEVELOPMENT-PLAN.md",
+        "title": "Aura Matrix Studio Development Plan"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-whole-of-life/blob/main/sources.html#source-p-292",
+      "locator": "Original source paragraph 292, P8",
+      "excerpt": "Repository README and DEVELOPMENT-PLAN reviewed 25 October 2026; README checked again 27 October. Working browser features and documented limits in security, integration, autonomous agents and later development.",
+      "summary": "Cites the development plan to distinguish working browser features from future implementation.",
+      "referenceNumber": "P8",
+      "identityNote": "Original source says DEVELOPMENT-PLAN reviewed 25 October 2026. Filename verified in current tree; exact historical revision unpinned."
+    },
+    {
+      "source": {
+        "repo": "aura-whole-of-life",
+        "path": "documents/Aura_of_Intelligence_Adaptive_Whole_of_Life_Support.docx",
+        "title": "Aura of Intelligence for Adaptive Whole of Life Support"
+      },
+      "target": {
+        "title": "Longevity and Self Healing Optimisation"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-whole-of-life/blob/main/sources.html#source-p-294",
+      "locator": "Original source paragraph 294, P9",
+      "excerpt": "Research notes, 11 pages. Adult wellbeing and HBOT ideas include exploratory hypotheses. Medical evidence statements in this overview draw on the clinical guidance and research listed below.",
+      "summary": "Cites eleven-page research notes for adult wellbeing and HBOT ideas.",
+      "referenceNumber": "P9",
+      "identityNote": "The exact eleven-page original has not been located. Similarly named longer Aura-to-Macro or Aura-to-Longevity documents are not substituted."
+    },
+    {
+      "source": {
+        "repo": "aura-genesis-geode-atlas",
+        "path": "index.html",
+        "title": "Aura Genesis Protocol: editorial web introduction"
+      },
+      "target": {
+        "repo": "aura-genesis-geode-atlas",
+        "path": "documents/Aura_Genesis_Geode_Development_Edition_3.pdf",
+        "title": "Aura Genesis Geode Development: Edition 3"
+      },
+      "type": "editorial_summary_of",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-genesis-geode-atlas/blob/main/content/pages.mjs",
+      "locator": "p('index') sources array: Geode pages 1–2 and 7–8",
+      "excerpt": "Editorial summaries of the supplied design documents.",
+      "summary": "The website's editorial introduction explicitly points to Aura Genesis Geode Development: Edition 3 in its page-level sources. This is a transformation into web narrative, not evidence that the original PDFs were written from each other.",
+      "referenceNumber": "geode",
+      "identityNote": "Exact locally preserved PDF path is declared in content/documents.json; original PDF bytes retained."
+    },
+    {
+      "source": {
+        "repo": "aura-genesis-geode-atlas",
+        "path": "index.html",
+        "title": "Aura Genesis Protocol: editorial web introduction"
+      },
+      "target": {
+        "repo": "aura-genesis-geode-atlas",
+        "path": "documents/Aura_Teacher_Training_60_Days.pdf",
+        "title": "Aura Teacher Training: 60 Days"
+      },
+      "type": "editorial_summary_of",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-genesis-geode-atlas/blob/main/content/pages.mjs",
+      "locator": "p('index') sources array: Teacher pages 1–60 and 17",
+      "excerpt": "Editorial summaries of the supplied design documents.",
+      "summary": "The website's editorial introduction explicitly points to Aura Teacher Training: 60 Days in its page-level sources. This is a transformation into web narrative, not evidence that the original PDFs were written from each other.",
+      "referenceNumber": "teacher",
+      "identityNote": "Exact locally preserved PDF path is declared in content/documents.json; original PDF bytes retained."
+    },
+    {
+      "source": {
+        "repo": "aura-genesis-geode-atlas",
+        "path": "index.html",
+        "title": "Aura Genesis Protocol: editorial web introduction"
+      },
+      "target": {
+        "repo": "aura-genesis-geode-atlas",
+        "path": "documents/Aura_Genesis_Protocol_Game_Design_Document_V2.pdf",
+        "title": "Aura Genesis Protocol: Edition 2"
+      },
+      "type": "editorial_summary_of",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-genesis-geode-atlas/blob/main/content/pages.mjs",
+      "locator": "p('index') sources array: Protocol pages 1–4, 12–13 and 32",
+      "excerpt": "Editorial summaries of the supplied design documents.",
+      "summary": "The website's editorial introduction explicitly points to Aura Genesis Protocol: Edition 2 in its page-level sources. This is a transformation into web narrative, not evidence that the original PDFs were written from each other.",
+      "referenceNumber": "protocol",
+      "identityNote": "Exact locally preserved PDF path is declared in content/documents.json; original PDF bytes retained."
+    },
+    {
+      "source": {
+        "repo": "aura-verse-box",
+        "path": "documents/Verse_Box_Trial_Proposal_Version_1_Corrected.pdf",
+        "title": "Verse Box: Trial Proposal, Version 1, corrected public copy"
+      },
+      "target": {
+        "repo": "open-record-luke-nathan-hayes",
+        "path": "documents/historical/ichooseinfinity/pages/20140511061053-verse-box.html",
+        "title": "Verse Box | I Choose Infinity, archived 11 May 2014"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-verse-box/blob/main/content/bibliography.json",
+      "locator": "Reference 12, proposal page 25; archived webpage snapshot 20140511061053",
+      "excerpt": "Verse Box. iChooseInfinity. Archived webpage snapshot dated 11 May 2014.",
+      "summary": "The 2026 proposal explicitly cites Luke's earlier Verse Box webpage. The archived page describes a booth for voice/body interaction, participant information ownership and community conversation.",
+      "referenceNumber": "12",
+      "identityNote": "The bibliography links https://web.archive.org/web/20140511061053/http://ichooseinfinity.com/verse-box/. Open Record retains the matching timestamped HTML and extracted text. The archive timestamp dates the captured page, not its original creation."
+    }
+  ],
+  "unresolved": [
+    {
+      "source": {
+        "repo": "aura-verse-box",
+        "path": "documents/Verse_Box_Trial_Proposal_Version_1_Corrected.pdf",
+        "title": "Verse Box: Trial Proposal, Version 1, corrected public copy"
+      },
+      "title": "Aura OZ: The Aura Operating Zeitgeist",
+      "reason": "The proposal cites Aura OZ miniPitch June1_2018(1).pptx; available alternate is documents/Aura_OZ_Mini_Pitch_June_2018_Alternate_PDF.pdf. A 14-page PDF with matching Aura OZ / Aura Operating Zeitgeist title and June1_2018 filename. The cited 14-slide PPTX was not found; PDF-to-PPTX content identity is unverified.",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-verse-box/blob/main/content/documents.json"
+    },
+    {
+      "source": {
+        "repo": "aura-verse-box",
+        "path": "documents/Verse_Box_Trial_Proposal_Version_1_Corrected.pdf",
+        "title": "Verse Box: Trial Proposal, Version 1, corrected public copy"
+      },
+      "title": "Virtual Cloning and Aura Creation: How to Build an Intelligent Aura & a Digital Version of Your Self",
+      "reason": "The proposal cites AuraOZ - AGi 14 day Full Time Learning Progression and Thought Experiment(1).pdf; available alternate is documents/Virtual_Cloning_Aura_Creation_Learning_Progression_Alternate_DOCX.docx. Title, author and learning-progression subtitle agree. Cited 15-page PDF was not found. Available DOCX metadata reports 14 pages; format and pagination differ, and edition equivalence is unverified.",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-verse-box/blob/main/content/documents.json"
+    },
+    {
+      "source": {
+        "repo": "aura-teacher-training",
+        "path": "documents/Aura_Teacher_Training_60_Days.pdf",
+        "title": "Aura Teacher Training: 60 Days"
+      },
+      "title": "Aura Onboarding",
+      "reason": "The course names this source explicitly, but a precise original repository occurrence and edition have not yet been resolved.",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-teacher-training/blob/main/sources.html#lineage"
+    },
+    {
+      "source": {
+        "repo": "aura-teacher-training",
+        "path": "documents/Aura_Teacher_Training_60_Days.pdf",
+        "title": "Aura Teacher Training: 60 Days"
+      },
+      "title": "AuraOZ Learning Progression and Thought Experiment 2017",
+      "reason": "The course names this source explicitly, but a precise original repository occurrence and edition have not yet been resolved.",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-teacher-training/blob/main/sources.html#lineage"
+    },
+    {
+      "source": {
+        "repo": "aura-teacher-training",
+        "path": "documents/Aura_Teacher_Training_60_Days.pdf",
+        "title": "Aura Teacher Training: 60 Days"
+      },
+      "title": "Intern Curriculum",
+      "reason": "The course names this source explicitly, but a precise original repository occurrence and edition have not yet been resolved.",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-teacher-training/blob/main/sources.html#lineage"
+    },
+    {
+      "source": {
+        "repo": "aura-teacher-training",
+        "path": "documents/Aura_Teacher_Training_60_Days.pdf",
+        "title": "Aura Teacher Training: 60 Days"
+      },
+      "title": "A Fair Go in the Age of Superintelligence Complete, 11 October 2026",
+      "reason": "The course names this source explicitly, but a precise original repository occurrence and edition have not yet been resolved.",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-teacher-training/blob/main/sources.html#lineage"
+    },
+    {
+      "source": {
+        "repo": "aura-child-services",
+        "path": "documents/Aura_Genesis_Children_and_Teens_Australian_Care.docx",
+        "title": "Aura Genesis for Children and Young People in Australian Care"
+      },
+      "title": "Australian Legal Engine repository documentation",
+      "reason": "P6 continued (paragraphs 270–272) explicitly cites repository documentation on parsing, retrieval and citations, but does not identify an individual source filename or revision. Do not turn the entire repository into an invented document parent.",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-child-services/blob/main/content/source.json"
+    },
+    {
+      "source": {
+        "repo": "UNGA81-Luke-Hayes",
+        "path": "documents/UNGA81_Joyful_Responsible_Abundance_Refined.pdf",
+        "title": "A fair go in the age of intelligence: An invitation to build Joyful Responsible Abundance"
+      },
+      "title": "Strange but True: Tech, art and ideas that'll help",
+      "reason": "Original reference 20 identifies connected project work, but does not pin an individual input document or edition. The later web reference register may link newer project pages; those links must not be substituted as proven source documents of the original contribution.",
+      "evidenceUrl": "https://github.com/auraofintelligence/UNGA81-Luke-Hayes/blob/main/data/source-transcript.txt"
+    },
+    {
+      "source": {
+        "repo": "UNGA81-Luke-Hayes",
+        "path": "documents/UNGA81_Joyful_Responsible_Abundance_Refined.pdf",
+        "title": "A fair go in the age of intelligence: An invitation to build Joyful Responsible Abundance"
+      },
+      "title": "Mutual Futures",
+      "reason": "Original reference 21 identifies connected project work, but does not pin an individual input document or edition. The later web reference register may link newer project pages; those links must not be substituted as proven source documents of the original contribution.",
+      "evidenceUrl": "https://github.com/auraofintelligence/UNGA81-Luke-Hayes/blob/main/data/source-transcript.txt"
+    },
+    {
+      "source": {
+        "repo": "UNGA81-Luke-Hayes",
+        "path": "documents/UNGA81_Joyful_Responsible_Abundance_Refined.pdf",
+        "title": "A fair go in the age of intelligence: An invitation to build Joyful Responsible Abundance"
+      },
+      "title": "Try Everything Once! Ready SET Co-op",
+      "reason": "Original reference 22 identifies connected project work, but does not pin an individual input document or edition. The later web reference register may link newer project pages; those links must not be substituted as proven source documents of the original contribution.",
+      "evidenceUrl": "https://github.com/auraofintelligence/UNGA81-Luke-Hayes/blob/main/data/source-transcript.txt"
+    },
+    {
+      "source": {
+        "repo": "UNGA81-Luke-Hayes",
+        "path": "documents/UNGA81_Joyful_Responsible_Abundance_Refined.pdf",
+        "title": "A fair go in the age of intelligence: An invitation to build Joyful Responsible Abundance"
+      },
+      "title": "Time, intelligence and adequate income",
+      "reason": "Original reference 23 identifies connected project work, but does not pin an individual input document or edition. The later web reference register may link newer project pages; those links must not be substituted as proven source documents of the original contribution.",
+      "evidenceUrl": "https://github.com/auraofintelligence/UNGA81-Luke-Hayes/blob/main/data/source-transcript.txt"
+    },
+    {
+      "source": {
+        "repo": "UNGA81-Luke-Hayes",
+        "path": "documents/UNGA81_Joyful_Responsible_Abundance_Refined.pdf",
+        "title": "A fair go in the age of intelligence: An invitation to build Joyful Responsible Abundance"
+      },
+      "title": "De-Slop and Aura Geode",
+      "reason": "Original reference 24 identifies connected project work, but does not pin an individual input document or edition. The later web reference register may link newer project pages; those links must not be substituted as proven source documents of the original contribution.",
+      "evidenceUrl": "https://github.com/auraofintelligence/UNGA81-Luke-Hayes/blob/main/data/source-transcript.txt"
+    },
+    {
+      "source": {
+        "repo": "UNGA81-Luke-Hayes",
+        "path": "documents/UNGA81_Joyful_Responsible_Abundance_Refined.pdf",
+        "title": "A fair go in the age of intelligence: An invitation to build Joyful Responsible Abundance"
+      },
+      "title": "Australian law and legal tools",
+      "reason": "Original reference 25 identifies connected project work, but does not pin an individual input document or edition. The later web reference register may link newer project pages; those links must not be substituted as proven source documents of the original contribution.",
+      "evidenceUrl": "https://github.com/auraofintelligence/UNGA81-Luke-Hayes/blob/main/data/source-transcript.txt"
+    },
+    {
+      "source": {
+        "repo": "UNGA81-Luke-Hayes",
+        "path": "documents/UNGA81_Joyful_Responsible_Abundance_Refined.pdf",
+        "title": "A fair go in the age of intelligence: An invitation to build Joyful Responsible Abundance"
+      },
+      "title": "Aura of Intelligence and Aura Genesis",
+      "reason": "Original reference 26 identifies connected project work, but does not pin an individual input document or edition. The later web reference register may link newer project pages; those links must not be substituted as proven source documents of the original contribution.",
+      "evidenceUrl": "https://github.com/auraofintelligence/UNGA81-Luke-Hayes/blob/main/data/source-transcript.txt"
+    },
+    {
+      "source": {
+        "repo": "UNGA81-Luke-Hayes",
+        "path": "documents/UNGA81_Joyful_Responsible_Abundance_Refined.pdf",
+        "title": "A fair go in the age of intelligence: An invitation to build Joyful Responsible Abundance"
+      },
+      "title": "P4A",
+      "reason": "Original reference 27 identifies connected project work, but does not pin an individual input document or edition. The later web reference register may link newer project pages; those links must not be substituted as proven source documents of the original contribution.",
+      "evidenceUrl": "https://github.com/auraofintelligence/UNGA81-Luke-Hayes/blob/main/data/source-transcript.txt"
+    },
+    {
+      "source": {
+        "repo": "UNGA81-Luke-Hayes",
+        "path": "documents/UNGA81_Joyful_Responsible_Abundance_Refined.pdf",
+        "title": "A fair go in the age of intelligence: An invitation to build Joyful Responsible Abundance"
+      },
+      "title": "The Braided Economy and C-Hours",
+      "reason": "Original reference 28 identifies connected project work, but does not pin an individual input document or edition. The later web reference register may link newer project pages; those links must not be substituted as proven source documents of the original contribution.",
+      "evidenceUrl": "https://github.com/auraofintelligence/UNGA81-Luke-Hayes/blob/main/data/source-transcript.txt"
+    },
+    {
+      "source": {
+        "repo": "UNGA81-Luke-Hayes",
+        "path": "documents/UNGA81_Joyful_Responsible_Abundance_Refined.pdf",
+        "title": "A fair go in the age of intelligence: An invitation to build Joyful Responsible Abundance"
+      },
+      "title": "GAJRA Earth",
+      "reason": "Original reference 29 identifies connected project work, but does not pin an individual input document or edition. The later web reference register may link newer project pages; those links must not be substituted as proven source documents of the original contribution.",
+      "evidenceUrl": "https://github.com/auraofintelligence/UNGA81-Luke-Hayes/blob/main/data/source-transcript.txt"
+    },
+    {
+      "source": {
+        "repo": "aura-whole-of-life",
+        "path": "documents/Aura_of_Intelligence_Adaptive_Whole_of_Life_Support.docx",
+        "title": "Aura of Intelligence for Adaptive Whole of Life Support"
+      },
+      "title": "Verse Box Trial Proposal, 19 October 2026",
+      "reason": "Reference does not establish which original or corrected proposal edition was consulted. The exact PDF occurrence remains unresolved.",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-whole-of-life/blob/main/sources.html#source-p-280"
+    },
+    {
+      "source": {
+        "repo": "aura-whole-of-life",
+        "path": "documents/Aura_of_Intelligence_Adaptive_Whole_of_Life_Support.docx",
+        "title": "Aura of Intelligence for Adaptive Whole of Life Support"
+      },
+      "title": "Longevity and Self Healing Optimisation",
+      "reason": "The exact eleven-page original has not been located. Similarly named longer Aura-to-Macro or Aura-to-Longevity documents are not substituted.",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-whole-of-life/blob/main/sources.html#source-p-294"
+    }
+  ],
+  "stories": [
+    {
+      "title": "The sixty-day course names its own document ancestry",
+      "source": {
+        "repo": "aura-teacher-training",
+        "path": "documents/Aura_Teacher_Training_60_Days.pdf",
+        "title": "Aura Teacher Training: 60 Days"
+      },
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-teacher-training/blob/main/content/original-days.json",
+      "locator": "Day 1, source-lineage paragraph; Day 57, source-lineage paragraph",
+      "summary": "The course explicitly traces the 2017 AuraOZ reflective sequence, earlier retreat and teacher programmes, the 2023–2024 XR/agent archives, and September–October 2026 alignment and civic material into the sixty-day programme. These are author-stated source relationships, not similarity-based guesses.",
+      "excerpt": "The source lineage is made readable within the pack. The 2017 AuraOZ file contributes the reflective architecture and learning sequence. The 2023-2024 exported XR and agent archives contribute addresses, sequences, functions and observers. September and October 2026 work contributes curren"
+    },
+    {
+      "title": "The child-care proposal explains how it brings earlier proposals together",
+      "source": {
+        "repo": "aura-child-services",
+        "path": "documents/Aura_Genesis_Children_and_Teens_Australian_Care.docx",
+        "title": "Aura Genesis for Children and Young People in Australian Care"
+      },
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-child-services/blob/main/content/source.json",
+      "locator": "Paragraphs 253–281, Project reading and development sources; narrative citations P1–P9",
+      "summary": "The source distinguishes author project papers P1–P9 from independent guidance S1–S15. It names each internal input, explains its contribution and adapts adult designs around childhood and transition to adult life. Later author clarification supersedes older monetary or token wording.",
+      "excerpt": "The references below distinguish the Aura proposals from the independent guidance used for Australian care, privacy, education and research. The preceding narrative brings the proposals together around childhood and the transition into adult life. Suggested benefits remain questions for practical evaluation."
+    },
+    {
+      "title": "UNGA81 distinguishes combined themes from later source additions",
+      "source": {
+        "repo": "UNGA81-Luke-Hayes",
+        "path": "documents/UNGA81_Joyful_Responsible_Abundance_Refined.pdf",
+        "title": "A fair go in the age of intelligence: An invitation to build Joyful Responsible Abundance"
+      },
+      "evidenceUrl": "https://github.com/auraofintelligence/UNGA81-Luke-Hayes/blob/main/data/source-transcript.txt",
+      "locator": "Connected public work and References, PDF pages 7–8",
+      "summary": "The source expressly says it draws together themes from AUKUS, Veitacini and BE LAU, plus several named projects. Those three paper relationships can be represented now. Project-only references remain unresolved at individual-document level. References 32 and 33 belong to the web edition and must not be retroactively attributed to the PDF."
+    },
+    {
+      "title": "Whole-of-life support gives each earlier document a distinct job",
+      "source": {
+        "repo": "aura-whole-of-life",
+        "path": "documents/Aura_of_Intelligence_Adaptive_Whole_of_Life_Support.docx",
+        "title": "Aura of Intelligence for Adaptive Whole of Life Support"
+      },
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-whole-of-life/blob/main/sources.html#source-p-275",
+      "locator": "Original source paragraphs 275–294, P1–P9",
+      "summary": "Its internal references identify memory and continuity from Claytons Road, everyday support from Verse Box, clinical planning from the dementia draft, adult protocol design, legal learning, reciprocity and succession, older Aura architecture, and current prototype documentation. These differ from independent medical and official guidance listed separately."
+    },
+    {
+      "title": "Three design documents feed one web edition",
+      "source": {
+        "repo": "aura-genesis-geode-atlas",
+        "path": "index.html",
+        "title": "Aura Genesis Protocol: editorial web introduction"
+      },
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-genesis-geode-atlas/blob/main/content/pages.mjs",
+      "locator": "Homepage source-page array and About editorial-method definition",
+      "summary": "The Atlas explicitly combines the Genesis protocol, Geode development design and sixty-day teacher course in editorial chapters with page-specific source pointers. The underlying documents remain distinct."
+    },
+    {
+      "title": "A 2014 public concept returns as a cited source in 2026",
+      "source": {
+        "repo": "aura-verse-box",
+        "path": "documents/Verse_Box_Trial_Proposal_Version_1_Corrected.pdf",
+        "title": "Verse Box: Trial Proposal, Version 1, corrected public copy"
+      },
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-verse-box/blob/main/content/bibliography.json",
+      "locator": "Reference 12",
+      "summary": "The corrected Verse Box proposal cites a precisely timestamped 2014 iChooseInfinity webpage. Open Record preserves a matching local archive of that page. This is a documented historical reference, not an assumption based on the shared title."
+    }
+  ],
+  "scope": "Internal references among Luke Nathan Hayes / Aura of Intelligence documents. Independent institutional and research references are background and excluded from these relationship edges. Source JSON, extracted transcripts and source-preserving HTML are evidence layers; binary originals were not independently re-extracted during this pass. readComplete describes retrieval completeness of each evidence-layer file. Only internal source/citation passages were the target of this review; it does not assert independent binary parsing or verification of every substantive claim.",
+  "dateNote": "Dates stated inside a document and its provenance register are distinct from Git commit dates and binary metadata dates.",
+  "statedDates": [
+    {
+      "repo": "aura-child-services",
+      "path": "documents/Aura_Genesis_Children_and_Teens_Australian_Care.docx",
+      "statedDate": "2026-10-25",
+      "kind": "document author/date line",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-child-services/blob/main/content/source.json",
+      "locator": "Paragraph 3",
+      "note": "Separate from first Git path commit on 28 October 2026."
+    },
+    {
+      "repo": "aura-whole-of-life",
+      "path": "documents/Aura_of_Intelligence_Adaptive_Whole_of_Life_Support.docx",
+      "statedDate": "2026-10-27",
+      "kind": "document source_date",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-whole-of-life/blob/main/data/source-register.json",
+      "locator": "source_date",
+      "note": "Separate from first Git path commit on 28 October 2026."
+    },
+    {
+      "repo": "aura-teacher-training",
+      "path": "documents/Aura_Teacher_Training_60_Days.pdf",
+      "statedDate": "2026-10-14",
+      "kind": "document edition date",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-teacher-training/blob/main/content/source-register.json",
+      "locator": "edition",
+      "note": "Web expansion date is separately 28 October 2026."
+    },
+    {
+      "repo": "aura-verse-box",
+      "path": "documents/Verse_Box_Trial_Proposal_Version_1_Corrected.pdf",
+      "statedDate": "2026-10-20",
+      "kind": "corrected public edition date",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-verse-box/blob/main/content/documents.json",
+      "locator": "documents[id=proposal].edition and editorialCorrections",
+      "note": "Original Version 1 is dated 19 October 2026. Correction removes a withdrawn reference and renumbers the historical webpage reference."
+    },
+    {
+      "repo": "UNGA81-Luke-Hayes",
+      "path": "documents/UNGA81_Joyful_Responsible_Abundance_Refined.pdf",
+      "statedDate": "2026-09-22",
+      "kind": "replacement edition update",
+      "evidenceUrl": "https://github.com/auraofintelligence/UNGA81-Luke-Hayes/blob/main/data/document-provenance.json",
+      "locator": "main_contribution.updated",
+      "note": "September 2026 contribution; this is the New Reference Links edition. Body wording unchanged after layout normalisation."
+    },
+    {
+      "repo": "UNGA81-Luke-Hayes",
+      "path": "documents/AUKUS_Public_Inquiry_Submission_Luke_Nathan_Hayes_2026.docx",
+      "statedDate": "2026-08-24",
+      "kind": "document stated submission date",
+      "evidenceUrl": "https://github.com/auraofintelligence/UNGA81-Luke-Hayes/blob/main/data/document-provenance.json",
+      "locator": "documents[reference=17].document_date",
+      "note": "Internal core dates retain a template timestamp and are explicitly not evidence of the submission date."
+    },
+    {
+      "repo": "UNGA81-Luke-Hayes",
+      "path": "documents/Ocean_of_Peace_Alliance_Veitacini_Treaty_Submission_Luke_Nathan_Hayes_2026.docx",
+      "statedDate": "2026-08-28T04:23:00Z",
+      "kind": "Word modified metadata reported by earlier provenance register",
+      "evidenceUrl": "https://github.com/auraofintelligence/UNGA81-Luke-Hayes/blob/main/data/document-provenance.json",
+      "locator": "documents[reference=18].word_modified_utc; revision 2",
+      "note": "Historical registered metadata, not newly extracted here and not a creation date."
+    },
+    {
+      "repo": "UNGA81-Luke-Hayes",
+      "path": "documents/BE_LAU_Protopian_Gambit_Pacific_Discussion_Paper_2026.docx",
+      "statedDate": "2026-08-27T12:41:00Z",
+      "kind": "Word modified metadata reported by earlier provenance register",
+      "evidenceUrl": "https://github.com/auraofintelligence/UNGA81-Luke-Hayes/blob/main/data/document-provenance.json",
+      "locator": "documents[reference=19].word_modified_utc; revision 3",
+      "note": "Register records substantive author additions absent from earlier Markdown dated 21 August; this is not a creation date."
+    }
+  ]
+}

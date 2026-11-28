@@ -1,0 +1,1534 @@
+{
+  "records": [
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/supplementary/Aura_of_Intelligence_Version_7_July_2023.pdf",
+      "date": "2023-07",
+      "kind": "filename-declared",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/supplementary/manifest.json",
+      "locator": "documents[id=aura-v7-2023].original_filename; date_and_edition",
+      "excerpt": "July 2023 title; preserved PDF export dated January 2024 in its metadata",
+      "note": "Month precision only. Original filename is Version7 Aura of Intelligence 2023 July (1).pdf. A separate Verse Box register says the cover has no edition statement. This identifies the named edition, not original authorship or file creation."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/supplementary/Aura_of_Intelligence_Version_7_July_2023.pdf",
+      "date": "2024-01",
+      "kind": "metadata-warning",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/supplementary/manifest.json",
+      "locator": "documents[id=aura-v7-2023].date_and_edition and source_context",
+      "excerpt": "Its title identifies Version 7 and July 2023; the preserved export's metadata is dated January 2024. Those are different kinds of dates.",
+      "note": "The January 2024 export metadata date is reported by an earlier source register, not freshly decoded in this evidence pass. Retain it separately from the July 2023 named edition; do not replace either date with the other."
+    },
+    {
+      "repo": "aura-verse-box",
+      "path": "documents/Aura_of_Intelligence_Version_7_July_2023.pdf",
+      "date": "2023-07",
+      "kind": "filename-declared",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-verse-box/blob/main/content/documents.json",
+      "locator": "documents[id=ref-03].edition and exactness.note",
+      "excerpt": "July 2023 / Version 7 is identified by source filename and published source register; no edition statement appears on the cover.",
+      "note": "This register explicitly restricts the date evidence to filename and published register. It does not establish a precise July day or a creation timestamp."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/supplementary/The_Constitutional_Matrix_of_Participation_2014.pdf",
+      "date": "2014-07-15",
+      "kind": "document-stated",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/supplementary/manifest.json",
+      "locator": "documents[id=constitutional-matrix].date_and_edition and source_context",
+      "excerpt": "The statement is dated at Amity on 15 July 2014 and contains earlier material dated December 2013.",
+      "note": "Date is reported by the preserved document register; this pass did not independently parse the original PDF body. The December 2013 material is a distinct component date and must not be applied to the entire July 2014 statement."
+    },
+    {
+      "repo": "Redlands_discovers_Luke_Hayes",
+      "path": "references/files/hayes-constitutional-matrix-of-participation-2014-07-15.pdf",
+      "date": "2014-07-15",
+      "kind": "document-stated",
+      "evidenceUrl": "https://github.com/auraofintelligence/Redlands_discovers_Luke_Hayes/blob/main/references/source-register.json",
+      "locator": "sources[id=hayes-constitutional-matrix].publication_date; citations paragraph 28",
+      "excerpt": "The Constitutional Matrix of Participation is dated 15 July 2014 at Amity, Minjerribah.",
+      "note": "The source register independently identifies the date and preserves the original bytes under SHA-256 422988511a83dbd301aa1374189f72ab8552087a7a3c01c7dcc877704268b932. Earlier December 2013 content is separately noted."
+    },
+    {
+      "repo": "aura-verse-box",
+      "path": "documents/Aura_Operating_Zeitgeist_Whitepaper_2018.docx",
+      "date": "2018-04-06",
+      "kind": "document-stated",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-verse-box/blob/main/content/documents.json",
+      "locator": "documents[id=ref-08].edition and exactness.note",
+      "excerpt": "Version 0.1 | Draft for advisor review | 6 April 2018",
+      "note": "This is the original's stated date as reported by the source register. The register says the stated 6 April date agrees with title and author metadata. Exact original body has not been independently decoded in this evidence pass."
+    },
+    {
+      "repo": "aura-verse-box",
+      "path": "documents/Aura_Operating_Zeitgeist_Whitepaper_2018.docx",
+      "date": "2018-04-07",
+      "kind": "filename-declared",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-verse-box/blob/main/content/documents.json",
+      "locator": "documents[id=ref-08].originalFilename and sourceReference.citedFilename",
+      "excerpt": "Aura Operating Zeitgeist Whitepaper 7April18.docx",
+      "note": "The filename suggests 7 April 2018, one day after the explicitly registered internal date of 6 April. Preserve this separate naming date; prefer the stated edition date for the document-stated layer."
+    },
+    {
+      "repo": "aura-verse-box",
+      "path": "documents/Virtual_Cloning_Aura_Creation_Learning_Progression_Alternate_DOCX.docx",
+      "date": "2017-09-06T05:50:00Z",
+      "kind": "metadata-warning",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-verse-box/blob/main/content/documents.json",
+      "locator": "documents[id=ref-10].edition and exactness; OOXML core.xml created value from original blob e09357ef5b7406dfc16c68dc9df17b52a0d37b97",
+      "excerpt": "Undated learning progression | alternate DOCX format",
+      "note": "The original DOCX core.xml was decoded in the main scan: created 2017-09-06T05:50:00Z, modified 2022-12-11T13:20:00Z. No 2017 date was found in its opening text. Title and fourteen-day sequence support a candidate match to teacher source S04, but not proven edition or byte identity. The cited fifteen-page PDF remains unavailable."
+    },
+    {
+      "repo": "aura-teacher-training",
+      "path": "documents/Aura_Teacher_Training_60_Days.pdf",
+      "date": "2026-10-14",
+      "kind": "document-stated",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-teacher-training/blob/main/content/original-days.json",
+      "locator": "Day 1, first paragraph",
+      "excerpt": "A sixty-day progression | 14 October 2026",
+      "note": "Direct original-text date from the preserved daily-reading extraction. Source register independently records edition 14 October 2026 and separate website_expansion_date 2026-10-28."
+    },
+    {
+      "repo": "aura-child-services",
+      "path": "documents/Aura_Genesis_Children_and_Teens_Australian_Care.docx",
+      "date": "2026-10-25",
+      "kind": "document-stated",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-child-services/blob/main/content/source.json",
+      "locator": "Original paragraph 3",
+      "excerpt": "Luke Nathan Hayes  |  25 October 2026",
+      "note": "Direct author/date line from complete original DOCX extraction. The first repository commit is 28 October 2026 and does not replace this date."
+    },
+    {
+      "repo": "aura-whole-of-life",
+      "path": "documents/Aura_of_Intelligence_Adaptive_Whole_of_Life_Support.docx",
+      "date": "2026-10-27",
+      "kind": "document-stated",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-whole-of-life/blob/main/data/source-register.json",
+      "locator": "source_date",
+      "excerpt": "2026-10-27",
+      "note": "Original document date from provenance register, also displayed with original source in sources.html. Separate from first repository commit on 28 October 2026."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20131216085916-home.html",
+      "date": "2013-12-16T08:59:16Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20131216085916, original_url=http://ichooseinfinity.com:80/]",
+      "excerpt": "I Choose Infinity | Commencing The Next Great Conversation; 16 December 2013 08:59:16 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com:80/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140106050320-community-p-a-f-projects.html",
+      "date": "2014-01-06T05:03:20Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140106050320, original_url=http://ichooseinfinity.com/community/p-a-f-projects/]",
+      "excerpt": "Present and Future Projects | I Choose Infinity; 06 January 2014 05:03:20 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/community/p-a-f-projects/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140106113431-community-about-us.html",
+      "date": "2014-01-06T11:34:31Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140106113431, original_url=http://ichooseinfinity.com/community/about-us/]",
+      "excerpt": "About Us | I Choose Infinity; 06 January 2014 11:34:31 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/community/about-us/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140106113438-community-get-involved.html",
+      "date": "2014-01-06T11:34:38Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140106113438, original_url=http://ichooseinfinity.com/community/get-involved/]",
+      "excerpt": "Get Involved | I Choose Infinity; 06 January 2014 11:34:38 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/community/get-involved/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140106113443-comprehending-infinity.html",
+      "date": "2014-01-06T11:34:43Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140106113443, original_url=http://ichooseinfinity.com/comprehending-infinity/]",
+      "excerpt": "Comprehending Infinity | I Choose Infinity; 06 January 2014 11:34:43 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/comprehending-infinity/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140106113450-daily-observations.html",
+      "date": "2014-01-06T11:34:50Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140106113450, original_url=http://ichooseinfinity.com/daily-observations/]",
+      "excerpt": "Daily Observations | I Choose Infinity; 06 January 2014 11:34:50 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/daily-observations/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140106113502-social-media-feeds.html",
+      "date": "2014-01-06T11:35:02Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140106113502, original_url=http://ichooseinfinity.com/social-media-feeds/]",
+      "excerpt": "Social Media Feeds | I Choose Infinity; 06 January 2014 11:35:02 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/social-media-feeds/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140106113507-stories-of-reality.html",
+      "date": "2014-01-06T11:35:07Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140106113507, original_url=http://ichooseinfinity.com/stories-of-reality/]",
+      "excerpt": "Stories Of Reality | I Choose Infinity; 06 January 2014 11:35:07 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/stories-of-reality/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140106113516-stories-of-reality-selfconscious-perspectives.html",
+      "date": "2014-01-06T11:35:16Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140106113516, original_url=http://ichooseinfinity.com/stories-of-reality/selfconscious-perspectives/]",
+      "excerpt": "SelfConscious Perspectives | I Choose Infinity; 06 January 2014 11:35:16 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/stories-of-reality/selfconscious-perspectives/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140106113521-support-ichooseinfinity.html",
+      "date": "2014-01-06T11:35:21Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140106113521, original_url=http://ichooseinfinity.com/support-ichooseinfinity/]",
+      "excerpt": "Support ichooseinfinity | I Choose Infinity; 06 January 2014 11:35:21 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/support-ichooseinfinity/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140106113726-community.html",
+      "date": "2014-01-06T11:37:26Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140106113726, original_url=http://ichooseinfinity.com/community/]",
+      "excerpt": "Community | I Choose Infinity; 06 January 2014 11:37:26 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/community/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140106115040-event-services.html",
+      "date": "2014-01-06T11:50:40Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140106115040, original_url=http://ichooseinfinity.com/event-services/]",
+      "excerpt": "Event Services | I Choose Infinity; 06 January 2014 11:50:40 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/event-services/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140106115050-event-services-the-infinity-choice.html",
+      "date": "2014-01-06T11:50:50Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140106115050, original_url=http://ichooseinfinity.com/event-services/the-infinity-choice/]",
+      "excerpt": "The Infinity Choice | I Choose Infinity; 06 January 2014 11:50:50 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/event-services/the-infinity-choice/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140106115100-ihatemyjob.html",
+      "date": "2014-01-06T11:51:00Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140106115100, original_url=http://ichooseinfinity.com/ihatemyjob/]",
+      "excerpt": "I Hate My Job | I Choose Infinity; 06 January 2014 11:51:00 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/ihatemyjob/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140106115110-stories-of-reality-subconscious-perspectives.html",
+      "date": "2014-01-06T11:51:10Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140106115110, original_url=http://ichooseinfinity.com/stories-of-reality/subconscious-perspectives/]",
+      "excerpt": "SubConscious Perspectives | I Choose Infinity; 06 January 2014 11:51:10 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/stories-of-reality/subconscious-perspectives/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140106115116-the-conversation-starter-participatory-society.html",
+      "date": "2014-01-06T11:51:16Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140106115116, original_url=http://ichooseinfinity.com/the-conversation-starter/participatory-society/]",
+      "excerpt": "Participatory Society | I Choose Infinity; 06 January 2014 11:51:16 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/the-conversation-starter/participatory-society/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140106115121-the-conversation-starter-universal-law.html",
+      "date": "2014-01-06T11:51:21Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140106115121, original_url=http://ichooseinfinity.com/the-conversation-starter/universal-law/]",
+      "excerpt": "Universal Law | I Choose Infinity; 06 January 2014 11:51:21 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/the-conversation-starter/universal-law/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140106115126-the-conversation-starter-whole-system-change.html",
+      "date": "2014-01-06T11:51:26Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140106115126, original_url=http://ichooseinfinity.com/the-conversation-starter/whole-system-change/]",
+      "excerpt": "Whole System Change | I Choose Infinity; 06 January 2014 11:51:26 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/the-conversation-starter/whole-system-change/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140106122930-the-conversation-starter-awareness-of-the-infinite.html",
+      "date": "2014-01-06T12:29:30Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140106122930, original_url=http://ichooseinfinity.com/the-conversation-starter/awareness-of-the-infinite/]",
+      "excerpt": "Awareness of the Infinite | I Choose Infinity; 06 January 2014 12:29:30 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/the-conversation-starter/awareness-of-the-infinite/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140106123605-the-conversation-starter-statutory-law.html",
+      "date": "2014-01-06T12:36:05Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140106123605, original_url=http://ichooseinfinity.com/the-conversation-starter/statutory-law/]",
+      "excerpt": "Statutory Law | I Choose Infinity; 06 January 2014 12:36:05 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/the-conversation-starter/statutory-law/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140106214837-community-what-we-do.html",
+      "date": "2014-01-06T21:48:37Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140106214837, original_url=http://ichooseinfinity.com/community/what-we-do/]",
+      "excerpt": "What We Do | I Choose Infinity; 06 January 2014 21:48:37 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/community/what-we-do/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140106214842-downloads.html",
+      "date": "2014-01-06T21:48:42Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140106214842, original_url=http://ichooseinfinity.com/downloads/]",
+      "excerpt": "Downloads | I Choose Infinity; 06 January 2014 21:48:42 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/downloads/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140106214852-event-services-our-infinite-future.html",
+      "date": "2014-01-06T21:48:52Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140106214852, original_url=http://ichooseinfinity.com/event-services/our-infinite-future/]",
+      "excerpt": "Our Infinite Future | I Choose Infinity; 06 January 2014 21:48:52 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/event-services/our-infinite-future/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140106214853-stories-of-reality-omniconscious-perspective.html",
+      "date": "2014-01-06T21:48:53Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140106214853, original_url=http://ichooseinfinity.com/stories-of-reality/omniconscious-perspective/]",
+      "excerpt": "OmniConscious Perspective | I Choose Infinity; 06 January 2014 21:48:53 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/stories-of-reality/omniconscious-perspective/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140106214858-stories-of-reality-social-conscious-perspectives.html",
+      "date": "2014-01-06T21:48:58Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140106214858, original_url=http://ichooseinfinity.com/stories-of-reality/social-conscious-perspectives/]",
+      "excerpt": "Social Conscious Perspectives | I Choose Infinity; 06 January 2014 21:48:58 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/stories-of-reality/social-conscious-perspectives/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140106214954-the-conversation-starter-common-law.html",
+      "date": "2014-01-06T21:49:54Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140106214954, original_url=http://ichooseinfinity.com/the-conversation-starter/common-law/]",
+      "excerpt": "Common Law | I Choose Infinity; 06 January 2014 21:49:54 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/the-conversation-starter/common-law/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108084331-celebrities.html",
+      "date": "2014-01-08T08:43:31Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108084331, original_url=http://ichooseinfinity.com/celebrities/]",
+      "excerpt": "Celebrities | I Choose Infinity; 08 January 2014 08:43:31 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/celebrities/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108084337-daily-observations-by-luke.html",
+      "date": "2014-01-08T08:43:37Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108084337, original_url=http://ichooseinfinity.com/daily-observations-by-luke/]",
+      "excerpt": "Daily Observations by Luke | I Choose Infinity; 08 January 2014 08:43:37 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/daily-observations-by-luke/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108084342-dr-top50.html",
+      "date": "2014-01-08T08:43:42Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108084342, original_url=http://ichooseinfinity.com/dr-top50/]",
+      "excerpt": "Disaster Resilience TOP 50 | I Choose Infinity; 08 January 2014 08:43:42 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/dr-top50/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108084347-hybrid-global-event-facilitator.html",
+      "date": "2014-01-08T08:43:47Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108084347, original_url=http://ichooseinfinity.com/hybrid-global-event-facilitator/]",
+      "excerpt": "Hybrid Global Event Facilitator | I Choose Infinity; 08 January 2014 08:43:47 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/hybrid-global-event-facilitator/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108084352-infinitylist03.html",
+      "date": "2014-01-08T08:43:52Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108084352, original_url=http://ichooseinfinity.com/infinitylist03/]",
+      "excerpt": "InfinityList03 | I Choose Infinity; 08 January 2014 08:43:52 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/infinitylist03/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108084357-infinitylist08.html",
+      "date": "2014-01-08T08:43:57Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108084357, original_url=http://ichooseinfinity.com/infinitylist08/]",
+      "excerpt": "InfinityList08 | I Choose Infinity; 08 January 2014 08:43:57 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/infinitylist08/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108084402-infinitylist09.html",
+      "date": "2014-01-08T08:44:02Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108084402, original_url=http://ichooseinfinity.com/infinitylist09/]",
+      "excerpt": "InfinityList09 | I Choose Infinity; 08 January 2014 08:44:02 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/infinitylist09/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108084407-internations-meetup.html",
+      "date": "2014-01-08T08:44:07Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108084407, original_url=http://ichooseinfinity.com/internations-meetup/]",
+      "excerpt": "InterNations Meetup | I Choose Infinity; 08 January 2014 08:44:07 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/internations-meetup/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108084412-national-tour.html",
+      "date": "2014-01-08T08:44:12Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108084412, original_url=http://ichooseinfinity.com/national-tour/]",
+      "excerpt": "National Tour | I Choose Infinity; 08 January 2014 08:44:12 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/national-tour/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108084417-press-releases.html",
+      "date": "2014-01-08T08:44:17Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108084417, original_url=http://ichooseinfinity.com/press-releases/]",
+      "excerpt": "Press Releases | I Choose Infinity; 08 January 2014 08:44:17 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/press-releases/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108084422-prize4.html",
+      "date": "2014-01-08T08:44:22Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108084422, original_url=http://ichooseinfinity.com/prize4/]",
+      "excerpt": "Prize4 | I Choose Infinity; 08 January 2014 08:44:22 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/prize4/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108084427-shuck-internations-meetups.html",
+      "date": "2014-01-08T08:44:27Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108084427, original_url=http://ichooseinfinity.com/shuck-internations-meetups/]",
+      "excerpt": "Shuck Restaurant – InterNations Meetups | I Choose Infinity; 08 January 2014 08:44:27 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/shuck-internations-meetups/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108084433-solar-maximum-dr.html",
+      "date": "2014-01-08T08:44:33Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108084433, original_url=http://ichooseinfinity.com/solar-maximum-dr/]",
+      "excerpt": "Solar Maximum Global Disaster Resilience | I Choose Infinity; 08 January 2014 08:44:33 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/solar-maximum-dr/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108084438-video-downloads.html",
+      "date": "2014-01-08T08:44:38Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108084438, original_url=http://ichooseinfinity.com/video-downloads/]",
+      "excerpt": "Video Downloads | I Choose Infinity; 08 January 2014 08:44:38 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/video-downloads/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108084451-commissions.html",
+      "date": "2014-01-08T08:44:51Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108084451, original_url=http://ichooseinfinity.com/commissions/]",
+      "excerpt": "Commissions | I Choose Infinity; 08 January 2014 08:44:51 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/commissions/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108084457-digital-recording-editing-artist.html",
+      "date": "2014-01-08T08:44:57Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108084457, original_url=http://ichooseinfinity.com/digital-recording-editing-artist/]",
+      "excerpt": "Digital Recording + Editing Artist | I Choose Infinity; 08 January 2014 08:44:57 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/digital-recording-editing-artist/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108084502-drugs.html",
+      "date": "2014-01-08T08:45:02Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108084502, original_url=http://ichooseinfinity.com/drugs/]",
+      "excerpt": "Drugs | I Choose Infinity; 08 January 2014 08:45:02 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/drugs/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108084512-glasses-and-smartphones.html",
+      "date": "2014-01-08T08:45:12Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108084512, original_url=http://ichooseinfinity.com/glasses-and-smartphones/]",
+      "excerpt": "Glasses and SmartPhones | I Choose Infinity; 08 January 2014 08:45:12 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/glasses-and-smartphones/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108084517-growing-communities.html",
+      "date": "2014-01-08T08:45:17Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108084517, original_url=http://ichooseinfinity.com/growing-communities/]",
+      "excerpt": "Growing Communities | I Choose Infinity; 08 January 2014 08:45:17 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/growing-communities/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108084522-infinity-world-series-challenges.html",
+      "date": "2014-01-08T08:45:22Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108084522, original_url=http://ichooseinfinity.com/infinity-world-series-challenges/]",
+      "excerpt": "Infinity World Series Challenges | I Choose Infinity; 08 January 2014 08:45:22 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/infinity-world-series-challenges/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108084527-key-probono-roles.html",
+      "date": "2014-01-08T08:45:27Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108084527, original_url=http://ichooseinfinity.com/key-probono-roles/]",
+      "excerpt": "Key ProBono Roles | I Choose Infinity; 08 January 2014 08:45:27 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/key-probono-roles/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108084532-lukes-daily.html",
+      "date": "2014-01-08T08:45:32Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108084532, original_url=http://ichooseinfinity.com/lukes-daily/]",
+      "excerpt": "Luke’s Daily | I Choose Infinity; 08 January 2014 08:45:32 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/lukes-daily/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108084537-prize-crowdfunding-information.html",
+      "date": "2014-01-08T08:45:37Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108084537, original_url=http://ichooseinfinity.com/prize-crowdfunding-information/]",
+      "excerpt": "Prize Crowdfunding Information | I Choose Infinity; 08 January 2014 08:45:37 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/prize-crowdfunding-information/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108091010-barcoding.html",
+      "date": "2014-01-08T09:10:10Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108091010, original_url=http://ichooseinfinity.com/barcoding/]",
+      "excerpt": "BarCoding | I Choose Infinity; 08 January 2014 09:10:10 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/barcoding/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108091016-bodyboarding-locations.html",
+      "date": "2014-01-08T09:10:16Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108091016, original_url=http://ichooseinfinity.com/bodyboarding-locations/]",
+      "excerpt": "Bodyboarding Locations | I Choose Infinity; 08 January 2014 09:10:16 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/bodyboarding-locations/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108091021-community-p-a-f-projects-camera-glasses-deal.html",
+      "date": "2014-01-08T09:10:21Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108091021, original_url=http://ichooseinfinity.com/community/p-a-f-projects/camera-glasses-deal/]",
+      "excerpt": "Camera Glasses Deal | I Choose Infinity; 08 January 2014 09:10:21 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/community/p-a-f-projects/camera-glasses-deal/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108091026-community-p-a-f-projects-humanhive.html",
+      "date": "2014-01-08T09:10:26Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108091026, original_url=http://ichooseinfinity.com/community/p-a-f-projects/humanhive/]",
+      "excerpt": "Innovation Accelerator and Hi-Tech Human Hive | I Choose Infinity; 08 January 2014 09:10:26 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/community/p-a-f-projects/humanhive/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108091032-digital-marketing-campaigner.html",
+      "date": "2014-01-08T09:10:32Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108091032, original_url=http://ichooseinfinity.com/digital-marketing-campaigner/]",
+      "excerpt": "Digital Marketing Campaigner | I Choose Infinity; 08 January 2014 09:10:32 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/digital-marketing-campaigner/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108091037-downloads-promotional-tools.html",
+      "date": "2014-01-08T09:10:37Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108091037, original_url=http://ichooseinfinity.com/downloads/promotional-tools/]",
+      "excerpt": "Promotional Tools | I Choose Infinity; 08 January 2014 09:10:37 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/downloads/promotional-tools/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108091047-fractal-display-script.html",
+      "date": "2014-01-08T09:10:47Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108091047, original_url=http://ichooseinfinity.com/fractal-display-script/]",
+      "excerpt": "Fractal Display Script | I Choose Infinity; 08 January 2014 09:10:47 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/fractal-display-script/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108091052-infinity-lists.html",
+      "date": "2014-01-08T09:10:52Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108091052, original_url=http://ichooseinfinity.com/infinity-lists/]",
+      "excerpt": "Infinity Lists | I Choose Infinity; 08 January 2014 09:10:52 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/infinity-lists/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108091102-infinitylist10.html",
+      "date": "2014-01-08T09:11:02Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108091102, original_url=http://ichooseinfinity.com/infinitylist10/]",
+      "excerpt": "InfinityList10 | I Choose Infinity; 08 January 2014 09:11:02 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/infinitylist10/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108091107-instant-volution.html",
+      "date": "2014-01-08T09:11:07Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108091107, original_url=http://ichooseinfinity.com/instant-volution/]",
+      "excerpt": "Instant Volution | I Choose Infinity; 08 January 2014 09:11:07 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/instant-volution/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108091112-key-roles.html",
+      "date": "2014-01-08T09:11:12Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108091112, original_url=http://ichooseinfinity.com/key-roles/]",
+      "excerpt": "Key Roles | I Choose Infinity; 08 January 2014 09:11:12 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/key-roles/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108091122-life-onsurance-club.html",
+      "date": "2014-01-08T09:11:22Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108091122, original_url=http://ichooseinfinity.com/life-onsurance-club/]",
+      "excerpt": "Life OnSurance Club | I Choose Infinity; 08 January 2014 09:11:22 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/life-onsurance-club/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108091122-membership-crowdfunding-campaigner.html",
+      "date": "2014-01-08T09:11:22Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108091122, original_url=http://ichooseinfinity.com/membership-crowdfunding-campaigner/]",
+      "excerpt": "Membership + Crowdfunding Campaigner | I Choose Infinity; 08 January 2014 09:11:22 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/membership-crowdfunding-campaigner/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108091127-mobile-sms-mms-campaigner.html",
+      "date": "2014-01-08T09:11:27Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108091127, original_url=http://ichooseinfinity.com/mobile-sms-mms-campaigner/]",
+      "excerpt": "Mobile SMS + MMS Campaigner | I Choose Infinity; 08 January 2014 09:11:27 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/mobile-sms-mms-campaigner/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108091133-my-music-log.html",
+      "date": "2014-01-08T09:11:33Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108091133, original_url=http://ichooseinfinity.com/my-music-log/]",
+      "excerpt": "My Music Log | I Choose Infinity; 08 January 2014 09:11:33 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/my-music-log/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108091138-prize2.html",
+      "date": "2014-01-08T09:11:38Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108091138, original_url=http://ichooseinfinity.com/prize2/]",
+      "excerpt": "Prize2 | I Choose Infinity; 08 January 2014 09:11:38 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/prize2/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108091143-prize3.html",
+      "date": "2014-01-08T09:11:43Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108091143, original_url=http://ichooseinfinity.com/prize3/]",
+      "excerpt": "Prize3 | I Choose Infinity; 08 January 2014 09:11:43 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/prize3/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108091148-prize5.html",
+      "date": "2014-01-08T09:11:48Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108091148, original_url=http://ichooseinfinity.com/prize5/]",
+      "excerpt": "Prize5 | I Choose Infinity; 08 January 2014 09:11:48 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/prize5/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108091153-prize6.html",
+      "date": "2014-01-08T09:11:53Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108091153, original_url=http://ichooseinfinity.com/prize6/]",
+      "excerpt": "Prize6 | I Choose Infinity; 08 January 2014 09:11:53 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/prize6/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108091158-software-and-freeware.html",
+      "date": "2014-01-08T09:11:58Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108091158, original_url=http://ichooseinfinity.com/software-and-freeware/]",
+      "excerpt": "Software and Freeware | I Choose Infinity; 08 January 2014 09:11:58 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/software-and-freeware/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108091203-transport-solutions.html",
+      "date": "2014-01-08T09:12:03Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108091203, original_url=http://ichooseinfinity.com/transport-solutions/]",
+      "excerpt": "Transport Solutions | I Choose Infinity; 08 January 2014 09:12:03 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/transport-solutions/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108203432-infinity-awards.html",
+      "date": "2014-01-08T20:34:32Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108203432, original_url=http://ichooseinfinity.com/infinity-awards/]",
+      "excerpt": "Infinity Awards | I Choose Infinity; 08 January 2014 20:34:32 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/infinity-awards/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108203437-infinitylist11.html",
+      "date": "2014-01-08T20:34:37Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108203437, original_url=http://ichooseinfinity.com/infinitylist11/]",
+      "excerpt": "InfinityList11 | I Choose Infinity; 08 January 2014 20:34:37 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/infinitylist11/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108203442-membership-levels.html",
+      "date": "2014-01-08T20:34:42Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108203442, original_url=http://ichooseinfinity.com/membership-levels/]",
+      "excerpt": "Membership Levels | I Choose Infinity; 08 January 2014 20:34:42 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/membership-levels/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108203447-prize1.html",
+      "date": "2014-01-08T20:34:47Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108203447, original_url=http://ichooseinfinity.com/prize1/]",
+      "excerpt": "Prize1 | I Choose Infinity; 08 January 2014 20:34:47 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/prize1/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108203526-community-p-a-f-projects-disaster-resilience-event.html",
+      "date": "2014-01-08T20:35:26Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108203526, original_url=http://ichooseinfinity.com/community/p-a-f-projects/disaster-resilience-event/]",
+      "excerpt": "Disaster Resilience Event | I Choose Infinity; 08 January 2014 20:35:26 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/community/p-a-f-projects/disaster-resilience-event/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108203533-globally-connected-restaurant.html",
+      "date": "2014-01-08T20:35:33Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108203533, original_url=http://ichooseinfinity.com/globally-connected-restaurant/]",
+      "excerpt": "Globally Connected Restaurant | I Choose Infinity; 08 January 2014 20:35:33 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/globally-connected-restaurant/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108203537-infinitylist01.html",
+      "date": "2014-01-08T20:35:37Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108203537, original_url=http://ichooseinfinity.com/infinitylist01/]",
+      "excerpt": "InfinityList01 | I Choose Infinity; 08 January 2014 20:35:37 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/infinitylist01/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108203542-infinitylist02.html",
+      "date": "2014-01-08T20:35:42Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108203542, original_url=http://ichooseinfinity.com/infinitylist02/]",
+      "excerpt": "InfinityList02 | I Choose Infinity; 08 January 2014 20:35:42 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/infinitylist02/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140108203547-international-travel.html",
+      "date": "2014-01-08T20:35:47Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140108203547, original_url=http://ichooseinfinity.com/international-travel/]",
+      "excerpt": "International Travel | I Choose Infinity; 08 January 2014 20:35:47 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/international-travel/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140118202504-home.html",
+      "date": "2014-01-18T20:25:04Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140118202504, original_url=http://ichooseinfinity.com:80/]",
+      "excerpt": "I Choose Infinity | Commencing The Next Great Conversation; 18 January 2014 20:25:04 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com:80/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140125093821-australian-law.html",
+      "date": "2014-01-25T09:38:21Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140125093821, original_url=http://ichooseinfinity.com/australian-law/]",
+      "excerpt": "Australian Law | I Choose Infinity; 25 January 2014 09:38:21 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/australian-law/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140125093826-jamespeetmbrc.html",
+      "date": "2014-01-25T09:38:26Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140125093826, original_url=http://ichooseinfinity.com/jamespeetmbrc/]",
+      "excerpt": "James Peet MBRC | I Choose Infinity; 25 January 2014 09:38:26 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/jamespeetmbrc/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140205065443-fiverr-wishlist.html",
+      "date": "2014-02-05T06:54:43Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140205065443, original_url=http://ichooseinfinity.com/fiverr-wishlist/]",
+      "excerpt": "Fiverr Wishlist | I Choose Infinity; 05 February 2014 06:54:43 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/fiverr-wishlist/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140221015701-the-conversation-starter.html",
+      "date": "2014-02-21T01:57:01Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140221015701, original_url=http://ichooseinfinity.com/the-conversation-starter/]",
+      "excerpt": "The Conversation Starter | I Choose Infinity; 21 February 2014 01:57:01 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/the-conversation-starter/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140222194910-home.html",
+      "date": "2014-02-22T19:49:10Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140222194910, original_url=http://ichooseinfinity.com:80/]",
+      "excerpt": "I Choose Infinity | Commencing The Next Great Conversation; 22 February 2014 19:49:10 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com:80/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140510144929-mind-maps.html",
+      "date": "2014-05-10T14:49:29Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140510144929, original_url=http://ichooseinfinity.com/mind-maps/]",
+      "excerpt": "Mind Maps | I Choose Infinity; 10 May 2014 14:49:29 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/mind-maps/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511013035-prize-crowdfunding-information.html",
+      "date": "2014-05-11T01:30:35Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140511013035, original_url=http://ichooseinfinity.com:80/prize-crowdfunding-information/]",
+      "excerpt": "Prize Crowdfunding Information | I Choose Infinity; 11 May 2014 01:30:35 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com:80/prize-crowdfunding-information/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511055649-acceptable-greetings.html",
+      "date": "2014-05-11T05:56:49Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140511055649, original_url=http://ichooseinfinity.com:80/acceptable-greetings/]",
+      "excerpt": "Acceptable Greetings | I Choose Infinity; 11 May 2014 05:56:49 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com:80/acceptable-greetings/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511055719-encoding-music.html",
+      "date": "2014-05-11T05:57:19Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140511055719, original_url=http://ichooseinfinity.com/encoding-music/]",
+      "excerpt": "Encoding Music | I Choose Infinity; 11 May 2014 05:57:19 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/encoding-music/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511055807-potential-collaborators.html",
+      "date": "2014-05-11T05:58:07Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140511055807, original_url=http://ichooseinfinity.com:80/potential-collaborators/]",
+      "excerpt": "Potential Collaborators | I Choose Infinity; 11 May 2014 05:58:07 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com:80/potential-collaborators/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511055812-quantum-recording.html",
+      "date": "2014-05-11T05:58:12Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140511055812, original_url=http://ichooseinfinity.com/quantum-recording/]",
+      "excerpt": "Quantum Recording | I Choose Infinity; 11 May 2014 05:58:12 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/quantum-recording/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511055828-spring-hill-brisbane.html",
+      "date": "2014-05-11T05:58:28Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140511055828, original_url=http://ichooseinfinity.com/spring-hill-brisbane/]",
+      "excerpt": "Spring Hill Brisbane | I Choose Infinity; 11 May 2014 05:58:28 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/spring-hill-brisbane/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511055932-training-schedule.html",
+      "date": "2014-05-11T05:59:32Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140511055932, original_url=http://ichooseinfinity.com/training-schedule/]",
+      "excerpt": "Training Schedule | I Choose Infinity; 11 May 2014 05:59:32 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/training-schedule/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511060414-australian-law.html",
+      "date": "2014-05-11T06:04:14Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140511060414, original_url=http://ichooseinfinity.com:80/australian-law/]",
+      "excerpt": "Australian Law | I Choose Infinity; 11 May 2014 06:04:14 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com:80/australian-law/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511060419-body-mind-spirit.html",
+      "date": "2014-05-11T06:04:19Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140511060419, original_url=http://ichooseinfinity.com:80/body-mind-spirit/]",
+      "excerpt": "Body Mind Spirit | I Choose Infinity; 11 May 2014 06:04:19 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com:80/body-mind-spirit/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511060500-list-building-101.html",
+      "date": "2014-05-11T06:05:00Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140511060500, original_url=http://ichooseinfinity.com/list-building-101/]",
+      "excerpt": "List Building 101 | I Choose Infinity; 11 May 2014 06:05:00 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/list-building-101/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511060505-open-letter-to-everyone.html",
+      "date": "2014-05-11T06:05:05Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140511060505, original_url=http://ichooseinfinity.com:80/open-letter-to-everyone/]",
+      "excerpt": "Open Letter to Everyone | I Choose Infinity; 11 May 2014 06:05:05 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com:80/open-letter-to-everyone/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511060511-press-releases.html",
+      "date": "2014-05-11T06:05:11Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140511060511, original_url=http://ichooseinfinity.com:80/press-releases/]",
+      "excerpt": "Press Releases | I Choose Infinity; 11 May 2014 06:05:11 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com:80/press-releases/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511060515-prize1.html",
+      "date": "2014-05-11T06:05:15Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140511060515, original_url=http://ichooseinfinity.com:80/prize1/]",
+      "excerpt": "Prize1 | I Choose Infinity; 11 May 2014 06:05:15 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com:80/prize1/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511060526-questions.html",
+      "date": "2014-05-11T06:05:26Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140511060526, original_url=http://ichooseinfinity.com/questions/]",
+      "excerpt": "Questions | I Choose Infinity; 11 May 2014 06:05:26 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/questions/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511060531-time-share-roster.html",
+      "date": "2014-05-11T06:05:31Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140511060531, original_url=http://ichooseinfinity.com/time-share-roster/]",
+      "excerpt": "Time Share Roster | I Choose Infinity; 11 May 2014 06:05:31 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/time-share-roster/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511060536-verse-box-pattern.html",
+      "date": "2014-05-11T06:05:36Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140511060536, original_url=http://ichooseinfinity.com/verse-box-pattern/]",
+      "excerpt": "Verse Box Pattern | I Choose Infinity; 11 May 2014 06:05:36 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/verse-box-pattern/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511060546-video-playlists.html",
+      "date": "2014-05-11T06:05:46Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140511060546, original_url=http://ichooseinfinity.com/video-playlists/]",
+      "excerpt": "Video Playlists | I Choose Infinity; 11 May 2014 06:05:46 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/video-playlists/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511060702-barcoding.html",
+      "date": "2014-05-11T06:07:02Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140511060702, original_url=http://ichooseinfinity.com:80/barcoding/]",
+      "excerpt": "BarCoding | I Choose Infinity; 11 May 2014 06:07:02 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com:80/barcoding/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511060752-infinity-mentors.html",
+      "date": "2014-05-11T06:07:52Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140511060752, original_url=http://ichooseinfinity.com/infinity-mentors/]",
+      "excerpt": "Infinity Mentors | I Choose Infinity; 11 May 2014 06:07:52 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/infinity-mentors/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511060808-open-letter-index.html",
+      "date": "2014-05-11T06:08:08Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140511060808, original_url=http://ichooseinfinity.com:80/open-letter-index/]",
+      "excerpt": "Open Letter Index | I Choose Infinity; 11 May 2014 06:08:08 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com:80/open-letter-index/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511060813-patterns-of-observation.html",
+      "date": "2014-05-11T06:08:13Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140511060813, original_url=http://ichooseinfinity.com:80/patterns-of-observation/]",
+      "excerpt": "Patterns of Observation | I Choose Infinity; 11 May 2014 06:08:13 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com:80/patterns-of-observation/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511060818-patterns-of-technology.html",
+      "date": "2014-05-11T06:08:18Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140511060818, original_url=http://ichooseinfinity.com:80/patterns-of-technology/]",
+      "excerpt": "Patterns of Technology | I Choose Infinity; 11 May 2014 06:08:18 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com:80/patterns-of-technology/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511060823-plan-01.html",
+      "date": "2014-05-11T06:08:23Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140511060823, original_url=http://ichooseinfinity.com:80/plan-01/]",
+      "excerpt": "Plan 01 | I Choose Infinity; 11 May 2014 06:08:23 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com:80/plan-01/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511060831-plan-03.html",
+      "date": "2014-05-11T06:08:31Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140511060831, original_url=http://ichooseinfinity.com:80/plan-03/]",
+      "excerpt": "Plan 03 | I Choose Infinity; 11 May 2014 06:08:31 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com:80/plan-03/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511060837-prize2.html",
+      "date": "2014-05-11T06:08:37Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140511060837, original_url=http://ichooseinfinity.com:80/prize2/]",
+      "excerpt": "Prize2 | I Choose Infinity; 11 May 2014 06:08:37 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com:80/prize2/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511060842-prize3.html",
+      "date": "2014-05-11T06:08:42Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140511060842, original_url=http://ichooseinfinity.com:80/prize3/]",
+      "excerpt": "Prize3 | I Choose Infinity; 11 May 2014 06:08:42 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com:80/prize3/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511060852-prize5.html",
+      "date": "2014-05-11T06:08:52Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140511060852, original_url=http://ichooseinfinity.com:80/prize5/]",
+      "excerpt": "Prize5 | I Choose Infinity; 11 May 2014 06:08:52 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com:80/prize5/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511060857-scientific-self-analysis.html",
+      "date": "2014-05-11T06:08:57Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140511060857, original_url=http://ichooseinfinity.com/scientific-self-analysis/]",
+      "excerpt": "Scientific Self Analysis | I Choose Infinity; 11 May 2014 06:08:57 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/scientific-self-analysis/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511060918-visualization.html",
+      "date": "2014-05-11T06:09:18Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140511060918, original_url=http://ichooseinfinity.com/visualization/]",
+      "excerpt": "Visualization | I Choose Infinity; 11 May 2014 06:09:18 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/visualization/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511060923-collaborative-spaces.html",
+      "date": "2014-05-11T06:09:23Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140511060923, original_url=http://ichooseinfinity.com/collaborative-spaces/]",
+      "excerpt": "Collaborative Spaces | I Choose Infinity; 11 May 2014 06:09:23 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/collaborative-spaces/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511060933-income-streams.html",
+      "date": "2014-05-11T06:09:33Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140511060933, original_url=http://ichooseinfinity.com/income-streams/]",
+      "excerpt": "Income Streams | I Choose Infinity; 11 May 2014 06:09:33 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/income-streams/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511061023-my-hopes-and-fears.html",
+      "date": "2014-05-11T06:10:23Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140511061023, original_url=http://ichooseinfinity.com:80/my-hopes-and-fears/]",
+      "excerpt": "My Hopes and Fears | I Choose Infinity; 11 May 2014 06:10:23 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com:80/my-hopes-and-fears/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511061033-national-tour.html",
+      "date": "2014-05-11T06:10:33Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140511061033, original_url=http://ichooseinfinity.com:80/national-tour/]",
+      "excerpt": "National Tour | I Choose Infinity; 11 May 2014 06:10:33 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com:80/national-tour/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511061043-rethinking-solar-maximum.html",
+      "date": "2014-05-11T06:10:43Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140511061043, original_url=http://ichooseinfinity.com:80/rethinking-solar-maximum/]",
+      "excerpt": "ReThinking Solar Maximum | I Choose Infinity; 11 May 2014 06:10:43 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com:80/rethinking-solar-maximum/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511061048-university-of-infinity.html",
+      "date": "2014-05-11T06:10:48Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140511061048, original_url=http://ichooseinfinity.com/university-of-infinity/]",
+      "excerpt": "University of Infinity | I Choose Infinity; 11 May 2014 06:10:48 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/university-of-infinity/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140511061053-verse-box.html",
+      "date": "2014-05-11T06:10:53Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140511061053, original_url=http://ichooseinfinity.com/verse-box/]",
+      "excerpt": "Verse Box | I Choose Infinity; 11 May 2014 06:10:53 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/verse-box/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140608050659-nsi-community-events.html",
+      "date": "2014-06-08T05:06:59Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140608050659, original_url=http://ichooseinfinity.com:80/nsi-community-events/]",
+      "excerpt": "NSI Community Events | I Choose Infinity; 08 June 2014 05:06:59 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com:80/nsi-community-events/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140613043434-digital-marketing-campaigner.html",
+      "date": "2014-06-13T04:34:34Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140613043434, original_url=http://ichooseinfinity.com:80/digital-marketing-campaigner/]",
+      "excerpt": "Digital Marketing Campaigner | I Choose Infinity; 13 June 2014 04:34:34 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com:80/digital-marketing-campaigner/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140616123814-support-ichooseinfinity.html",
+      "date": "2014-06-16T12:38:14Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140616123814, original_url=http://ichooseinfinity.com:80/support-ichooseinfinity/]",
+      "excerpt": "Support ichooseinfinity | I Choose Infinity; 16 June 2014 12:38:14 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com:80/support-ichooseinfinity/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140705125339-why1500.html",
+      "date": "2014-07-05T12:53:39Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140705125339, original_url=http://ichooseinfinity.com/why1500/]",
+      "excerpt": "Why$1500 | I Choose Infinity; 05 July 2014 12:53:39 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/why1500/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: local_httrack_cache. Wayback replay HTML, including existing archive rewrites."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140710104410-nsi-community-produce-garden.html",
+      "date": "2014-07-10T10:44:10Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140710104410, original_url=http://ichooseinfinity.com:80/nsi-community-produce-garden/]",
+      "excerpt": "NSI Community Produce Garden | I Choose Infinity; 10 July 2014 10:44:10 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com:80/nsi-community-produce-garden/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140719055107-blog-by-luke.html",
+      "date": "2014-07-19T05:51:07Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140719055107, original_url=http://ichooseinfinity.com:80/blog-by-luke/]",
+      "excerpt": "Blog by Luke | I Choose Infinity | Commencing The Next Great Conversation; 19 July 2014 05:51:07 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com:80/blog-by-luke/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140719055124-community-about-luke.html",
+      "date": "2014-07-19T05:51:24Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140719055124, original_url=http://ichooseinfinity.com:80/community/about-luke/]",
+      "excerpt": "About Luke | I Choose Infinity; 19 July 2014 05:51:24 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com:80/community/about-luke/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20140719055227-patterns-of-consciousness.html",
+      "date": "2014-07-19T05:52:27Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20140719055227, original_url=http://ichooseinfinity.com:80/patterns-of-consciousness/]",
+      "excerpt": "Patterns of Consciousness | I Choose Infinity; 19 July 2014 05:52:27 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com:80/patterns-of-consciousness/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20141217165438-home.html",
+      "date": "2014-12-17T16:54:38Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20141217165438, original_url=http://ichooseinfinity.com/]",
+      "excerpt": "I Choose Infinity; 17 December 2014 16:54:38 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20150311052201-home.html",
+      "date": "2015-03-11T05:22:01Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20150311052201, original_url=http://ichooseinfinity.com:80/]",
+      "excerpt": "I Choose Infinity; 11 March 2015 05:22:01 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com:80/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20151122170720-home.html",
+      "date": "2015-11-22T17:07:20Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20151122170720, original_url=http://ichooseinfinity.com/]",
+      "excerpt": "I Choose Infinity | Commencing The Next Great Conversation; 22 November 2015 17:07:20 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20160110054935-home.html",
+      "date": "2016-01-10T05:49:35Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20160110054935, original_url=http://ichooseinfinity.com/]",
+      "excerpt": "I Choose Infinity – Fast Track Guides and Tools for Becoming a Higher Mind Human; 10 January 2016 05:49:35 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20160311155239-home.html",
+      "date": "2016-03-11T15:52:39Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20160311155239, original_url=http://ichooseinfinity.com/]",
+      "excerpt": "I Choose Infinity – Fast Track Guides and Tools for Becoming a Higher Mind Human; 11 March 2016 15:52:39 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20160401085028-amazon-bookstore.html",
+      "date": "2016-04-01T08:50:28Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20160401085028, original_url=http://ichooseinfinity.com/amazon-bookstore/]",
+      "excerpt": "Amazon Bookstore – I Choose Infinity; 01 April 2016 08:50:28 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/amazon-bookstore/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20160401090100-about.html",
+      "date": "2016-04-01T09:01:00Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20160401090100, original_url=http://ichooseinfinity.com/about/]",
+      "excerpt": "About – I Choose Infinity; 01 April 2016 09:01:00 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/about/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/pages/20161004155955-home.html",
+      "date": "2016-10-04T15:59:55Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "pages[capture_timestamp=20161004155955, original_url=http://ichooseinfinity.com/]",
+      "excerpt": "I Choose Infinity – The Portfolio of Luke Nathan Hayes; 04 October 2016 15:59:55 UTC",
+      "note": "Archived capture of http://ichooseinfinity.com/. This dates the saved historical page, not its original creation or its 2026 Git upload. Recovery route: network_original_response. Wayback original-response mode."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/downloads/new-ichooseinfinity-index-2014.xlsx",
+      "date": "2014-06-05",
+      "kind": "document-stated",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "downloads[title=Pages on ichooseinfinity.com — site catalogue].document_date",
+      "excerpt": "5 June 2014, as stated in a column header",
+      "note": "The historical recovery register reports this date from a spreadsheet column header. It is distinct from the archive capture on 13 June 2014. This pass did not independently parse the XLSX."
+    },
+    {
+      "repo": "open-record-luke-nathan-hayes",
+      "path": "documents/historical/ichooseinfinity/downloads/new-ichooseinfinity-index-2014.xlsx",
+      "date": "2014-06-13T06:53:53Z",
+      "kind": "historical-capture",
+      "evidenceUrl": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes/blob/main/documents/historical/ichooseinfinity/manifest.json",
+      "locator": "downloads[title=Pages on ichooseinfinity.com — site catalogue].capture_timestamp",
+      "excerpt": "13 June 2014 06:53:53 UTC",
+      "note": "Archive capture dates a preserved copy. It is not a creation date. Earlier header date remains separately recorded."
+    },
+    {
+      "repo": "aura-disaster-resilience",
+      "path": "sources/documents/Verse_Box_Trial_Proposal_Version_1.pdf",
+      "date": "2026-10-19",
+      "kind": "document-stated",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-verse-box/blob/main/content/documents.json",
+      "locator": "documents[id=proposal].edition and editorialCorrections.originalSourceSha256; disaster manifest DOC-023",
+      "excerpt": "Version 1 | 19 October 2026 | corrected public copy 20 October 2026",
+      "note": "The uncorrected file's SHA-256 ba12692097ecdcb2385d022e83b9d4e9e4e1bcf665702dae444ebfafb6a99fb7 matches the correction register's originalSourceSha256 exactly. Disaster manifest identifies this same file as DOC-023, 112941 bytes and 26 pages. This ties 19 October to the original edition; it does not prove which edition a later general citation consulted."
+    },
+    {
+      "repo": "aura-verse-box",
+      "path": "documents/Verse_Box_Trial_Proposal_Version_1_Corrected.pdf",
+      "date": "2026-10-20",
+      "kind": "document-stated",
+      "evidenceUrl": "https://github.com/auraofintelligence/aura-verse-box/blob/main/content/documents.json",
+      "locator": "documents[id=proposal].edition; editorialCorrections.date",
+      "excerpt": "corrected public copy 20 October 2026",
+      "note": "Correction date is separate from the underlying proposal's 19 October date. SHA-256 1f4020b0e0b914d3830aa20f55377b44a02ab4e9368024ae8906cc33b3271198 differs from the pre-correction original. The corrections remove a withdrawn reference, remove its citation and renumber the historical webpage reference."
+    }
+  ]
+}

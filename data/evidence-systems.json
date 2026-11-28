@@ -1,0 +1,1925 @@
+{
+  "documentsReviewed": [
+    {
+      "repo": "C-Hour-introduction",
+      "path": "data/plan-source.json",
+      "originalPath": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+      "readComplete": true,
+      "note": "Complete repository text extraction read; original binary not parsed in this pass. File-specific references and provenance passages inspected."
+    },
+    {
+      "repo": "C-Hour-introduction",
+      "path": "data/references.json",
+      "readComplete": true,
+      "note": "Complete editorial source register read. A source listing alone is not treated as a citation from the original document."
+    },
+    {
+      "repo": "installing-the-missing-middle",
+      "path": "content/plan.md",
+      "readComplete": true,
+      "note": "Complete authored website-plan text read, with internal reference markers resolved to preserved source files. This is the repository's text layer; binary export identity was not independently verified."
+    },
+    {
+      "repo": "installing-the-missing-middle",
+      "path": "content/sources.json",
+      "readComplete": true,
+      "note": "Complete editorial source register read. A source listing alone is not treated as a citation from the original document."
+    },
+    {
+      "repo": "escape-room-team-building",
+      "path": "content/plan.md",
+      "readComplete": true,
+      "note": "Complete authored website-plan text read, with internal reference markers resolved to preserved source files. This is the repository's text layer; binary export identity was not independently verified."
+    },
+    {
+      "repo": "escape-room-team-building",
+      "path": "content/sources.json",
+      "readComplete": true,
+      "note": "Complete editorial source register read. A source listing alone is not treated as a citation from the original document."
+    },
+    {
+      "repo": "escape-room-team-building",
+      "path": "content/source-coverage.json",
+      "readComplete": true,
+      "note": "Complete editorial source register read. A source listing alone is not treated as a citation from the original document."
+    },
+    {
+      "repo": "Anglican-Diocese-82-Claytons-Amity",
+      "path": "content/proposal.md",
+      "readComplete": true,
+      "note": "Complete authored website-plan text read, with internal reference markers resolved to preserved source files. This is the repository's text layer; binary export identity was not independently verified."
+    },
+    {
+      "repo": "Anglican-Diocese-82-Claytons-Amity",
+      "path": "content/documents.json",
+      "readComplete": true,
+      "note": "Complete editorial source register read. A source listing alone is not treated as a citation from the original document."
+    },
+    {
+      "repo": "500-Queens-VC-2026",
+      "path": "references/previews/planning-document/readable-text.txt",
+      "originalPath": "references/documents/queens-venture-capital-planning-document.pdf",
+      "readComplete": true,
+      "note": "Complete repository text extraction read; original binary not parsed in this pass. File-specific references and provenance passages inspected."
+    },
+    {
+      "repo": "500-Queens-VC-2026",
+      "path": "data/reference-library.json",
+      "readComplete": true,
+      "note": "Complete editorial source register read. A source listing alone is not treated as a citation from the original document."
+    },
+    {
+      "repo": "global-group-marriages",
+      "path": "content/prospectus.mjs",
+      "readComplete": true,
+      "note": "Complete website editorial content source read. Project links and image credits are not evidence that every connected download was an input to the DOCX prospectus. Only literal document/page references may create a citation edge."
+    }
+  ],
+  "relationships": [
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "target": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/Unpaid_Work,_C-Hours,_Societal_Costs.md",
+        "title": "Unpaid Work, C-Hours, Societal Costs"
+      },
+      "type": "builds_on",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/plan-source.json",
+      "locator": "DOCX sourceIndex 87, 268, 358; data/references.json entry unpaid-work",
+      "excerpt": "The supplied paper Unpaid Work, C-Hours, Societal Costs describes an incomplete ledger: much of the work that sustains households, relationships and community life is missing from ordinary financial accounts. Its sections 1.1 to 1.4 examine the scale of unpaid work, its uneven distribution",
+      "summary": "The plan expressly calls the unpaid-work paper a central foundation, identifies sections 1.1–1.4 and separates its scale argument from updated statistical evidence.",
+      "identityNote": "The supplied Markdown title is an exact filename match. Also provides context for Appendix B7 and P2; the PDF edition was not located. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording."
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "target": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/Australian_C-Hour_Legislative_Strategy.md",
+        "title": "Australian C-Hour Legislative Strategy: Markdown"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/plan-source.json",
+      "locator": "DOCX sourceIndex 268, 335, 358; data/references.json entry c-hour-legislation-md",
+      "excerpt": "Begin with the supplied Unpaid_Work,_C-Hours,_Societal_Costs.md, especially sections 1.1 to 1.4, for the scale and distribution of unpaid work and the societal questions it raises. Use the updated primary sources in Appendix C for figures carried into this plan. The supplied Australian_C-H",
+      "summary": "The plan explicitly directs the reader to this supplied work for the stated conceptual, technical or programme context.",
+      "identityNote": "Exact Markdown filename match. Historical policy advocacy; see Appendix B8 and P2. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording."
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "target": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/Australian C-Hour Legislative Strategy.pdf",
+        "title": "Australian C-Hour Legislative Strategy: PDF"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/plan-source.json",
+      "locator": "DOCX sourceIndex 327; data/references.json entry c-hour-legislation-pdf",
+      "excerpt": "B8. Australian C-Hour Legislative Strategy(20260919-004710).pdf, pages 10 and 12. Reassess the assumed goods-and-services redemption and transactional token system. Do not carry its legal conclusions into the corrected concept without examining the actual design and current law. Non-moneta",
+      "summary": "The plan names this historical work in its correction register. This records critical engagement with the earlier document, not endorsement of the superseded mechanisms.",
+      "identityNote": "Title-matched PDF. The timestamped edition named in Appendix B8 was not located; equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording."
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "target": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/Web3 Sensorium for Science Debate.pdf",
+        "title": "Web3 Sensorium for Science Debate"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/plan-source.json",
+      "locator": "DOCX sourceIndex 275, 333; data/references.json entry sensorium",
+      "excerpt": "Begin with Chapter 7 of this plan for the current Sensorium and consent architecture. The supplied Web3 Sensorium for Science Debate.pdf and Sovereign Space Builder part 2 Full System Specification.pdf provide earlier technical and conceptual context. Read them alongside the corrections in",
+      "summary": "The plan explicitly directs the reader to this supplied work for the stated conceptual, technical or programme context.",
+      "identityNote": "Title-matched PDF for Appendix A and B13. The timestamped B13 edition was not located; equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording."
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "target": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/Sovereign_Space_Builder__Full_System_Specification_(2).md",
+        "title": "Sovereign Space Builder: Part 1 of Full System and Implementation"
+      },
+      "type": "cites",
+      "evidence": "candidate",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/plan-source.json",
+      "locator": "DOCX sourceIndex 275, 332; data/references.json entry space-builder-2",
+      "excerpt": "Begin with Chapter 7 of this plan for the current Sensorium and consent architecture. The supplied Web3 Sensorium for Science Debate.pdf and Sovereign Space Builder part 2 Full System Specification.pdf provide earlier technical and conceptual context. Read them alongside the corrections in",
+      "summary": "The plan cites a Part 2 specification. The available file has a related title but its heading says Part 1, so this candidate must not be treated as the exact source edition.",
+      "identityNote": "Related Markdown edition for Appendix A and B12. Although its filename ends in (2), the document heading says Part 1. The prefixed Markdown and part 2 PDF editions named in the plan were not located; equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording."
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "target": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/Sovereign_Space_Builder__Full_System_Specification.md",
+        "title": "Sovereign Space Builder: full system specification"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/plan-source.json",
+      "locator": "DOCX sourceIndex 276, 332; data/references.json entry space-builder-1",
+      "excerpt": "Begin with the Straddie Digital Twin Explainer, then explore Straddie Twins and Aura Matrix Studio. Choose one personal or place-based question and identify the information needed. The supplied Sovereign Space Builder specification explains the observation, design, simulation and real-worl",
+      "summary": "The plan explicitly directs the reader to this supplied work for the stated conceptual, technical or programme context.",
+      "identityNote": "Related Markdown edition for Appendix A and B12. The part 1 PDF named in the plan was not located; equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording."
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "target": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/AI_Kitchen_Food_Waste_Solution.md",
+        "title": "AI Kitchen Food Waste Solution"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/plan-source.json",
+      "locator": "DOCX sourceIndex 281; data/references.json entry ai-kitchen",
+      "excerpt": "Read the supplied AI Kitchen Food Waste Solution for the household starting point, followed by Integrated Food System AI Expansion for Garden Mate, Kitchen Mate, Fermentation Mate and Event Mate. Trial one useful food activity before adding complexity. The Oceania Health and AI Surge Plan ",
+      "summary": "The plan explicitly directs the reader to this supplied work for the stated conceptual, technical or programme context.",
+      "identityNote": "Title-matched Markdown source for the food pathway in Appendix A. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording."
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "target": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/Integrated Food System AI Expansion.md",
+        "title": "Integrated Food System AI Expansion"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/plan-source.json",
+      "locator": "DOCX sourceIndex 281; data/references.json entry integrated-food",
+      "excerpt": "Read the supplied AI Kitchen Food Waste Solution for the household starting point, followed by Integrated Food System AI Expansion for Garden Mate, Kitchen Mate, Fermentation Mate and Event Mate. Trial one useful food activity before adding complexity. The Oceania Health and AI Surge Plan ",
+      "summary": "The plan explicitly directs the reader to this supplied work for the stated conceptual, technical or programme context.",
+      "identityNote": "Title-matched Markdown source for the food pathway in Appendix A. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording."
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "target": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/Oceania_Health_and_AI_Surge_Plan.md",
+        "title": "Oceania Health and AI Surge Plan"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/plan-source.json",
+      "locator": "DOCX sourceIndex 281, 319; data/references.json entry oceania-health",
+      "excerpt": "Read the supplied AI Kitchen Food Waste Solution for the household starting point, followed by Integrated Food System AI Expansion for Garden Mate, Kitchen Mate, Fermentation Mate and Event Mate. Trial one useful food activity before adding complexity. The Oceania Health and AI Surge Plan ",
+      "summary": "The plan explicitly directs the reader to this supplied work for the stated conceptual, technical or programme context.",
+      "identityNote": "Related Markdown edition for Appendix A and B1. The prefixed Markdown named in B1 was not located; equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording."
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "target": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/Health-Tech Cooperative Business Plan.md",
+        "title": "Health-Tech Cooperative Business Plan"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/plan-source.json",
+      "locator": "DOCX sourceIndex 281, 330; data/references.json entry health-tech",
+      "excerpt": "Read the supplied AI Kitchen Food Waste Solution for the household starting point, followed by Integrated Food System AI Expansion for Garden Mate, Kitchen Mate, Fermentation Mate and Event Mate. Trial one useful food activity before adding complexity. The Oceania Health and AI Surge Plan ",
+      "summary": "The plan explicitly directs the reader to this supplied work for the stated conceptual, technical or programme context.",
+      "identityNote": "Title-matched Markdown for Appendix A and B11. The prefixed Markdown and timestamped PDF named in B11 were not located; equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording."
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "target": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/82-Claytons-Road-Anglican-Partnership-Proposal.pdf",
+        "title": "82 Claytons Road Anglican Partnership Proposal"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/plan-source.json",
+      "locator": "DOCX sourceIndex 281, 345; data/references.json entry claytons-road",
+      "excerpt": "Read the supplied AI Kitchen Food Waste Solution for the household starting point, followed by Integrated Food System AI Expansion for Garden Mate, Kitchen Mate, Fermentation Mate and Event Mate. Trial one useful food activity before adding complexity. The Oceania Health and AI Surge Plan ",
+      "summary": "The plan explicitly directs the reader to this supplied work for the stated conceptual, technical or programme context.",
+      "identityNote": "Title-matched proposal for Appendix A and B. A proposed partnership and site, not proof of a secured property or operating service. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording."
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "target": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/Queens Venture Capital Planning Document.pdf",
+        "title": "Queens Venture Capital Planning Document"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/plan-source.json",
+      "locator": "DOCX sourceIndex 290, 345; data/references.json entry queens-venture",
+      "excerpt": "Use the Ready S.E.T. Co-op cultural intelligence node material to explore local learning and computing. Read the multi-site network and clean energy material as related development proposals. Identify one useful workload or training activity, who would maintain it and how it would be resou",
+      "summary": "The plan explicitly directs the reader to this supplied work for the stated conceptual, technical or programme context.",
+      "identityNote": "Title-matched proposal for Appendix A and B. A proposed women-led development pathway. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording."
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "target": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/UNGA81_Joyful_Responsible_Abundance_Refined (New Reference Links).pdf",
+        "title": "UNGA81 Joyful Responsible Abundance Refined: New Reference Links"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/plan-source.json",
+      "locator": "DOCX sourceIndex 297, 345; data/references.json entry unga81",
+      "excerpt": "Begin with one question in the P4A material, then trace its sources and consider different views. The Oceania and Native Nations collections broaden the discussion. The GAJRA material and supplied UNGA81 Joyful Responsible Abundance document describe a wider collaborative ambition. These a",
+      "summary": "The plan explicitly directs the reader to this supplied work for the stated conceptual, technical or programme context.",
+      "identityNote": "Title-matched personal proposal for Appendix A and B; not a United Nations endorsement. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording."
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "target": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/Ready_SET_Co._Business_Strategy_Development.md",
+        "title": "Ready SET Co. Business Strategy Development"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/plan-source.json",
+      "locator": "DOCX sourceIndex 320; data/references.json entry ready-set-strategy",
+      "excerpt": "B2. Ready SET Co. Business Strategy Development(20260919-033618).pdf, page 19. Remove the statement that C-hours “will be monetized”, the proposed C-hour fund paying people for their recorded hours, and conversion into commercial discounts. Rewrite around separately funded activities, paid",
+      "summary": "The plan names this historical work in its correction register. This records critical engagement with the earlier document, not endorsement of the superseded mechanisms.",
+      "identityNote": "Related Markdown edition for Appendix B2. The timestamped PDF was not located; equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording."
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "target": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/Straddie Employment and Training Company (SETCo) S....pdf",
+        "title": "Straddie Employment and Training Company (SETCo)"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/plan-source.json",
+      "locator": "DOCX sourceIndex 321; data/references.json entry setco-employment",
+      "excerpt": "B3. Straddie Employment and Training Company (SETCo) S...(20260919-033619).pdf, pages 11 to 12, sections 4.4 and 4.5. Remove the instruction to set a “fair market value” in AUD for one C-hour, record an “AUD-equivalent” and treat C-hours as remuneration. Any legal analysis premised on thos",
+      "summary": "The plan names this historical work in its correction register. This records critical engagement with the earlier document, not endorsement of the superseded mechanisms.",
+      "identityNote": "Title-matched PDF for Appendix B3. The timestamped edition was not located; equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording."
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "target": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/SETCo_Business_Setup_and_Compliance.md",
+        "title": "SETCo Business Setup and Compliance"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/plan-source.json",
+      "locator": "DOCX sourceIndex 322; data/references.json entry setco-compliance",
+      "excerpt": "B4. SETCo Business Setup and Compliance(1).pdf, pages 7, 22, 35 and 38 to 39. Remove C-hour wages, payslip integration, payment for training and nominal or redemption-based monetary valuation. Preserve ordinary financial administration for real money and separately assess particular materi",
+      "summary": "The plan names this historical work in its correction register. This records critical engagement with the earlier document, not endorsement of the superseded mechanisms.",
+      "identityNote": "Related Markdown edition for Appendix B4. The PDF edition was not located; equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording."
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "target": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/SETCo 2026 Pitch Plan Revision.pdf",
+        "title": "SETCo 2026 Pitch Plan Revision"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/plan-source.json",
+      "locator": "DOCX sourceIndex 323; data/references.json entry setco-pitch",
+      "excerpt": "B5. SETCo 2026 Pitch Plan Revision(20260919-033618).pdf, pages 9 to 10; Ready SET Co. Year 2 Strategic Plan(20260919-033618).pdf, pages 9 to 10. Remove the wealth fund as a C-hour “Reserve Bank”, convertibility and “circulating currency”. Retain cooperative development, contribution record",
+      "summary": "The plan names this historical work in its correction register. This records critical engagement with the earlier document, not endorsement of the superseded mechanisms.",
+      "identityNote": "Title-matched PDF for Appendix B5. The timestamped edition was not located; equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording."
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "target": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/Dual-Track_Aura_Strategy_&_Civic_Infrastructure.md",
+        "title": "A Comprehensive Year 2 Strategic Plan for the Ready SET Co. Ecosystem"
+      },
+      "type": "cites",
+      "evidence": "candidate",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/plan-source.json",
+      "locator": "DOCX sourceIndex 323; data/references.json entry ready-set-year-2",
+      "excerpt": "B5. SETCo 2026 Pitch Plan Revision(20260919-033618).pdf, pages 9 to 10; Ready SET Co. Year 2 Strategic Plan(20260919-033618).pdf, pages 9 to 10. Remove the wealth fund as a C-hour “Reserve Bank”, convertibility and “circulating currency”. Retain cooperative development, contribution record",
+      "summary": "The plan names this historical work in its correction register. This records critical engagement with the earlier document, not endorsement of the superseded mechanisms.",
+      "identityNote": "Related Markdown found by its internal Year 2 Strategic Plan heading. The timestamped Ready SET Co. Year 2 PDF in Appendix B5 was not located, and its quoted C-hour passages are not in this copy; edition equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording."
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "target": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/Spec-Driven_AI_Governance_Architecture_Australia.pdf",
+        "title": "Spec-Driven AI Governance Architecture Australia"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/plan-source.json",
+      "locator": "DOCX sourceIndex 324; data/references.json entry ai-governance",
+      "excerpt": "B6. Political Ethics, Technology, and Australian Law(20260919-033841).pdf, page 2; Spec-Driven AI Governance Architecture Australia(3).pdf, page 11; Local Government 2Funding Inquiry Submission(20260917-135841).pdf, pages 2 to 3. Remove claims that the purpose is to monetise community cont",
+      "summary": "The plan names this historical work in its correction register. This records critical engagement with the earlier document, not endorsement of the superseded mechanisms.",
+      "identityNote": "Title-matched PDF for Appendix B6. The numbered PDF edition was not located; equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording."
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "target": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/Local Government 2Funding Inquiry Submission.pdf",
+        "title": "Local Government Funding Inquiry Submission"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/plan-source.json",
+      "locator": "DOCX sourceIndex 324; data/references.json entry local-government",
+      "excerpt": "B6. Political Ethics, Technology, and Australian Law(20260919-033841).pdf, page 2; Spec-Driven AI Governance Architecture Australia(3).pdf, page 11; Local Government 2Funding Inquiry Submission(20260917-135841).pdf, pages 2 to 3. Remove claims that the purpose is to monetise community cont",
+      "summary": "The plan names this historical work in its correction register. This records critical engagement with the earlier document, not endorsement of the superseded mechanisms.",
+      "identityNote": "Title-matched supplied submission for Appendix B6. The timestamped edition was not located. No correction of a public parliamentary record is implied. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording."
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "target": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/Virtual_Minjerribah__Time_Simulations_&_Data.md",
+        "title": "Virtual Minjerribah: Time Simulations and Data"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/plan-source.json",
+      "locator": "DOCX sourceIndex 326; data/references.json entry virtual-time",
+      "excerpt": "B7. Unpaid Work, C-Hours, Societal Costs(1).pdf, pages 2 and 11; Legislative Strategy for Regenerative Assets(20260919-033619).pdf, page 8; Virtual Minjerribah: Time Simulations & Data(20260919-024742).pdf, page 3. Remove monetary underwriting and guaranteed redemption value. Community ass",
+      "summary": "The plan names this historical work in its correction register. This records critical engagement with the earlier document, not endorsement of the superseded mechanisms.",
+      "identityNote": "Related Markdown edition for Appendix B7. The timestamped PDF was not located; equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording."
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "target": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/Shared Table Initiative.md",
+        "title": "Shared Table Initiative"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/plan-source.json",
+      "locator": "DOCX sourceIndex 328; data/references.json entry shared-table",
+      "excerpt": "B9. Australian Community Project Rollout Plan.pdf, page 6; Local Islands Narrative Strategy(20260919-025101).pdf, pages 6 to 7; Shared Table Initiative(20260919-025101).pdf, page 4. Remove “purchasing power”, liquidity claims and promised conversion into tickets, rate discounts, ferry vouc",
+      "summary": "The plan names this historical work in its correction register. This records critical engagement with the earlier document, not endorsement of the superseded mechanisms.",
+      "identityNote": "Title-matched Markdown for Appendix B9. The timestamped PDF was not located; equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording."
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "target": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/Queenslands Heart-First Ai Surge Plan.pdf",
+        "title": "Queenslands Heart-First AI Surge Plan"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/plan-source.json",
+      "locator": "DOCX sourceIndex 329; data/references.json entry queensland-surge",
+      "excerpt": "B10. Queenslands Heart-First Ai Surge Plan(20260917-135739).pdf, page 6; Australia's Olympic Space Gambit(20260919-024829).pdf, pages 2, 5, 7 and 11; GAJRA Earth-Space-AI Summit(20260919-024829).pdf, page 4. Remove C-hour payment for health services, financial underwriting and automatic ex",
+      "summary": "The plan names this historical work in its correction register. This records critical engagement with the earlier document, not endorsement of the superseded mechanisms.",
+      "identityNote": "Title-matched PDF for Appendix B10. The timestamped edition was not located; equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording."
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "target": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/Australia's Olympic Space Gambit.pdf",
+        "title": "Australia's Olympic Space Gambit"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/plan-source.json",
+      "locator": "DOCX sourceIndex 329; data/references.json entry olympic-space",
+      "excerpt": "B10. Queenslands Heart-First Ai Surge Plan(20260917-135739).pdf, page 6; Australia's Olympic Space Gambit(20260919-024829).pdf, pages 2, 5, 7 and 11; GAJRA Earth-Space-AI Summit(20260919-024829).pdf, page 4. Remove C-hour payment for health services, financial underwriting and automatic ex",
+      "summary": "The plan names this historical work in its correction register. This records critical engagement with the earlier document, not endorsement of the superseded mechanisms.",
+      "identityNote": "Title-matched PDF for Appendix B10. The timestamped edition was not located; equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording."
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "target": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/GAJRA Earth-Space-AI Summit.pdf",
+        "title": "GAJRA Earth-Space-AI Summit"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/plan-source.json",
+      "locator": "DOCX sourceIndex 329; data/references.json entry gajra-summit",
+      "excerpt": "B10. Queenslands Heart-First Ai Surge Plan(20260917-135739).pdf, page 6; Australia's Olympic Space Gambit(20260919-024829).pdf, pages 2, 5, 7 and 11; GAJRA Earth-Space-AI Summit(20260919-024829).pdf, page 4. Remove C-hour payment for health services, financial underwriting and automatic ex",
+      "summary": "The plan names this historical work in its correction register. This records critical engagement with the earlier document, not endorsement of the superseded mechanisms.",
+      "identityNote": "Title-matched PDF for Appendix B10. The timestamped edition was not located; equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording."
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "target": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/Virtual_Minjerribah_Design_Document.md",
+        "title": "Virtual Minjerribah Design Document"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/plan-source.json",
+      "locator": "DOCX sourceIndex 333; data/references.json entry virtual-design",
+      "excerpt": "B13. Virtual Minjerribah Design Document.pdf, page 13; Web3 Sensorium for Science Debate(20260919-004710).pdf, page 24; Generative Simulation Engine & Asset Pipeline for Quandamooka Country.pdf, page 12. Clarify “time-bank currency”, redeemable resource credits and time-banking references.",
+      "summary": "The plan names this historical work in its correction register. This records critical engagement with the earlier document, not endorsement of the superseded mechanisms.",
+      "identityNote": "Related Markdown edition for Appendix B13. The PDF was not located; equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording."
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "target": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/Generative_Simulation_Engine_&_Asset_Pipeline_for_Quandamooka_Country.md",
+        "title": "Generative Simulation Engine and Asset Pipeline for Quandamooka Country"
+      },
+      "type": "cites",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/plan-source.json",
+      "locator": "DOCX sourceIndex 333; data/references.json entry simulation-engine",
+      "excerpt": "B13. Virtual Minjerribah Design Document.pdf, page 13; Web3 Sensorium for Science Debate(20260919-004710).pdf, page 24; Generative Simulation Engine & Asset Pipeline for Quandamooka Country.pdf, page 12. Clarify “time-bank currency”, redeemable resource credits and time-banking references.",
+      "summary": "The plan names this historical work in its correction register. This records critical engagement with the earlier document, not endorsement of the superseded mechanisms.",
+      "identityNote": "Related Markdown edition for Appendix B13. The PDF was not located; equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording."
+    },
+    {
+      "source": {
+        "repo": "installing-the-missing-middle",
+        "path": "content/plan.md",
+        "title": "Installing the Missing Middle"
+      },
+      "target": {
+        "repo": "installing-the-missing-middle",
+        "path": "documents/originals/A Fair Go for the AI Age_ Postcode-Level Sovereign Compute as Shared National Infrastructure(20261029-080505).docx",
+        "title": "A Fair Go for the AI Age: Postcode-Level Sovereign Compute"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/installing-the-missing-middle/blob/main/content/plan.md#L31",
+      "locator": "D01; content/plan.md lines 31, 83, 199; content/sources.json documents entry D01",
+      "excerpt": "agreed finite return and an exit, rather than a perpetual claim over community income. As co-operatives buy in and take ownership, capital becomes available for further installations. Renewal funding keeps the asset useful through changing hardware generations.\n\nSources: D01, D09, P01, P02",
+      "summary": "National rationale for shared community compute.",
+      "referenceNumber": "D01",
+      "identityNote": "Reference identifier resolved through content/sources.json to this preserved local file. The register also records an upstream source URL: https://raw.githubusercontent.com/auraofintelligence/Redlands_discovers_Luke_Hayes/2a8990819b78fda139f9948068f9bdfdd9fa58d9/references/files/hayes-fair-go-ai-age-postcode-sovereign-compute-2026-08-18.docx"
+    },
+    {
+      "source": {
+        "repo": "installing-the-missing-middle",
+        "path": "content/plan.md",
+        "title": "Installing the Missing Middle"
+      },
+      "target": {
+        "repo": "installing-the-missing-middle",
+        "path": "documents/originals/Aura_Genesis_Children_and_Teens_Australian_Care(2).docx",
+        "title": "Aura Genesis for Children and Young People in Australian Care"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/installing-the-missing-middle/blob/main/content/plan.md#L151",
+      "locator": "D03; content/plan.md lines 151, 169; content/sources.json documents entry D03",
+      "excerpt": " and supported everyday learning: creative work, self-understanding, legal relevance, mentoring and a continuing record through moves and transitions. It connects into opportunities for adulthood and small school pilots. This is a distinct pathway from the adult hyperbaric programme. [D03]",
+      "summary": "Child and youth learning, care continuity, Verse Box and opportunities for adulthood.",
+      "referenceNumber": "D03",
+      "identityNote": "Reference identifier resolved through content/sources.json to this preserved local file. The register also records an upstream source URL: https://raw.githubusercontent.com/auraofintelligence/aura-child-services/4d879d2eb14c46fd7ea4292760ac9e9fc5ada96f/documents/Aura_Genesis_Children_and_Teens_Australian_Care.docx"
+    },
+    {
+      "source": {
+        "repo": "installing-the-missing-middle",
+        "path": "content/plan.md",
+        "title": "Installing the Missing Middle"
+      },
+      "target": {
+        "repo": "installing-the-missing-middle",
+        "path": "documents/originals/Aura_Genesis_Geode_Development_Edition_3(4).pdf",
+        "title": "Aura Genesis Geode Development, Edition 3"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/installing-the-missing-middle/blob/main/content/plan.md#L143",
+      "locator": "D04; content/plan.md lines 143, 159, 163, 167, 169; content/sources.json documents entry D04",
+      "excerpt": "retaining their data, corrections and digital twins. Workloads include retrieval, personal-model development, inference, specialist agents, media processing, memory palaces and chosen device connections. Ordinary screens, voice, lists and maps remain available alongside XR. [D04, D05, D07]",
+      "summary": "Genesis, personal models, materials, hub workloads and civic infrastructure; especially page 37.",
+      "referenceNumber": "D04",
+      "identityNote": "Reference identifier resolved through content/sources.json to this preserved local file. The register also records an upstream source URL: https://raw.githubusercontent.com/auraofintelligence/open-record-luke-nathan-hayes/e4ffea29e5ba99ec4a3caa256277658bb87d3fb0/documents/supplementary/Aura_Genesis_Geode_Development_Edition_3.pdf"
+    },
+    {
+      "source": {
+        "repo": "installing-the-missing-middle",
+        "path": "content/plan.md",
+        "title": "Installing the Missing Middle"
+      },
+      "target": {
+        "repo": "installing-the-missing-middle",
+        "path": "documents/originals/Aura_Teacher_Training_60_Days(7).pdf",
+        "title": "Aura Teacher Training: 60 Days"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/installing-the-missing-middle/blob/main/content/plan.md#L109",
+      "locator": "D05; content/plan.md lines 109, 135, 143, 169, 259, 319; content/sources.json documents entry D05",
+      "excerpt": "ur. It includes asset identifiers, warranties, measured results, operating instructions, training records, maintenance arrangements and a usable digital twin of the installed environment. The co-operative receives an asset it understands how to operate and maintain.\n\nSources: D09, D05, P02",
+      "summary": "Sixty-day learning programme; Days 41–42 directly connect rack deployment and distributed continuity.",
+      "referenceNumber": "D05",
+      "identityNote": "Reference identifier resolved through content/sources.json to this preserved local file. The register also records an upstream source URL: https://raw.githubusercontent.com/auraofintelligence/Redlands_discovers_Luke_Hayes/2a8990819b78fda139f9948068f9bdfdd9fa58d9/references/files/hayes-aura-teacher-training-sixty-days-2026-10-14.pdf"
+    },
+    {
+      "source": {
+        "repo": "installing-the-missing-middle",
+        "path": "content/plan.md",
+        "title": "Installing the Missing Middle"
+      },
+      "target": {
+        "repo": "installing-the-missing-middle",
+        "path": "documents/originals/Aura_of_Intelligence_Adaptive_Whole_of_Life_Support(2).docx",
+        "title": "Aura of Intelligence for Adaptive Whole-of-Life Support"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/installing-the-missing-middle/blob/main/content/plan.md#L147",
+      "locator": "D06; content/plan.md lines 147, 169; content/sources.json documents entry D06",
+      "excerpt": ", ageing, changes of home and changes of care provider. Meaningful media, spatial memory palaces, accessible interfaces and relevant personal context support the intended continuity. The personal Aura remains connected to the person’s wider life, not confined to one service category. [D06]",
+      "summary": "Dementia, disability, ageing, personal records and changes of care or home.",
+      "referenceNumber": "D06",
+      "identityNote": "Reference identifier resolved through content/sources.json to this preserved local file. The register also records an upstream source URL: https://raw.githubusercontent.com/auraofintelligence/aura-whole-of-life/9197431e5064a8c9ebdea8d36f9ef79561e8a2aa/documents/Aura_of_Intelligence_Adaptive_Whole_of_Life_Support.docx"
+    },
+    {
+      "source": {
+        "repo": "installing-the-missing-middle",
+        "path": "content/plan.md",
+        "title": "Installing the Missing Middle"
+      },
+      "target": {
+        "repo": "installing-the-missing-middle",
+        "path": "documents/originals/Aura_of_Intelligence_Tourism_and_Domestic_Travel(2).docx",
+        "title": "Aura of Intelligence for Tourism and Domestic Travel"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/installing-the-missing-middle/blob/main/content/plan.md#L143",
+      "locator": "D07; content/plan.md lines 143, 155, 169, 199; content/sources.json documents entry D07",
+      "excerpt": "retaining their data, corrections and digital twins. Workloads include retrieval, personal-model development, inference, specialist agents, media processing, memory palaces and chosen device connections. Ordinary screens, voice, lists and maps remain available alongside XR. [D04, D05, D07]",
+      "summary": "Qualified-self development through travel; operator, volunteer and public-service connections.",
+      "referenceNumber": "D07",
+      "identityNote": "Reference identifier resolved through content/sources.json to this preserved local file. The register also records an upstream source URL: https://raw.githubusercontent.com/auraofintelligence/aura-tourism/7c2b6af8cf109475444597d8a9b3760aa593b081/sources/originals/Aura_of_Intelligence_Tourism_and_Domestic_Travel.docx"
+    },
+    {
+      "source": {
+        "repo": "installing-the-missing-middle",
+        "path": "content/plan.md",
+        "title": "Installing the Missing Middle"
+      },
+      "target": {
+        "repo": "installing-the-missing-middle",
+        "path": "documents/originals/Building an Australian Legal RAG System(20261029-080516).pdf",
+        "title": "Building an Australian Legal RAG System"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/installing-the-missing-middle/blob/main/content/plan.md#L289",
+      "locator": "D08; content/plan.md lines 289; content/sources.json documents entry D08",
+      "excerpt": "m archive wording, the plan and agent briefs carry the current direction, with the difference recorded. This is especially important for the federation structure, Brad’s core-team role, non-monetary C-Hour and the intended progression of the software.\n\nSources: D08, D11, P06, P07, P08, P09",
+      "summary": "Legal intelligence design background; the current project direction governs development.",
+      "referenceNumber": "D08",
+      "identityNote": "Reference identifier resolved through content/sources.json to this preserved local file. The register also records an upstream source URL: https://raw.githubusercontent.com/auraofintelligence/aura-disaster-resilience/e781e7c2f24c2cf38f6ab422790247cde86b889f/sources/documents/Building%20an%20Australian%20Legal%20RAG%20System.pdf"
+    },
+    {
+      "source": {
+        "repo": "installing-the-missing-middle",
+        "path": "content/plan.md",
+        "title": "Installing the Missing Middle"
+      },
+      "target": {
+        "repo": "installing-the-missing-middle",
+        "path": "documents/originals/Do Not Put All Our Eggs in One Basket(9).docx",
+        "title": "Do Not Put All Our Eggs in One Basket"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/installing-the-missing-middle/blob/main/content/plan.md#L31",
+      "locator": "D09; content/plan.md lines 31, 109, 207, 229, 259; content/sources.json documents entry D09",
+      "excerpt": "agreed finite return and an exit, rather than a perpetual claim over community income. As co-operatives buy in and take ownership, capital becomes available for further installations. Renewal funding keeps the asset useful through changing hardware generations.\n\nSources: D01, D09, P01, P02",
+      "summary": "Distributed infrastructure discussion and carried-forward capital planning assumptions.",
+      "referenceNumber": "D09",
+      "identityNote": "Reference identifier resolved through content/sources.json to this preserved local file. The register also records an upstream source URL: https://raw.githubusercontent.com/auraofintelligence/aura-disaster-resilience/e781e7c2f24c2cf38f6ab422790247cde86b889f/sources/documents/Do%20Not%20Put%20All%20Our%20Eggs%20in%20One%20Basket.docx"
+    },
+    {
+      "source": {
+        "repo": "installing-the-missing-middle",
+        "path": "content/plan.md",
+        "title": "Installing the Missing Middle"
+      },
+      "target": {
+        "repo": "installing-the-missing-middle",
+        "path": "documents/originals/Fiji_Australia_Vuvale_Union_Submission_Luke_Nathan_Hayes_2026(20261029-080505).docx",
+        "title": "Fiji–Australia Vuvale Union Submission"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/installing-the-missing-middle/blob/main/content/plan.md#L199",
+      "locator": "D10; content/plan.md lines 199, 229; content/sources.json documents entry D10",
+      "excerpt": "r automatic conversion into equipment ownership. Paid work, investment returns, member interests and operating expenses have their own financial arrangements. Older archive wording is retained in originals but does not override this current direction.\n\nSources: D01, D07, D10, P04, P05, P09",
+      "summary": "Regional relationships, ownership, workforce and public-purpose development.",
+      "referenceNumber": "D10",
+      "identityNote": "Reference identifier resolved through content/sources.json to this preserved local file. The register also records an upstream source URL: https://raw.githubusercontent.com/auraofintelligence/UNGA81-Luke-Hayes/12afc71ba7375a2096ab4c307934198568e58bed/documents/fiji-australia-vuvale-union-submission.docx"
+    },
+    {
+      "source": {
+        "repo": "installing-the-missing-middle",
+        "path": "content/plan.md",
+        "title": "Installing the Missing Middle"
+      },
+      "target": {
+        "repo": "installing-the-missing-middle",
+        "path": "documents/originals/SETCo 2026 Pitch Plan Revision(20261029-080533).pdf",
+        "title": "Ready SET Co-op: 2026 Strategy Archive"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/installing-the-missing-middle/blob/main/content/plan.md#L135",
+      "locator": "D13; content/plan.md lines 135; content/sources.json documents entry D13",
+      "excerpt": "greed succession. Experienced owners and staff can pass on supplier relationships, quoting methods, uncommon faults and practical judgement through paid mentoring. The programme builds on the industry’s existing expertise rather than pretending software replaces it.\n\nSources: D05, D13, P05",
+      "summary": "Earlier organisational and workforce design; read with current naming and the non-monetary C-Hour direction.",
+      "referenceNumber": "D13",
+      "identityNote": "Reference identifier resolved through content/sources.json to this preserved local file. The register also records an upstream source URL: https://raw.githubusercontent.com/auraofintelligence/Redlands_discovers_Luke_Hayes/2a8990819b78fda139f9948068f9bdfdd9fa58d9/references/files/hayes-ready-set-co-2026-strategy-undated.pdf"
+    },
+    {
+      "source": {
+        "repo": "installing-the-missing-middle",
+        "path": "content/plan.md",
+        "title": "Installing the Missing Middle"
+      },
+      "target": {
+        "repo": "installing-the-missing-middle",
+        "path": "documents/originals/Web3 Sensorium for Science Debate(20261029-083308).pdf",
+        "title": "Global Sensorium: Scientific Models and Debate"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/installing-the-missing-middle/blob/main/content/plan.md#L163",
+      "locator": "D14; content/plan.md lines 163, 169; content/sources.json documents entry D14",
+      "excerpt": "simulation. The Global Sensorium adds Earth and space modelling, sensor data, reproducible experiments and side-by-side comparison of established and unconventional hypotheses. Communities can develop their own models and questions rather than receiving a single imposed account. [D04, D14]",
+      "summary": "Earth-space digital twins, sensor pipelines, simulation, model comparison and community science.",
+      "referenceNumber": "D14",
+      "identityNote": "Reference identifier resolved through content/sources.json to this preserved local file. The register also records an upstream source URL: https://raw.githubusercontent.com/auraofintelligence/Redlands_discovers_Luke_Hayes/2a8990819b78fda139f9948068f9bdfdd9fa58d9/references/files/hayes-decentralized-global-sensorium-strategic-plan-undated.pdf"
+    },
+    {
+      "source": {
+        "repo": "escape-room-team-building",
+        "path": "content/plan.md",
+        "title": "Escape Room Team Building: ROUND ONE Australian escape room network business plan"
+      },
+      "target": {
+        "repo": "escape-room-team-building",
+        "path": "documents/originals/A Fair Go for the AI Age_ Postcode-Level Sovereign Compute as Shared National Infrastructure(20261029-080505).docx",
+        "title": "A Fair Go for the AI Age: Postcode-Level Sovereign Compute"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/escape-room-team-building/blob/main/content/plan.md#L481",
+      "locator": "D01; content/plan.md lines 481; content/sources.json documents entry D01",
+      "excerpt": "tes are linked.\r\n\r\nD01 [A Fair Go for the AI Age: Postcode-Level Sovereign Compute](https://raw.githubusercontent.com/auraofintelligence/Redlands_discovers_Luke_Hayes/2a8990819b78fda139f9948068f9bdfdd9fa58d9/references/files/hayes-fair-go-ai-age-postcode-sovereign-compute-2026-08-18.docx)\r",
+      "summary": "Listed in the plan's own source register. No numbered in-text use was located in the preceding body, so the extent of substantive influence is not established.",
+      "referenceNumber": "D01",
+      "identityNote": "Reference identifier resolved through content/sources.json to this preserved local file. The register also records an upstream source URL: https://raw.githubusercontent.com/auraofintelligence/Redlands_discovers_Luke_Hayes/2a8990819b78fda139f9948068f9bdfdd9fa58d9/references/files/hayes-fair-go-ai-age-postcode-sovereign-compute-2026-08-18.docx"
+    },
+    {
+      "source": {
+        "repo": "escape-room-team-building",
+        "path": "content/plan.md",
+        "title": "Escape Room Team Building: ROUND ONE Australian escape room network business plan"
+      },
+      "target": {
+        "repo": "escape-room-team-building",
+        "path": "documents/originals/AUKUS_Public_Inquiry_Submission_Luke_Nathan_Hayes_2026(20261029-080505).docx",
+        "title": "AUKUS Public Inquiry Submission"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/escape-room-team-building/blob/main/content/plan.md#L483",
+      "locator": "D02; content/plan.md lines 483; content/sources.json documents entry D02",
+      "excerpt": "/hayes-fair-go-ai-age-postcode-sovereign-compute-2026-08-18.docx)\r\n\r\nD02 [AUKUS Public Inquiry Submission](https://raw.githubusercontent.com/auraofintelligence/UNGA81-Luke-Hayes/12afc71ba7375a2096ab4c307934198568e58bed/documents/AUKUS_Public_Inquiry_Submission_Luke_Nathan_Hayes_2026.docx)\r",
+      "summary": "Listed in the plan's own source register. No numbered in-text use was located in the preceding body, so the extent of substantive influence is not established.",
+      "referenceNumber": "D02",
+      "identityNote": "Reference identifier resolved through content/sources.json to this preserved local file. The register also records an upstream source URL: https://raw.githubusercontent.com/auraofintelligence/UNGA81-Luke-Hayes/12afc71ba7375a2096ab4c307934198568e58bed/documents/AUKUS_Public_Inquiry_Submission_Luke_Nathan_Hayes_2026.docx"
+    },
+    {
+      "source": {
+        "repo": "escape-room-team-building",
+        "path": "content/plan.md",
+        "title": "Escape Room Team Building: ROUND ONE Australian escape room network business plan"
+      },
+      "target": {
+        "repo": "escape-room-team-building",
+        "path": "documents/originals/Aura_Genesis_Children_and_Teens_Australian_Care(2).docx",
+        "title": "Aura Genesis for Children and Young People in Australian Care"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/escape-room-team-building/blob/main/content/plan.md#L172",
+      "locator": "D03; content/plan.md lines 172, 373, 403, 459, 485; content/sources.json documents entry D03",
+      "excerpt": "t limit prevents treating a consumer single-room setup as a validated multi-room radio system.\r\n\r\nGame controls must function independently of transcription. Recording, retention, personal Aura continuity, research and publication require separate controls.\r\n\r\nSources: R107, D03, D04, P01\r",
+      "summary": "Age-appropriate creative challenges, continuity through transitions, personal agency, supported learning and concrete opportunities as young people enter adulthood.",
+      "referenceNumber": "D03",
+      "identityNote": "Reference identifier resolved through content/sources.json to this preserved local file. The register also records an upstream source URL: https://raw.githubusercontent.com/auraofintelligence/aura-child-services/4d879d2eb14c46fd7ea4292760ac9e9fc5ada96f/documents/Aura_Genesis_Children_and_Teens_Australian_Care.docx"
+    },
+    {
+      "source": {
+        "repo": "escape-room-team-building",
+        "path": "content/plan.md",
+        "title": "Escape Room Team Building: ROUND ONE Australian escape room network business plan"
+      },
+      "target": {
+        "repo": "escape-room-team-building",
+        "path": "documents/originals/Aura_Genesis_Geode_Development_Edition_3(4).pdf",
+        "title": "Aura Genesis Geode Development, Edition 3"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/escape-room-team-building/blob/main/content/plan.md#L172",
+      "locator": "D04; content/plan.md lines 172, 373, 403, 459, 487; content/sources.json documents entry D04",
+      "excerpt": "t limit prevents treating a consumer single-room setup as a validated multi-room radio system.\r\n\r\nGame controls must function independently of transcription. Recording, retention, personal Aura continuity, research and publication require separate controls.\r\n\r\nSources: R107, D03, D04, P01\r",
+      "summary": "Personal-context records, reflection, simulation, selected sensor observations and connected civic/creative applications. Adult clinical/HBOT components stay in their separate programme.",
+      "referenceNumber": "D04",
+      "identityNote": "Reference identifier resolved through content/sources.json to this preserved local file. The register also records an upstream source URL: https://raw.githubusercontent.com/auraofintelligence/open-record-luke-nathan-hayes/e4ffea29e5ba99ec4a3caa256277658bb87d3fb0/documents/supplementary/Aura_Genesis_Geode_Development_Edition_3.pdf"
+    },
+    {
+      "source": {
+        "repo": "escape-room-team-building",
+        "path": "content/plan.md",
+        "title": "Escape Room Team Building: ROUND ONE Australian escape room network business plan"
+      },
+      "target": {
+        "repo": "escape-room-team-building",
+        "path": "documents/originals/Aura_Teacher_Training_60_Days(7).pdf",
+        "title": "Aura Teacher Training: 60 Days"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/escape-room-team-building/blob/main/content/plan.md#L17",
+      "locator": "D05; content/plan.md lines 17, 180, 373, 387, 403, 421, 459, 489; content/sources.json documents entry D05",
+      "excerpt": " learning across visits. [p4a-xyz-cinema](https://github.com/auraofintelligence/p4a-xyz-cinema) connects local stories, civic scenarios and public explanations. Paid contractors supply creative, trade and specialist work; AI assists research and computation.\r\n\r\nSources: D05, D07, P01, P10\r",
+      "summary": "Personal language and cultural meaning; observations separate from interpretations; repair; transfer tasks; Days 41–42 connect physical dependencies, XR installation rehearsal, commissioning and continuity.",
+      "referenceNumber": "D05",
+      "identityNote": "Reference identifier resolved through content/sources.json to this preserved local file. The register also records an upstream source URL: https://raw.githubusercontent.com/auraofintelligence/Redlands_discovers_Luke_Hayes/2a8990819b78fda139f9948068f9bdfdd9fa58d9/references/files/hayes-aura-teacher-training-sixty-days-2026-10-14.pdf"
+    },
+    {
+      "source": {
+        "repo": "escape-room-team-building",
+        "path": "content/plan.md",
+        "title": "Escape Room Team Building: ROUND ONE Australian escape room network business plan"
+      },
+      "target": {
+        "repo": "escape-room-team-building",
+        "path": "documents/originals/Aura_of_Intelligence_Adaptive_Whole_of_Life_Support(2).docx",
+        "title": "Aura of Intelligence for Adaptive Whole-of-Life Support"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/escape-room-team-building/blob/main/content/plan.md#L180",
+      "locator": "D06; content/plan.md lines 180, 387, 421, 491; content/sources.json documents entry D06",
+      "excerpt": ", demonstration, checks and acceptance. Record useful faults and corrections. Cost paid learning, filming, editing, mentoring and handover alongside installation. Lessons support skilled work; licensed and specialist work stays with the relevant qualified people.\r\n\r\nSources: D05, D06, P05\r",
+      "summary": "Participant-directed support, communication and access preferences, revisable personal context, transitions between home and services, contribution and learning through later life.",
+      "referenceNumber": "D06",
+      "identityNote": "Reference identifier resolved through content/sources.json to this preserved local file. The register also records an upstream source URL: https://raw.githubusercontent.com/auraofintelligence/aura-whole-of-life/9197431e5064a8c9ebdea8d36f9ef79561e8a2aa/documents/Aura_of_Intelligence_Adaptive_Whole_of_Life_Support.docx"
+    },
+    {
+      "source": {
+        "repo": "escape-room-team-building",
+        "path": "content/plan.md",
+        "title": "Escape Room Team Building: ROUND ONE Australian escape room network business plan"
+      },
+      "target": {
+        "repo": "escape-room-team-building",
+        "path": "documents/originals/Aura_of_Intelligence_Tourism_and_Domestic_Travel(2).docx",
+        "title": "Aura of Intelligence for Tourism and Domestic Travel"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/escape-room-team-building/blob/main/content/plan.md#L17",
+      "locator": "D07; content/plan.md lines 17, 124, 459, 493; content/sources.json documents entry D07",
+      "excerpt": " learning across visits. [p4a-xyz-cinema](https://github.com/auraofintelligence/p4a-xyz-cinema) connects local stories, civic scenarios and public explanations. Paid contractors supply creative, trade and specialist work; AI assists research and computation.\r\n\r\nSources: D05, D07, P01, P10\r",
+      "summary": "Before/during/after travel, operator-defined offers, group negotiation, personal learning, transport information, referral-income visibility and paid host work.",
+      "referenceNumber": "D07",
+      "identityNote": "Reference identifier resolved through content/sources.json to this preserved local file. The register also records an upstream source URL: https://raw.githubusercontent.com/auraofintelligence/aura-tourism/7c2b6af8cf109475444597d8a9b3760aa593b081/sources/originals/Aura_of_Intelligence_Tourism_and_Domestic_Travel.docx"
+    },
+    {
+      "source": {
+        "repo": "escape-room-team-building",
+        "path": "content/plan.md",
+        "title": "Escape Room Team Building: ROUND ONE Australian escape room network business plan"
+      },
+      "target": {
+        "repo": "escape-room-team-building",
+        "path": "documents/originals/Building an Australian Legal RAG System(20261029-080516).pdf",
+        "title": "Building an Australian Legal RAG System"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/escape-room-team-building/blob/main/content/plan.md#L495",
+      "locator": "D08; content/plan.md lines 495; content/sources.json documents entry D08",
+      "excerpt": "f_Intelligence_Tourism_and_Domestic_Travel.docx)\r\n\r\nD08 [Building an Australian Legal RAG System](https://raw.githubusercontent.com/auraofintelligence/aura-disaster-resilience/e781e7c2f24c2cf38f6ab422790247cde86b889f/sources/documents/Building%20an%20Australian%20Legal%20RAG%20System.pdf)\r",
+      "summary": "Listed in the plan's own source register. No numbered in-text use was located in the preceding body, so the extent of substantive influence is not established.",
+      "referenceNumber": "D08",
+      "identityNote": "Reference identifier resolved through content/sources.json to this preserved local file. The register also records an upstream source URL: https://raw.githubusercontent.com/auraofintelligence/aura-disaster-resilience/e781e7c2f24c2cf38f6ab422790247cde86b889f/sources/documents/Building%20an%20Australian%20Legal%20RAG%20System.pdf"
+    },
+    {
+      "source": {
+        "repo": "escape-room-team-building",
+        "path": "content/plan.md",
+        "title": "Escape Room Team Building: ROUND ONE Australian escape room network business plan"
+      },
+      "target": {
+        "repo": "escape-room-team-building",
+        "path": "documents/originals/Do Not Put All Our Eggs in One Basket(9).docx",
+        "title": "Do Not Put All Our Eggs in One Basket"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/escape-room-team-building/blob/main/content/plan.md#L497",
+      "locator": "D09; content/plan.md lines 497; content/sources.json documents entry D09",
+      "excerpt": "20an%20Australian%20Legal%20RAG%20System.pdf)\r\n\r\nD09 [Do Not Put All Our Eggs in One Basket](https://raw.githubusercontent.com/auraofintelligence/aura-disaster-resilience/e781e7c2f24c2cf38f6ab422790247cde86b889f/sources/documents/Do%20Not%20Put%20All%20Our%20Eggs%20in%20One%20Basket.docx)\r",
+      "summary": "Listed in the plan's own source register. No numbered in-text use was located in the preceding body, so the extent of substantive influence is not established.",
+      "referenceNumber": "D09",
+      "identityNote": "Reference identifier resolved through content/sources.json to this preserved local file. The register also records an upstream source URL: https://raw.githubusercontent.com/auraofintelligence/aura-disaster-resilience/e781e7c2f24c2cf38f6ab422790247cde86b889f/sources/documents/Do%20Not%20Put%20All%20Our%20Eggs%20in%20One%20Basket.docx"
+    },
+    {
+      "source": {
+        "repo": "escape-room-team-building",
+        "path": "content/plan.md",
+        "title": "Escape Room Team Building: ROUND ONE Australian escape room network business plan"
+      },
+      "target": {
+        "repo": "escape-room-team-building",
+        "path": "documents/originals/Fiji_Australia_Vuvale_Union_Submission_Luke_Nathan_Hayes_2026(20261029-080505).docx",
+        "title": "Fiji–Australia Vuvale Union Submission"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/escape-room-team-building/blob/main/content/plan.md#L499",
+      "locator": "D10; content/plan.md lines 499; content/sources.json documents entry D10",
+      "excerpt": "rces/documents/Do%20Not%20Put%20All%20Our%20Eggs%20in%20One%20Basket.docx)\r\n\r\nD10 [Fiji–Australia Vuvale Union Submission](https://raw.githubusercontent.com/auraofintelligence/UNGA81-Luke-Hayes/12afc71ba7375a2096ab4c307934198568e58bed/documents/fiji-australia-vuvale-union-submission.docx)\r",
+      "summary": "Listed in the plan's own source register. No numbered in-text use was located in the preceding body, so the extent of substantive influence is not established.",
+      "referenceNumber": "D10",
+      "identityNote": "Reference identifier resolved through content/sources.json to this preserved local file. The register also records an upstream source URL: https://raw.githubusercontent.com/auraofintelligence/UNGA81-Luke-Hayes/12afc71ba7375a2096ab4c307934198568e58bed/documents/fiji-australia-vuvale-union-submission.docx"
+    },
+    {
+      "source": {
+        "repo": "escape-room-team-building",
+        "path": "content/plan.md",
+        "title": "Escape Room Team Building: ROUND ONE Australian escape room network business plan"
+      },
+      "target": {
+        "repo": "escape-room-team-building",
+        "path": "documents/originals/Ocean_of_Peace_Alliance_Veitacini_Treaty_Submission_Luke_Nathan_Hayes_2026(20261029-080506).docx",
+        "title": "Ocean of Peace Alliance / Veitacini Treaty Submission"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/escape-room-team-building/blob/main/content/plan.md#L503",
+      "locator": "D12; content/plan.md lines 503; content/sources.json documents entry D12",
+      "excerpt": "lding/sources.html#D11)\r\n\r\nD12 [Ocean of Peace Alliance / Veitacini Treaty Submission](https://raw.githubusercontent.com/auraofintelligence/UNGA81-Luke-Hayes/12afc71ba7375a2096ab4c307934198568e58bed/documents/Ocean_of_Peace_Alliance_Veitacini_Treaty_Submission_Luke_Nathan_Hayes_2026.docx)\r",
+      "summary": "Listed in the plan's own source register. No numbered in-text use was located in the preceding body, so the extent of substantive influence is not established.",
+      "referenceNumber": "D12",
+      "identityNote": "Reference identifier resolved through content/sources.json to this preserved local file. The register also records an upstream source URL: https://raw.githubusercontent.com/auraofintelligence/UNGA81-Luke-Hayes/12afc71ba7375a2096ab4c307934198568e58bed/documents/Ocean_of_Peace_Alliance_Veitacini_Treaty_Submission_Luke_Nathan_Hayes_2026.docx"
+    },
+    {
+      "source": {
+        "repo": "escape-room-team-building",
+        "path": "content/plan.md",
+        "title": "Escape Room Team Building: ROUND ONE Australian escape room network business plan"
+      },
+      "target": {
+        "repo": "escape-room-team-building",
+        "path": "documents/originals/SETCo 2026 Pitch Plan Revision(20261029-080533).pdf",
+        "title": "Ready SET Co-op: 2026 Strategy Archive"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/escape-room-team-building/blob/main/content/plan.md#L505",
+      "locator": "D13; content/plan.md lines 505; content/sources.json documents entry D13",
+      "excerpt": "itacini_Treaty_Submission_Luke_Nathan_Hayes_2026.docx)\r\n\r\nD13 [Ready SET Co-op: 2026 Strategy Archive](https://raw.githubusercontent.com/auraofintelligence/Redlands_discovers_Luke_Hayes/2a8990819b78fda139f9948068f9bdfdd9fa58d9/references/files/hayes-ready-set-co-2026-strategy-undated.pdf)\r",
+      "summary": "Listed in the plan's own source register. No numbered in-text use was located in the preceding body, so the extent of substantive influence is not established.",
+      "referenceNumber": "D13",
+      "identityNote": "Reference identifier resolved through content/sources.json to this preserved local file. The register also records an upstream source URL: https://raw.githubusercontent.com/auraofintelligence/Redlands_discovers_Luke_Hayes/2a8990819b78fda139f9948068f9bdfdd9fa58d9/references/files/hayes-ready-set-co-2026-strategy-undated.pdf"
+    },
+    {
+      "source": {
+        "repo": "escape-room-team-building",
+        "path": "content/plan.md",
+        "title": "Escape Room Team Building: ROUND ONE Australian escape room network business plan"
+      },
+      "target": {
+        "repo": "escape-room-team-building",
+        "path": "documents/originals/Web3 Sensorium for Science Debate(20261029-083308).pdf",
+        "title": "Global Sensorium: Scientific Models and Debate"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/escape-room-team-building/blob/main/content/plan.md#L507",
+      "locator": "D14; content/plan.md lines 507; content/sources.json documents entry D14",
+      "excerpt": "-2026-strategy-undated.pdf)\r\n\r\nD14 [Global Sensorium: Scientific Models and Debate](https://raw.githubusercontent.com/auraofintelligence/Redlands_discovers_Luke_Hayes/2a8990819b78fda139f9948068f9bdfdd9fa58d9/references/files/hayes-decentralized-global-sensorium-strategic-plan-undated.pdf)\r",
+      "summary": "Listed in the plan's own source register. No numbered in-text use was located in the preceding body, so the extent of substantive influence is not established.",
+      "referenceNumber": "D14",
+      "identityNote": "Reference identifier resolved through content/sources.json to this preserved local file. The register also records an upstream source URL: https://raw.githubusercontent.com/auraofintelligence/Redlands_discovers_Luke_Hayes/2a8990819b78fda139f9948068f9bdfdd9fa58d9/references/files/hayes-decentralized-global-sensorium-strategic-plan-undated.pdf"
+    },
+    {
+      "source": {
+        "repo": "escape-room-team-building",
+        "path": "content/plan.md",
+        "title": "Escape Room Team Building: ROUND ONE Australian escape room network business plan"
+      },
+      "target": {
+        "repo": "escape-room-team-building",
+        "path": "documents/originals/Local-Government-Funding-Submission-Public-Copy.pdf",
+        "title": "Local Government Funding Inquiry Submission 2, public reference copy"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/escape-room-team-building/blob/main/content/plan.md#L349",
+      "locator": "D15; content/plan.md lines 349, 459, 509; content/sources.json documents entry D15",
+      "excerpt": " not available cash.\r\n\r\nFunding comparisons can include founder capital, host contributions, debt, member capital and negotiated investment. Define ownership, return and any local acquisition terms. C-Hour remains non-monetary and does not reduce the paid-work budget.\r\n\r\nSources: D15, P09\r",
+      "summary": "Council relationships, shared community assets, locally useful digital twins and public-purpose funding. The exact original-upload edition D11 remains separately identified.",
+      "referenceNumber": "D15",
+      "identityNote": "Reference identifier resolved through content/sources.json to this preserved local file. The register also records an upstream source URL: https://raw.githubusercontent.com/auraofintelligence/Redlands_discovers_Luke_Hayes/main/references/files/hayes-local-government-funding-submission-2-undated.pdf"
+    },
+    {
+      "source": {
+        "repo": "Anglican-Diocese-82-Claytons-Amity",
+        "path": "content/proposal.md",
+        "title": "A gift for generations: 82 Claytons Road, Amity partnership proposal"
+      },
+      "target": {
+        "repo": "Anglican-Diocese-82-Claytons-Amity",
+        "path": "documents/31-82-claytons-road-amity-minjerribah.pdf",
+        "title": "82 Claytons Road Amity, Minjerribah"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/Anglican-Diocese-82-Claytons-Amity/blob/main/content/proposal.md#L269",
+      "locator": "References [1]; line 269; content/documents.json id 31",
+      "excerpt": "[82 Claytons Road Amity, Minjerribah](https://auraofintelligence.github.io/Anglican-Diocese-82-Claytons-Amity/documents/31-82-claytons-road-amity-minjerribah.pdf)",
+      "summary": "The proposal explicitly links the preserved source document in reference [1] for property research and ownership history.",
+      "referenceNumber": "1",
+      "identityNote": "Exact local document link matches the repository's document register."
+    },
+    {
+      "source": {
+        "repo": "Anglican-Diocese-82-Claytons-Amity",
+        "path": "content/proposal.md",
+        "title": "A gift for generations: 82 Claytons Road, Amity partnership proposal"
+      },
+      "target": {
+        "repo": "Anglican-Diocese-82-Claytons-Amity",
+        "path": "documents/17-unga81-joyful-responsible-abundance-refined.pdf",
+        "title": "UNGA81 Joyful Responsible Abundance Refined"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/Anglican-Diocese-82-Claytons-Amity/blob/main/content/proposal.md#L273",
+      "locator": "References [3]; line 273; content/documents.json id 17",
+      "excerpt": "[A fair go in the age of intelligence: an invitation to build Joyful Responsible Abundance](https://auraofintelligence.github.io/Anglican-Diocese-82-Claytons-Amity/documents/17-unga81-joyful-responsible-abundance-refined.pdf)",
+      "summary": "The proposal explicitly links the preserved source document in reference [3] as the overarching vision.",
+      "referenceNumber": "3",
+      "identityNote": "Exact local document link matches the repository's document register."
+    },
+    {
+      "source": {
+        "repo": "Anglican-Diocese-82-Claytons-Amity",
+        "path": "content/proposal.md",
+        "title": "A gift for generations: 82 Claytons Road, Amity partnership proposal"
+      },
+      "target": {
+        "repo": "Anglican-Diocese-82-Claytons-Amity",
+        "path": "documents/08-aura-geode-to-macro.md",
+        "title": "AURA GEODE to MACRO"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/Anglican-Diocese-82-Claytons-Amity/blob/main/content/proposal.md#L277",
+      "locator": "References [5]; line 277; content/documents.json id 8",
+      "excerpt": "[AURA GEODE to MACRO](https://auraofintelligence.github.io/Anglican-Diocese-82-Claytons-Amity/documents/08-aura-geode-to-macro.md)",
+      "summary": "The proposal explicitly links the preserved source document in reference [5] for Aura concepts and design work.",
+      "referenceNumber": "5",
+      "identityNote": "Exact local document link matches the repository's document register."
+    },
+    {
+      "source": {
+        "repo": "Anglican-Diocese-82-Claytons-Amity",
+        "path": "content/proposal.md",
+        "title": "A gift for generations: 82 Claytons Road, Amity partnership proposal"
+      },
+      "target": {
+        "repo": "Anglican-Diocese-82-Claytons-Amity",
+        "path": "documents/26-blend-aura-to-unity.docx",
+        "title": "Blend Aura to Unity"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/Anglican-Diocese-82-Claytons-Amity/blob/main/content/proposal.md#L277",
+      "locator": "References [5]; line 277; content/documents.json id 26",
+      "excerpt": "[Blend Aura to Unity](https://auraofintelligence.github.io/Anglican-Diocese-82-Claytons-Amity/documents/26-blend-aura-to-unity.docx)",
+      "summary": "The proposal explicitly links the preserved source document in reference [5] for Aura concepts and design work.",
+      "referenceNumber": "5",
+      "identityNote": "Exact local document link matches the repository's document register."
+    },
+    {
+      "source": {
+        "repo": "Anglican-Diocese-82-Claytons-Amity",
+        "path": "content/proposal.md",
+        "title": "A gift for generations: 82 Claytons Road, Amity partnership proposal"
+      },
+      "target": {
+        "repo": "Anglican-Diocese-82-Claytons-Amity",
+        "path": "documents/07-project-aura-geode-the-alchemical-genesis-of-a-regenerative-civilization.md",
+        "title": "Project Aura Geode The Alchemical Genesis of a Regenerative Civilization"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/Anglican-Diocese-82-Claytons-Amity/blob/main/content/proposal.md#L277",
+      "locator": "References [5]; line 277; content/documents.json id 7",
+      "excerpt": "[Project Aura Geode](https://auraofintelligence.github.io/Anglican-Diocese-82-Claytons-Amity/documents/07-project-aura-geode-the-alchemical-genesis-of-a-regenerative-civilization.md)",
+      "summary": "The proposal explicitly links the preserved source document in reference [5] for Aura concepts and design work.",
+      "referenceNumber": "5",
+      "identityNote": "Exact local document link matches the repository's document register."
+    },
+    {
+      "source": {
+        "repo": "Anglican-Diocese-82-Claytons-Amity",
+        "path": "content/proposal.md",
+        "title": "A gift for generations: 82 Claytons Road, Amity partnership proposal"
+      },
+      "target": {
+        "repo": "Anglican-Diocese-82-Claytons-Amity",
+        "path": "documents/28-clinical-research-path-for-aura-of-dementia.md",
+        "title": "Clinical Research Path for Aura of Dementia"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/Anglican-Diocese-82-Claytons-Amity/blob/main/content/proposal.md#L277",
+      "locator": "References [5]; line 277; content/documents.json id 28",
+      "excerpt": "[Clinical Research Path for Aura of Dementia](https://auraofintelligence.github.io/Anglican-Diocese-82-Claytons-Amity/documents/28-clinical-research-path-for-aura-of-dementia.md)",
+      "summary": "The proposal explicitly links the preserved source document in reference [5] for Aura concepts and design work.",
+      "referenceNumber": "5",
+      "identityNote": "Exact local document link matches the repository's document register."
+    },
+    {
+      "source": {
+        "repo": "Anglican-Diocese-82-Claytons-Amity",
+        "path": "content/proposal.md",
+        "title": "A gift for generations: 82 Claytons Road, Amity partnership proposal"
+      },
+      "target": {
+        "repo": "Anglican-Diocese-82-Claytons-Amity",
+        "path": "documents/27-open-source-dementia-care-system-development.md",
+        "title": "Open Source Dementia Care System Development"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/Anglican-Diocese-82-Claytons-Amity/blob/main/content/proposal.md#L277",
+      "locator": "References [5]; line 277; content/documents.json id 27",
+      "excerpt": "[Open Source Dementia Care System Development](https://auraofintelligence.github.io/Anglican-Diocese-82-Claytons-Amity/documents/27-open-source-dementia-care-system-development.md)",
+      "summary": "The proposal explicitly links the preserved source document in reference [5] for Aura concepts and design work.",
+      "referenceNumber": "5",
+      "identityNote": "Exact local document link matches the repository's document register."
+    },
+    {
+      "source": {
+        "repo": "Anglican-Diocese-82-Claytons-Amity",
+        "path": "content/proposal.md",
+        "title": "A gift for generations: 82 Claytons Road, Amity partnership proposal"
+      },
+      "target": {
+        "repo": "Anglican-Diocese-82-Claytons-Amity",
+        "path": "documents/29-business-plan-aura-of-intelligence-for-dementia-care.md",
+        "title": "Business Plan Aura of Intelligence for Dementia Care"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/Anglican-Diocese-82-Claytons-Amity/blob/main/content/proposal.md#L277",
+      "locator": "References [5]; line 277; content/documents.json id 29",
+      "excerpt": "[Business Plan Aura of Intelligence for Dementia Care](https://auraofintelligence.github.io/Anglican-Diocese-82-Claytons-Amity/documents/29-business-plan-aura-of-intelligence-for-dementia-care.md)",
+      "summary": "The proposal explicitly links the preserved source document in reference [5] for Aura concepts and design work.",
+      "referenceNumber": "5",
+      "identityNote": "Exact local document link matches the repository's document register."
+    },
+    {
+      "source": {
+        "repo": "Anglican-Diocese-82-Claytons-Amity",
+        "path": "content/proposal.md",
+        "title": "A gift for generations: 82 Claytons Road, Amity partnership proposal"
+      },
+      "target": {
+        "repo": "Anglican-Diocese-82-Claytons-Amity",
+        "path": "documents/30-aura-oi-for-dementia-sufferers.md",
+        "title": "Aura Oi for Dementia Sufferers"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/Anglican-Diocese-82-Claytons-Amity/blob/main/content/proposal.md#L277",
+      "locator": "References [5]; line 277; content/documents.json id 30",
+      "excerpt": "[Aura Oi for Dementia Sufferers](https://auraofintelligence.github.io/Anglican-Diocese-82-Claytons-Amity/documents/30-aura-oi-for-dementia-sufferers.md)",
+      "summary": "The proposal explicitly links the preserved source document in reference [5] for Aura concepts and design work.",
+      "referenceNumber": "5",
+      "identityNote": "Exact local document link matches the repository's document register."
+    },
+    {
+      "source": {
+        "repo": "Anglican-Diocese-82-Claytons-Amity",
+        "path": "content/proposal.md",
+        "title": "A gift for generations: 82 Claytons Road, Amity partnership proposal"
+      },
+      "target": {
+        "repo": "Anglican-Diocese-82-Claytons-Amity",
+        "path": "documents/18-australian-c-hour-legislative-strategy.pdf",
+        "title": "Australian C-Hour Legislative Strategy"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/Anglican-Diocese-82-Claytons-Amity/blob/main/content/proposal.md#L281",
+      "locator": "References [7]; line 281; content/documents.json id 18",
+      "excerpt": "[Australian C-Hour Legislative Strategy](https://auraofintelligence.github.io/Anglican-Diocese-82-Claytons-Amity/documents/18-australian-c-hour-legislative-strategy.pdf)",
+      "summary": "The proposal explicitly links the preserved source document in reference [7] as C-hour legislative background.",
+      "referenceNumber": "7",
+      "identityNote": "Exact local document link matches the repository's document register."
+    },
+    {
+      "source": {
+        "repo": "Anglican-Diocese-82-Claytons-Amity",
+        "path": "content/proposal.md",
+        "title": "A gift for generations: 82 Claytons Road, Amity partnership proposal"
+      },
+      "target": {
+        "repo": "Anglican-Diocese-82-Claytons-Amity",
+        "path": "documents/24-setco-2026-pitch-plan-revision.md",
+        "title": "SETCo 2026 Pitch Plan Revision"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/Anglican-Diocese-82-Claytons-Amity/blob/main/content/proposal.md#L283",
+      "locator": "References [8]; line 283; content/documents.json id 24",
+      "excerpt": "[SETCo 2026 Pitch Plan Revision](https://auraofintelligence.github.io/Anglican-Diocese-82-Claytons-Amity/documents/24-setco-2026-pitch-plan-revision.md)",
+      "summary": "The proposal explicitly links the preserved source document in reference [8] for local learning and network concepts.",
+      "referenceNumber": "8",
+      "identityNote": "Exact local document link matches the repository's document register."
+    },
+    {
+      "source": {
+        "repo": "Anglican-Diocese-82-Claytons-Amity",
+        "path": "content/proposal.md",
+        "title": "A gift for generations: 82 Claytons Road, Amity partnership proposal"
+      },
+      "target": {
+        "repo": "Anglican-Diocese-82-Claytons-Amity",
+        "path": "documents/25-10-companies-all-at-once.md",
+        "title": "10 Companies All At Once"
+      },
+      "type": "cites",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/Anglican-Diocese-82-Claytons-Amity/blob/main/content/proposal.md#L283",
+      "locator": "References [8]; line 283; content/documents.json id 25",
+      "excerpt": "[10 Companies All At Once](https://auraofintelligence.github.io/Anglican-Diocese-82-Claytons-Amity/documents/25-10-companies-all-at-once.md)",
+      "summary": "The proposal explicitly links the preserved source document in reference [8] for local learning and network concepts.",
+      "referenceNumber": "8",
+      "identityNote": "Exact local document link matches the repository's document register."
+    },
+    {
+      "source": {
+        "repo": "500-Queens-VC-2026",
+        "path": "references/documents/queens-venture-capital-planning-document.pdf",
+        "title": "Queens Venture Capital Planning Document"
+      },
+      "target": {
+        "repo": "500-Queens-VC-2026",
+        "path": "references/documents/500-queens-vc-new-long.pptx",
+        "title": "500 Queens VC NEW Long"
+      },
+      "type": "builds_on",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/500-Queens-VC-2026/blob/main/references/previews/planning-document/readable-text.txt#L550",
+      "locator": "Original PDF page 15; extracted text lines 550–552; data/reference-library.json document-03",
+      "excerpt": "Original materials: 500 Queens VC NEW Long, slides 7-18; Queens VC Global Scale Plan, section 5.4; 500 Queens facts and figures, slides 6-8; the supplied Word, PowerPoint and Markdown archive; and the 500QueensVC website. The origin and voluntary contribution are Luke's account. Historical",
+      "summary": "Original presentation, slides 7–18, is explicitly named among the plan's source materials.",
+      "referenceNumber": "document-03",
+      "identityNote": "Explicit named source in the original PDF's extracted provenance text, matched to its preserved-file register."
+    },
+    {
+      "source": {
+        "repo": "500-Queens-VC-2026",
+        "path": "references/documents/queens-venture-capital-planning-document.pdf",
+        "title": "Queens Venture Capital Planning Document"
+      },
+      "target": {
+        "repo": "500-Queens-VC-2026",
+        "path": "references/documents/queens-vc-global-scale-plan.md",
+        "title": "Queens VC Global Scale Plan"
+      },
+      "type": "builds_on",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/500-Queens-VC-2026/blob/main/references/previews/planning-document/readable-text.txt#L550",
+      "locator": "Original PDF page 15; extracted text lines 550–552; data/reference-library.json document-08",
+      "excerpt": "Original materials: 500 Queens VC NEW Long, slides 7-18; Queens VC Global Scale Plan, section 5.4; 500 Queens facts and figures, slides 6-8; the supplied Word, PowerPoint and Markdown archive; and the 500QueensVC website. The origin and voluntary contribution are Luke's account. Historical",
+      "summary": "The global-scale plan, section 5.4, is explicitly named among the original source materials.",
+      "referenceNumber": "document-08",
+      "identityNote": "Explicit named source in the original PDF's extracted provenance text, matched to its preserved-file register."
+    },
+    {
+      "source": {
+        "repo": "500-Queens-VC-2026",
+        "path": "references/documents/queens-venture-capital-planning-document.pdf",
+        "title": "Queens Venture Capital Planning Document"
+      },
+      "target": {
+        "repo": "500-Queens-VC-2026",
+        "path": "references/documents/500-queens-facts-and-figures.pptx",
+        "title": "500 Queens facts and figures"
+      },
+      "type": "builds_on",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/500-Queens-VC-2026/blob/main/references/previews/planning-document/readable-text.txt#L550",
+      "locator": "Original PDF page 15; extracted text lines 550–552; data/reference-library.json document-05",
+      "excerpt": "Original materials: 500 Queens VC NEW Long, slides 7-18; Queens VC Global Scale Plan, section 5.4; 500 Queens facts and figures, slides 6-8; the supplied Word, PowerPoint and Markdown archive; and the 500QueensVC website. The origin and voluntary contribution are Luke's account. Historical",
+      "summary": "The facts-and-figures presentation, slides 6–8, supplies identified historical planning inputs.",
+      "referenceNumber": "document-05",
+      "identityNote": "Explicit named source in the original PDF's extracted provenance text, matched to its preserved-file register."
+    },
+    {
+      "source": {
+        "repo": "500-Queens-VC-2026",
+        "path": "references/documents/queens-venture-capital-planning-document.pdf",
+        "title": "Queens Venture Capital Planning Document"
+      },
+      "target": {
+        "repo": "500-Queens-VC-2026",
+        "path": "references/documents/unga81-joyful-responsible-abundance-refined-new-reference-links.pdf",
+        "title": "UNGA81 Joyful Responsible Abundance Refined (New Reference Links)"
+      },
+      "type": "builds_on",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/500-Queens-VC-2026/blob/main/references/previews/planning-document/readable-text.txt#L582",
+      "locator": "Original PDF page 16; extracted text lines 582–584; data/reference-library.json document-14",
+      "excerpt": "Supplied UNGA81 Joyful Responsible Abundance Refined (New Reference Links), particularly \"The missing middle of AI\", \"Ownership, livelihoods and time\", Mutual Futures and Universal Intelligence. This is Luke's paper, not a transcript of an official UN address.",
+      "summary": "The plan names the UNGA81 paper and the sections on the missing middle of AI, ownership, livelihoods, Mutual Futures and Universal Intelligence.",
+      "referenceNumber": "document-14",
+      "identityNote": "Explicit named source in the original PDF's extracted provenance text, matched to its preserved-file register."
+    },
+    {
+      "source": {
+        "repo": "500-Queens-VC-2026",
+        "path": "references/documents/queens-venture-capital-planning-document.pdf",
+        "title": "Queens Venture Capital Planning Document"
+      },
+      "target": {
+        "repo": "500-Queens-VC-2026",
+        "path": "references/documents/space-weather-hub-pseudo-code.md",
+        "title": "Space Weather Hub Pseudo Code"
+      },
+      "type": "builds_on",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/500-Queens-VC-2026/blob/main/references/previews/planning-document/readable-text.txt#L563",
+      "locator": "Original PDF page 15; extracted text lines 563–565; data/reference-library.json document-15",
+      "excerpt": "Virtual Solar Swarm, including origins, mission builder and network; plus the three supplied space-weather and solar-swarm Markdown documents. These are project ideas and teaching models, with engineering claims requiring validation.",
+      "summary": "The provenance page identifies a group of three supplied space-weather and solar-swarm Markdown documents; the reference register identifies this member.",
+      "referenceNumber": "document-15",
+      "identityNote": "Work-level group attribution resolved using the document register. The prose names the three-file topic group rather than each filename."
+    },
+    {
+      "source": {
+        "repo": "500-Queens-VC-2026",
+        "path": "references/documents/queens-venture-capital-planning-document.pdf",
+        "title": "Queens Venture Capital Planning Document"
+      },
+      "target": {
+        "repo": "500-Queens-VC-2026",
+        "path": "references/documents/space-weather-data-ifttt.md",
+        "title": "Space Weather Data IFTTT"
+      },
+      "type": "builds_on",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/500-Queens-VC-2026/blob/main/references/previews/planning-document/readable-text.txt#L563",
+      "locator": "Original PDF page 15; extracted text lines 563–565; data/reference-library.json document-16",
+      "excerpt": "Virtual Solar Swarm, including origins, mission builder and network; plus the three supplied space-weather and solar-swarm Markdown documents. These are project ideas and teaching models, with engineering claims requiring validation.",
+      "summary": "The provenance page identifies a group of three supplied space-weather and solar-swarm Markdown documents; the reference register identifies this member.",
+      "referenceNumber": "document-16",
+      "identityNote": "Work-level group attribution resolved using the document register. The prose names the three-file topic group rather than each filename."
+    },
+    {
+      "source": {
+        "repo": "500-Queens-VC-2026",
+        "path": "references/documents/queens-venture-capital-planning-document.pdf",
+        "title": "Queens Venture Capital Planning Document"
+      },
+      "target": {
+        "repo": "500-Queens-VC-2026",
+        "path": "references/documents/solar-swarm-satellite-research-report.md",
+        "title": "Solar Swarm Satellite Research Report"
+      },
+      "type": "builds_on",
+      "evidence": "supported",
+      "evidenceUrl": "https://github.com/auraofintelligence/500-Queens-VC-2026/blob/main/references/previews/planning-document/readable-text.txt#L563",
+      "locator": "Original PDF page 15; extracted text lines 563–565; data/reference-library.json document-17",
+      "excerpt": "Virtual Solar Swarm, including origins, mission builder and network; plus the three supplied space-weather and solar-swarm Markdown documents. These are project ideas and teaching models, with engineering claims requiring validation.",
+      "summary": "The provenance page identifies a group of three supplied space-weather and solar-swarm Markdown documents; the reference register identifies this member.",
+      "referenceNumber": "document-17",
+      "identityNote": "Work-level group attribution resolved using the document register. The prose names the three-file topic group rather than each filename."
+    },
+    {
+      "source": {
+        "repo": "500-Queens-VC-2026",
+        "path": "references/documents/queens-venture-capital-planning-document.pdf",
+        "title": "Queens Venture Capital Planning Document"
+      },
+      "target": {
+        "repo": "500-Queens-VC-2026",
+        "path": "references/documents/australian-c-hour-legislative-strategy.pdf",
+        "title": "Australian C-Hour Legislative Strategy"
+      },
+      "type": "builds_on",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/500-Queens-VC-2026/blob/main/references/previews/planning-document/readable-text.txt#L596",
+      "locator": "Original PDF page 16; extracted text lines 596–598; data/reference-library.json document-18",
+      "excerpt": "Supplied Australian C-Hour Legislative Strategy provides legislative background to recognising community contribution. C-Hour is presented here as care and reciprocity, progress measurement and encouragement through gamification and recognition, with no economic equivalent.",
+      "summary": "The plan expressly uses this document as legislative background while retaining its own non-monetary C-hour framing.",
+      "referenceNumber": "document-18",
+      "identityNote": "Explicit named source in the original PDF's extracted provenance text, matched to its preserved-file register."
+    },
+    {
+      "source": {
+        "repo": "500-Queens-VC-2026",
+        "path": "references/documents/queens-venture-capital-planning-document.pdf",
+        "title": "Queens Venture Capital Planning Document"
+      },
+      "target": {
+        "repo": "500-Queens-VC-2026",
+        "path": "references/documents/web3-sensorium-for-science-debate.pdf",
+        "title": "Web3 Sensorium for Science Debate"
+      },
+      "type": "builds_on",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/500-Queens-VC-2026/blob/main/references/previews/planning-document/readable-text.txt#L585",
+      "locator": "Original PDF page 16; extracted text lines 585–587; data/reference-library.json document-19",
+      "excerpt": "Supplied Super Alignment of Artificial Super Intelligence and Web3 Sensorium for Science Debate. These preserve the Aura enterprise family, values-alignment ambition, shared simulations and open debate. Historical event dates, hardware references and proposed scientific claims remain ident",
+      "summary": "The plan says these supplied sources preserve the Aura enterprise family, values alignment, shared simulations and open debate.",
+      "referenceNumber": "document-19",
+      "identityNote": "Explicit named source in the original PDF's extracted provenance text, matched to its preserved-file register."
+    },
+    {
+      "source": {
+        "repo": "500-Queens-VC-2026",
+        "path": "references/documents/queens-venture-capital-planning-document.pdf",
+        "title": "Queens Venture Capital Planning Document"
+      },
+      "target": {
+        "repo": "500-Queens-VC-2026",
+        "path": "references/documents/super-alignment-of-artificial-super-intelligence.docx",
+        "title": "Super Alignment of Artificial Super Intelligence"
+      },
+      "type": "builds_on",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/500-Queens-VC-2026/blob/main/references/previews/planning-document/readable-text.txt#L585",
+      "locator": "Original PDF page 16; extracted text lines 585–587; data/reference-library.json document-20",
+      "excerpt": "Supplied Super Alignment of Artificial Super Intelligence and Web3 Sensorium for Science Debate. These preserve the Aura enterprise family, values-alignment ambition, shared simulations and open debate. Historical event dates, hardware references and proposed scientific claims remain ident",
+      "summary": "The plan says these supplied sources preserve the Aura enterprise family, values alignment, shared simulations and open debate.",
+      "referenceNumber": "document-20",
+      "identityNote": "Explicit named source in the original PDF's extracted provenance text, matched to its preserved-file register."
+    },
+    {
+      "source": {
+        "repo": "500-Queens-VC-2026",
+        "path": "references/documents/queens-venture-capital-planning-document.pdf",
+        "title": "Queens Venture Capital Planning Document"
+      },
+      "target": {
+        "repo": "500-Queens-VC-2026",
+        "path": "references/documents/a-fair-go-for-the-ai-age-federated-sovereign-compute-for-australian-communities.docx",
+        "title": "A Fair Go for the AI Age  Federated Sovereign Compute for Australian Communities"
+      },
+      "type": "builds_on",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/500-Queens-VC-2026/blob/main/references/previews/planning-document/readable-text.txt#L588",
+      "locator": "Original PDF page 16; extracted text lines 588–591; data/reference-library.json document-21",
+      "excerpt": "Supplied A Fair Go for the AI Age: Federated Sovereign Compute for Australian Communities and Submission to the Senate Environment and Communications References Committee. Their architectural contribution is a continuum of locally controlled and connected compute. Equipment and financing a",
+      "summary": "The plan identifies locally controlled and connected computing as this paper's architectural contribution.",
+      "referenceNumber": "document-21",
+      "identityNote": "Explicit named source in the original PDF's extracted provenance text, matched to its preserved-file register."
+    },
+    {
+      "source": {
+        "repo": "500-Queens-VC-2026",
+        "path": "references/documents/queens-venture-capital-planning-document.pdf",
+        "title": "Queens Venture Capital Planning Document"
+      },
+      "target": {
+        "repo": "500-Queens-VC-2026",
+        "path": "references/documents/submission-to-the-senate-environment-and-communications-references-committee.docx",
+        "title": "Submission to the Senate Environment and Communications References Committee"
+      },
+      "type": "builds_on",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/500-Queens-VC-2026/blob/main/references/previews/planning-document/readable-text.txt#L588",
+      "locator": "Original PDF page 16; extracted text lines 588–591; data/reference-library.json document-25",
+      "excerpt": "Supplied A Fair Go for the AI Age: Federated Sovereign Compute for Australian Communities and Submission to the Senate Environment and Communications References Committee. Their architectural contribution is a continuum of locally controlled and connected compute. Equipment and financing a",
+      "summary": "The plan identifies locally controlled and connected computing as this submission's architectural contribution.",
+      "referenceNumber": "document-25",
+      "identityNote": "Explicit named source in the original PDF's extracted provenance text, matched to its preserved-file register."
+    },
+    {
+      "source": {
+        "repo": "500-Queens-VC-2026",
+        "path": "references/documents/queens-venture-capital-planning-document.pdf",
+        "title": "Queens Venture Capital Planning Document"
+      },
+      "target": {
+        "repo": "500-Queens-VC-2026",
+        "path": "references/documents/fiji-australia-vuvale-union-submission-luke-nathan-hayes-2026.docx",
+        "title": "Fiji Australia Vuvale Union Submission Luke Nathan Hayes 2026"
+      },
+      "type": "builds_on",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/500-Queens-VC-2026/blob/main/references/previews/planning-document/readable-text.txt#L592",
+      "locator": "Original PDF page 16; extracted text lines 592–595; data/reference-library.json document-22",
+      "excerpt": "Supplied Fiji-Australia Vuvale Union Submission (29 August 2026) and Ocean of Peace Alliance: Veitacini Treaty Submission (27 August 2026). They inform reciprocal Pacific collaboration, local choice, civic AI, food systems and resilience. Their proposed programmes are not commitments from ",
+      "summary": "The plan explicitly says the Pacific submissions inform reciprocal collaboration, local choice, civic AI, food systems and resilience.",
+      "referenceNumber": "document-22",
+      "identityNote": "Explicit named source in the original PDF's extracted provenance text, matched to its preserved-file register."
+    },
+    {
+      "source": {
+        "repo": "500-Queens-VC-2026",
+        "path": "references/documents/queens-venture-capital-planning-document.pdf",
+        "title": "Queens Venture Capital Planning Document"
+      },
+      "target": {
+        "repo": "500-Queens-VC-2026",
+        "path": "references/documents/ocean-of-peace-alliance-veitacini-treaty-submission-luke-nathan-hayes-2026.docx",
+        "title": "Ocean of Peace Alliance Veitacini Treaty Submission Luke Nathan Hayes 2026"
+      },
+      "type": "builds_on",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/500-Queens-VC-2026/blob/main/references/previews/planning-document/readable-text.txt#L592",
+      "locator": "Original PDF page 16; extracted text lines 592–595; data/reference-library.json document-24",
+      "excerpt": "Supplied Fiji-Australia Vuvale Union Submission (29 August 2026) and Ocean of Peace Alliance: Veitacini Treaty Submission (27 August 2026). They inform reciprocal Pacific collaboration, local choice, civic AI, food systems and resilience. Their proposed programmes are not commitments from ",
+      "summary": "The plan explicitly says the Pacific submissions inform reciprocal collaboration, local choice, civic AI, food systems and resilience.",
+      "referenceNumber": "document-24",
+      "identityNote": "Explicit named source in the original PDF's extracted provenance text, matched to its preserved-file register."
+    },
+    {
+      "source": {
+        "repo": "500-Queens-VC-2026",
+        "path": "references/documents/queens-venture-capital-planning-document.pdf",
+        "title": "Queens Venture Capital Planning Document"
+      },
+      "target": {
+        "repo": "500-Queens-VC-2026",
+        "path": "references/documents/gajra-earth-civic-ai-commons-business-plan-for-an-a-250-billion-protopian-gambit.docx",
+        "title": "GAJRA Earth Civic AI Commons  Business Plan for an A$250 Billion Protopian Gambit"
+      },
+      "type": "builds_on",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/500-Queens-VC-2026/blob/main/references/previews/planning-document/readable-text.txt#L599",
+      "locator": "Original PDF page 16; extracted text lines 599–601; data/reference-library.json document-23",
+      "excerpt": "Supplied GAJRA Earth Civic AI Commons: Business Plan for an A$250 Billion Protopian Gambit adds context for shared AI infrastructure and community participation. Its funding scale is a separate proposal; this plan attaches no monetary value, funding conversion or redemption model to C-Hour",
+      "summary": "The plan states that this source adds context for shared AI infrastructure and community participation, without carrying over its separate funding scale into C-hour.",
+      "referenceNumber": "document-23",
+      "identityNote": "Explicit named source in the original PDF's extracted provenance text, matched to its preserved-file register."
+    },
+    {
+      "source": {
+        "repo": "500-Queens-VC-2026",
+        "path": "references/documents/queens-venture-capital-planning-document.pdf",
+        "title": "Queens Venture Capital Planning Document"
+      },
+      "target": {
+        "repo": "500-Queens-VC-2026",
+        "path": "references/documents/local-government-2funding-inquiry-submission.pdf",
+        "title": "Local Government 2Funding Inquiry Submission"
+      },
+      "type": "builds_on",
+      "evidence": "confirmed",
+      "evidenceUrl": "https://github.com/auraofintelligence/500-Queens-VC-2026/blob/main/references/previews/planning-document/readable-text.txt#L602",
+      "locator": "Original PDF page 16; extracted text lines 602–606; data/reference-library.json document-26",
+      "excerpt": "Luke Nathan Hayes, Submission No. 2, Inquiry into Local Government Funding and Fiscal Sustainability, House of Representatives Standing Committee on Regional Development, Infrastructure and Transport. Official submissions register verified on 23 September 2026. Sections 1.1, 1.2 and 2.3 in",
+      "summary": "The plan identifies sections 1.1, 1.2 and 2.3 as informing its Incomplete Ledger, C-hour and Gamify Democracy participation sequence and says the supplied PDF was read.",
+      "referenceNumber": "document-26",
+      "identityNote": "Explicit named source in the original PDF's extracted provenance text, matched to its preserved-file register."
+    }
+  ],
+  "unresolved": [
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "title": "Unpaid Work, C-Hours, Societal Costs",
+      "reason": "The work is cited, but the exact cited edition is unresolved. The supplied Markdown title is an exact filename match. Also provides context for Appendix B7 and P2; the PDF edition was not located. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording.",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/references.json"
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "title": "Australian C-Hour Legislative Strategy: PDF",
+      "reason": "The work is cited, but the exact cited edition is unresolved. Title-matched PDF. The timestamped edition named in Appendix B8 was not located; equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording.",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/references.json"
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "title": "Web3 Sensorium for Science Debate",
+      "reason": "The work is cited, but the exact cited edition is unresolved. Title-matched PDF for Appendix A and B13. The timestamped B13 edition was not located; equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording.",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/references.json"
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "title": "Sovereign Space Builder: Part 1 of Full System and Implementation",
+      "reason": "The work is cited, but the exact cited edition is unresolved. Related Markdown edition for Appendix A and B12. Although its filename ends in (2), the document heading says Part 1. The prefixed Markdown and part 2 PDF editions named in the plan were not located; equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording.",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/references.json"
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "title": "Sovereign Space Builder: full system specification",
+      "reason": "The work is cited, but the exact cited edition is unresolved. Related Markdown edition for Appendix A and B12. The part 1 PDF named in the plan was not located; equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording.",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/references.json"
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "title": "Oceania Health and AI Surge Plan",
+      "reason": "The work is cited, but the exact cited edition is unresolved. Related Markdown edition for Appendix A and B1. The prefixed Markdown named in B1 was not located; equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording.",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/references.json"
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "title": "Health-Tech Cooperative Business Plan",
+      "reason": "The work is cited, but the exact cited edition is unresolved. Title-matched Markdown for Appendix A and B11. The prefixed Markdown and timestamped PDF named in B11 were not located; equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording.",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/references.json"
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "title": "Ready SET Co. Business Strategy Development",
+      "reason": "The work is cited, but the exact cited edition is unresolved. Related Markdown edition for Appendix B2. The timestamped PDF was not located; equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording.",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/references.json"
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "title": "Straddie Employment and Training Company (SETCo)",
+      "reason": "The work is cited, but the exact cited edition is unresolved. Title-matched PDF for Appendix B3. The timestamped edition was not located; equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording.",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/references.json"
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "title": "SETCo Business Setup and Compliance",
+      "reason": "The work is cited, but the exact cited edition is unresolved. Related Markdown edition for Appendix B4. The PDF edition was not located; equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording.",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/references.json"
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "title": "SETCo 2026 Pitch Plan Revision",
+      "reason": "The work is cited, but the exact cited edition is unresolved. Title-matched PDF for Appendix B5. The timestamped edition was not located; equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording.",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/references.json"
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "title": "A Comprehensive Year 2 Strategic Plan for the Ready SET Co. Ecosystem",
+      "reason": "The work is cited, but the exact cited edition is unresolved. Related Markdown found by its internal Year 2 Strategic Plan heading. The timestamped Ready SET Co. Year 2 PDF in Appendix B5 was not located, and its quoted C-hour passages are not in this copy; edition equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording.",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/references.json"
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "title": "Spec-Driven AI Governance Architecture Australia",
+      "reason": "The work is cited, but the exact cited edition is unresolved. Title-matched PDF for Appendix B6. The numbered PDF edition was not located; equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording.",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/references.json"
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "title": "Local Government Funding Inquiry Submission",
+      "reason": "The work is cited, but the exact cited edition is unresolved. Title-matched supplied submission for Appendix B6. The timestamped edition was not located. No correction of a public parliamentary record is implied. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording.",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/references.json"
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "title": "Virtual Minjerribah: Time Simulations and Data",
+      "reason": "The work is cited, but the exact cited edition is unresolved. Related Markdown edition for Appendix B7. The timestamped PDF was not located; equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording.",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/references.json"
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "title": "Shared Table Initiative",
+      "reason": "The work is cited, but the exact cited edition is unresolved. Title-matched Markdown for Appendix B9. The timestamped PDF was not located; equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording.",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/references.json"
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "title": "Queenslands Heart-First AI Surge Plan",
+      "reason": "The work is cited, but the exact cited edition is unresolved. Title-matched PDF for Appendix B10. The timestamped edition was not located; equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording.",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/references.json"
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "title": "Australia's Olympic Space Gambit",
+      "reason": "The work is cited, but the exact cited edition is unresolved. Title-matched PDF for Appendix B10. The timestamped edition was not located; equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording.",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/references.json"
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "title": "GAJRA Earth-Space-AI Summit",
+      "reason": "The work is cited, but the exact cited edition is unresolved. Title-matched PDF for Appendix B10. The timestamped edition was not located; equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording.",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/references.json"
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "title": "Virtual Minjerribah Design Document",
+      "reason": "The work is cited, but the exact cited edition is unresolved. Related Markdown edition for Appendix B13. The PDF was not located; equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording.",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/references.json"
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "title": "Generative Simulation Engine and Asset Pipeline for Quandamooka Country",
+      "reason": "The work is cited, but the exact cited edition is unresolved. Related Markdown edition for Appendix B13. The PDF was not located; equivalence is unverified. Read with Appendix B of the current plan, which takes precedence over conflicting historical wording.",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/references.json"
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "title": "Political Ethics, Technology, and Australian Law",
+      "reason": "Political Ethics, Technology, and Australian Law(20260919-033841).pdf; Appendix B6. No title-matched source located in the requested search folders.",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/plan-source.json"
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "title": "Legislative Strategy for Regenerative Assets",
+      "reason": "Legislative Strategy for Regenerative Assets(20260919-033619).pdf; Appendix B7. No title-matched source located. The Australian C-Hour Legislative Strategy is a separate related work, not an asserted replacement.",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/plan-source.json"
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "title": "Australian Community Project Rollout Plan",
+      "reason": "Australian Community Project Rollout Plan.pdf; Appendix B9. No title-matched source located in the requested search folders.",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/plan-source.json"
+    },
+    {
+      "source": {
+        "repo": "C-Hour-introduction",
+        "path": "references/originals/C-Hour-Joyful-Responsible-Abundance-Plan.docx",
+        "title": "Community Hours and Joyful Responsible Abundance"
+      },
+      "title": "Local Islands Narrative Strategy",
+      "reason": "Local Islands Narrative Strategy(20260919-025101).pdf; Appendix B9. No title-matched source located in the requested search folders.",
+      "evidenceUrl": "https://github.com/auraofintelligence/C-Hour-introduction/blob/main/data/plan-source.json"
+    },
+    {
+      "source": {
+        "repo": "installing-the-missing-middle",
+        "path": "content/plan.md",
+        "title": "Installing the Missing Middle"
+      },
+      "title": "Local Government Funding Inquiry Submission",
+      "reason": "D11 is explicitly cited, but the exact edition Local Government Funding Inquiry Submission(20261029-080754).pdf is recorded as unavailable. Do not replace it silently with a similarly titled copy.",
+      "evidenceUrl": "https://github.com/auraofintelligence/installing-the-missing-middle/blob/main/content/sources.json"
+    },
+    {
+      "source": {
+        "repo": "escape-room-team-building",
+        "path": "content/plan.md",
+        "title": "Escape Room Team Building: ROUND ONE Australian escape room network business plan"
+      },
+      "title": "Local Government Funding Inquiry Submission",
+      "reason": "D11 is explicitly cited, but the exact edition Local Government Funding Inquiry Submission(20261029-080754).pdf is recorded as unavailable. Do not replace it silently with a similarly titled copy.",
+      "evidenceUrl": "https://github.com/auraofintelligence/escape-room-team-building/blob/main/content/sources.json"
+    }
+  ]
+}
