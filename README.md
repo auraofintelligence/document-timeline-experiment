@@ -4,9 +4,15 @@ A document-centred history of Luke Nathan Hayes's work across Aura of Intelligen
 
 The atlas follows documents, their editions, their appearances in repositories, their internal references and the occasions when earlier work contributed to something new.
 
+## Role in Aura of Intelligence
+
+This is the document genealogy and provenance component of **[Aura of Intelligence](https://auraofintelligence.github.io/)**, Luke Nathan Hayes's single master system for Joyful Responsible Abundance. It helps readers and research agents trace how the system developed through PDF and Office documents, revisions, source collections and internal citations. Git history, embedded creation metadata and stated document dates are separate evidence layers; a shared folder or similar title alone does not establish influence.
+
+[Open the website](https://auraofintelligence.github.io/document-timeline-experiment/) · [Explore the master system's project map](https://auraofintelligence.github.io/project-atlas/)
+
 ## Explore
 
-The interactive atlas is in [index.html](index.html). It is a static, dependency-free website with four views:
+The interactive atlas is available on the [public website](https://auraofintelligence.github.io/document-timeline-experiment/) and in [index.html](index.html). It is a static, dependency-free website with four views:
 
 - **Timeline:** change between first recorded Git history, embedded file creation and stated document dates.
 - **Connections:** select a document to follow its own sources, later documents that reference it, exact copies and recorded collections.
